@@ -1680,5 +1680,2415 @@
       "rank": 18,
       "name": "Uhlsport"
     }
+  ],
+  "crestForms": [
+    {
+      "rank": 1,
+      "name": "Klassischer Schild",
+      "score": "10,0/10"
+    },
+    {
+      "rank": 2,
+      "name": "Kreis",
+      "score": "9,8/10"
+    },
+    {
+      "rank": 3,
+      "name": "Spitz zulaufender Schild",
+      "score": "9,6/10"
+    },
+    {
+      "rank": 4,
+      "name": "Abgerundeter Schild",
+      "score": "9,4/10"
+    },
+    {
+      "rank": 5,
+      "name": "Raute",
+      "score": "9,2/10"
+    },
+    {
+      "rank": 6,
+      "name": "Oval",
+      "score": "9,0/10"
+    },
+    {
+      "rank": 7,
+      "name": "Dreieck",
+      "score": "8,8/10"
+    },
+    {
+      "rank": 8,
+      "name": "Quadrat",
+      "score": "8,6/10"
+    },
+    {
+      "rank": 9,
+      "name": "Sechseck",
+      "score": "8,4/10"
+    },
+    {
+      "rank": 10,
+      "name": "Abgerundetes Rechteck",
+      "score": "8,2/10"
+    },
+    {
+      "rank": 11,
+      "name": "Fünfeck",
+      "score": "8,0/10"
+    },
+    {
+      "rank": 12,
+      "name": "Rechteck",
+      "score": "7,8/10"
+    },
+    {
+      "rank": 13,
+      "name": "Umgedrehter Schild",
+      "score": "7,6/10"
+    },
+    {
+      "rank": 14,
+      "name": "Rundbogenform",
+      "score": "7,4/10"
+    },
+    {
+      "rank": 15,
+      "name": "Wimpelform",
+      "score": "7,2/10"
+    },
+    {
+      "rank": 16,
+      "name": "Achteck",
+      "score": "7,0/10"
+    },
+    {
+      "rank": 17,
+      "name": "Stern",
+      "score": "6,8/10"
+    },
+    {
+      "rank": 18,
+      "name": "Geschwungener Schild",
+      "score": "6,6/10"
+    },
+    {
+      "rank": 19,
+      "name": "Unregelmäßiges Polygon",
+      "score": "6,3/10"
+    },
+    {
+      "rank": 20,
+      "name": "Freie Fantasieform",
+      "score": "6,0/10"
+    }
+  ],
+  "crestColors": [
+    {
+      "rank": 1,
+      "name": "Dunkelblau – Weiß",
+      "hex": [
+        "#123B6D",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Rot – Weiß",
+      "hex": [
+        "#C62828",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Schwarz – Gold",
+      "hex": [
+        "#171717",
+        "#D4AF37"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Grün – Weiß",
+      "hex": [
+        "#167447",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Schwarz – Weiß",
+      "hex": [
+        "#171717",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Königsblau – Weiß",
+      "hex": [
+        "#1456A0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Weinrot – Weiß",
+      "hex": [
+        "#7B1E3A",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Navy – Gold",
+      "hex": [
+        "#142B4A",
+        "#D6B45A"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Rot – Schwarz",
+      "hex": [
+        "#C62828",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Hellblau – Weiß",
+      "hex": [
+        "#69BCEB",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "Dunkelgrün – Gold",
+      "hex": [
+        "#164B35",
+        "#D4AF37"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Orange – Schwarz",
+      "hex": [
+        "#F07818",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "Violett – Weiß",
+      "hex": [
+        "#673A8E",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Bordeaux – Gold",
+      "hex": [
+        "#70263D",
+        "#D4AF37"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "Türkis – Navy",
+      "hex": [
+        "#28B7B0",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "Gelb – Schwarz",
+      "hex": [
+        "#F2D21B",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "Royalblau – Gold",
+      "hex": [
+        "#174EA6",
+        "#D6B45A"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "Dunkelrot – Navy",
+      "hex": [
+        "#8F1D2C",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "Smaragdgrün – Weiß",
+      "hex": [
+        "#087F5B",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "Grau – Schwarz",
+      "hex": [
+        "#A7ADB4",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "Navy – Hellblau",
+      "hex": [
+        "#142B4A",
+        "#78C6E8"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "Rot – Gold",
+      "hex": [
+        "#C62828",
+        "#D6AF36"
+      ]
+    },
+    {
+      "rank": 23,
+      "name": "Dunkelblau – Gold",
+      "hex": [
+        "#123B6D",
+        "#D6AF36"
+      ]
+    },
+    {
+      "rank": 24,
+      "name": "Grün – Schwarz",
+      "hex": [
+        "#16804A",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 25,
+      "name": "Pink – Schwarz",
+      "hex": [
+        "#E85D9E",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 26,
+      "name": "Lila – Gold",
+      "hex": [
+        "#6B3A8E",
+        "#D6AF36"
+      ]
+    },
+    {
+      "rank": 27,
+      "name": "Petrol – Weiß",
+      "hex": [
+        "#176B70",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 28,
+      "name": "Himmelblau – Navy",
+      "hex": [
+        "#77C9F2",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 29,
+      "name": "Creme – Dunkelgrün",
+      "hex": [
+        "#F0E6CE",
+        "#164B35"
+      ]
+    },
+    {
+      "rank": 30,
+      "name": "Kupfer – Schwarz",
+      "hex": [
+        "#B66A3C",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 31,
+      "name": "Karmesinrot – Weiß",
+      "hex": [
+        "#B5122B",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 32,
+      "name": "Mint – Dunkelgrün",
+      "hex": [
+        "#A8DCC5",
+        "#164B35"
+      ]
+    },
+    {
+      "rank": 33,
+      "name": "Gelb – Navy",
+      "hex": [
+        "#F2D21B",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 34,
+      "name": "Orange – Navy",
+      "hex": [
+        "#F07818",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 35,
+      "name": "Silber – Navy",
+      "hex": [
+        "#C4CBD3",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 36,
+      "name": "Gold – Weiß",
+      "hex": [
+        "#D6AF36",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 37,
+      "name": "Bordeaux – Creme",
+      "hex": [
+        "#70263D",
+        "#F0E6CE"
+      ]
+    },
+    {
+      "rank": 38,
+      "name": "Schwarz – Rot",
+      "hex": [
+        "#171717",
+        "#D93636"
+      ]
+    },
+    {
+      "rank": 39,
+      "name": "Kobaltblau – Gelb",
+      "hex": [
+        "#1647A5",
+        "#F2D21B"
+      ]
+    },
+    {
+      "rank": 40,
+      "name": "Dunkelbraun – Creme",
+      "hex": [
+        "#51382B",
+        "#F0E6CE"
+      ]
+    },
+    {
+      "rank": 41,
+      "name": "Tannengrün – Rot",
+      "hex": [
+        "#155B3B",
+        "#C62828"
+      ]
+    },
+    {
+      "rank": 42,
+      "name": "Lavendel – Navy",
+      "hex": [
+        "#B7A3D8",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 43,
+      "name": "Koralle – Dunkelblau",
+      "hex": [
+        "#F07868",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 44,
+      "name": "Türkis – Weiß",
+      "hex": [
+        "#28B7B0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 45,
+      "name": "Olivgrün – Creme",
+      "hex": [
+        "#68733A",
+        "#F0E6CE"
+      ]
+    },
+    {
+      "rank": 46,
+      "name": "Magenta – Weiß",
+      "hex": [
+        "#C21872",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 47,
+      "name": "Schiefergrau – Orange",
+      "hex": [
+        "#59636E",
+        "#F07818"
+      ]
+    },
+    {
+      "rank": 48,
+      "name": "Navy – Rot",
+      "hex": [
+        "#142B4A",
+        "#C62828"
+      ]
+    },
+    {
+      "rank": 49,
+      "name": "Hellgrün – Schwarz",
+      "hex": [
+        "#8BCB45",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 50,
+      "name": "Royalblau – Rot",
+      "hex": [
+        "#174EA6",
+        "#C62828"
+      ]
+    },
+    {
+      "rank": 51,
+      "name": "Sand – Navy",
+      "hex": [
+        "#D8C6A2",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 52,
+      "name": "Dunkelviolett – Silber",
+      "hex": [
+        "#45265F",
+        "#C4CBD3"
+      ]
+    },
+    {
+      "rank": 53,
+      "name": "Petrol – Gold",
+      "hex": [
+        "#176B70",
+        "#D6AF36"
+      ]
+    },
+    {
+      "rank": 54,
+      "name": "Ziegelrot – Creme",
+      "hex": [
+        "#A84632",
+        "#F0E6CE"
+      ]
+    },
+    {
+      "rank": 55,
+      "name": "Waldgrün – Hellblau",
+      "hex": [
+        "#164B35",
+        "#78C6E8"
+      ]
+    },
+    {
+      "rank": 56,
+      "name": "Pflaume – Creme",
+      "hex": [
+        "#65324E",
+        "#F0E6CE"
+      ]
+    },
+    {
+      "rank": 57,
+      "name": "Anthrazit – Weiß",
+      "hex": [
+        "#343A40",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 58,
+      "name": "Neongrün – Schwarz",
+      "hex": [
+        "#B6E532",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 59,
+      "name": "Neonorange – Navy",
+      "hex": [
+        "#FF6A00",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 60,
+      "name": "Türkis – Koralle",
+      "hex": [
+        "#28B7B0",
+        "#F07868"
+      ]
+    },
+    {
+      "rank": 61,
+      "name": "Hellgrau – Rot",
+      "hex": [
+        "#C4CBD3",
+        "#C62828"
+      ]
+    },
+    {
+      "rank": 62,
+      "name": "Navy – Creme",
+      "hex": [
+        "#142B4A",
+        "#F0E6CE"
+      ]
+    },
+    {
+      "rank": 63,
+      "name": "Rot – Hellblau",
+      "hex": [
+        "#C62828",
+        "#78C6E8"
+      ]
+    },
+    {
+      "rank": 64,
+      "name": "Gelb – Dunkelgrün",
+      "hex": [
+        "#F2D21B",
+        "#164B35"
+      ]
+    },
+    {
+      "rank": 65,
+      "name": "Flieder – Weiß",
+      "hex": [
+        "#B7A3D8",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 66,
+      "name": "Braun – Gold",
+      "hex": [
+        "#654321",
+        "#D6AF37"
+      ]
+    },
+    {
+      "rank": 67,
+      "name": "Mint – Navy",
+      "hex": [
+        "#A8DCC5",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 68,
+      "name": "Dunkelgrau – Gold",
+      "hex": [
+        "#343A40",
+        "#D6AF37"
+      ]
+    },
+    {
+      "rank": 69,
+      "name": "Cyan – Schwarz",
+      "hex": [
+        "#00A6C7",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 70,
+      "name": "Rosa – Navy",
+      "hex": [
+        "#E89AB8",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 71,
+      "name": "Limette – Dunkelblau",
+      "hex": [
+        "#A8D82D",
+        "#123B6D"
+      ]
+    },
+    {
+      "rank": 72,
+      "name": "Burgunderrot – Schwarz",
+      "hex": [
+        "#70263D",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 73,
+      "name": "Stahlblau – Weiß",
+      "hex": [
+        "#527A9B",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 74,
+      "name": "Creme – Schwarz",
+      "hex": [
+        "#F0E6CE",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 75,
+      "name": "Dunkelgrün – Hellgrau",
+      "hex": [
+        "#164B35",
+        "#C4CBD3"
+      ]
+    },
+    {
+      "rank": 76,
+      "name": "Rot – Beige",
+      "hex": [
+        "#C62828",
+        "#E8D9BC"
+      ]
+    },
+    {
+      "rank": 77,
+      "name": "Blau – Türkis",
+      "hex": [
+        "#1767A8",
+        "#28B7B0"
+      ]
+    },
+    {
+      "rank": 78,
+      "name": "Orange – Weiß",
+      "hex": [
+        "#F07818",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 79,
+      "name": "Violett – Schwarz",
+      "hex": [
+        "#673A8E",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 80,
+      "name": "Gold – Navy",
+      "hex": [
+        "#D6AF36",
+        "#142B4A"
+      ]
+    },
+    {
+      "rank": 81,
+      "name": "Gelb – Rot",
+      "hex": [
+        "#F2D21B",
+        "#C62828"
+      ]
+    },
+    {
+      "rank": 82,
+      "name": "Grün – Gelb",
+      "hex": [
+        "#16804A",
+        "#F2D21B"
+      ]
+    },
+    {
+      "rank": 83,
+      "name": "Silber – Schwarz",
+      "hex": [
+        "#C4CBD3",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 84,
+      "name": "Hellblau – Rot",
+      "hex": [
+        "#78C6E8",
+        "#C62828"
+      ]
+    },
+    {
+      "rank": 85,
+      "name": "Neonpink – Schwarz",
+      "hex": [
+        "#FF4FA3",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 86,
+      "name": "Neonblau – Schwarz",
+      "hex": [
+        "#21B8E8",
+        "#171717"
+      ]
+    },
+    {
+      "rank": 87,
+      "name": "Beige – Dunkelblau",
+      "hex": [
+        "#D8C6A2",
+        "#123B6D"
+      ]
+    },
+    {
+      "rank": 88,
+      "name": "Dunkelrot – Gold",
+      "hex": [
+        "#8F1D2C",
+        "#D6AF36"
+      ]
+    },
+    {
+      "rank": 89,
+      "name": "Flaschengrün – Weiß",
+      "hex": [
+        "#0E5A43",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 90,
+      "name": "Lavendel – Creme",
+      "hex": [
+        "#B7A3D8",
+        "#F0E6CE"
+      ]
+    },
+    {
+      "rank": 91,
+      "name": "Schwarz – Türkis",
+      "hex": [
+        "#171717",
+        "#28B7B0"
+      ]
+    },
+    {
+      "rank": 92,
+      "name": "Koralle – Weiß",
+      "hex": [
+        "#F07868",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 93,
+      "name": "Ocker – Dunkelblau",
+      "hex": [
+        "#C28A24",
+        "#123B6D"
+      ]
+    },
+    {
+      "rank": 94,
+      "name": "Grau – Hellblau",
+      "hex": [
+        "#A7ADB4",
+        "#78C6E8"
+      ]
+    },
+    {
+      "rank": 95,
+      "name": "Dunkelbraun – Hellblau",
+      "hex": [
+        "#51382B",
+        "#78C6E8"
+      ]
+    },
+    {
+      "rank": 96,
+      "name": "Rot – Violett",
+      "hex": [
+        "#C62828",
+        "#673A8E"
+      ]
+    },
+    {
+      "rank": 97,
+      "name": "Gelb – Weiß",
+      "hex": [
+        "#F2D21B",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "rank": 98,
+      "name": "Hellgrün – Hellblau",
+      "hex": [
+        "#8BCB45",
+        "#78C6E8"
+      ]
+    },
+    {
+      "rank": 99,
+      "name": "Pastellrosa – Mint",
+      "hex": [
+        "#E8AFC5",
+        "#A8DCC5"
+      ]
+    },
+    {
+      "rank": 100,
+      "name": "Neongelb – Neonpink",
+      "hex": [
+        "#E7F000",
+        "#FF4FA3"
+      ]
+    }
+  ],
+  "crestPatterns": [
+    {
+      "rank": 1,
+      "name": "Diagonalstreifen",
+      "detail": "Dynamisch, klassisch und leicht in Vereinsfarben umzusetzen."
+    },
+    {
+      "rank": 2,
+      "name": "Längsstreifen",
+      "detail": "Zeitloser Fußball-Look mit klarer Struktur."
+    },
+    {
+      "rank": 3,
+      "name": "Querstreifen",
+      "detail": "Kräftig und traditionell; ideal für breite Wappenflächen."
+    },
+    {
+      "rank": 4,
+      "name": "Schräg geteilte Fläche",
+      "detail": "Modern und beweglich, ohne unruhig zu wirken."
+    },
+    {
+      "rank": 5,
+      "name": "Vertikale Zweiteilung",
+      "detail": "Sehr klar und perfekt für zwei Hauptfarben."
+    },
+    {
+      "rank": 6,
+      "name": "Horizontale Zweiteilung",
+      "detail": "Klassische, gut lesbare Flächenaufteilung."
+    },
+    {
+      "rank": 7,
+      "name": "Chevron / V-Winkel",
+      "detail": "Sportlich und markant mit starkem Zentrum."
+    },
+    {
+      "rank": 8,
+      "name": "Rautenraster",
+      "detail": "Traditionell, dekorativ und wiedererkennbar."
+    },
+    {
+      "rank": 9,
+      "name": "Schachbrettmuster",
+      "detail": "Mutig und ikonisch, braucht klare Begrenzungen."
+    },
+    {
+      "rank": 10,
+      "name": "Dezenter Farbverlauf",
+      "detail": "Modern und hochwertig, wenn sparsam eingesetzt."
+    },
+    {
+      "rank": 11,
+      "name": "Zentraler Mittelstreifen",
+      "detail": "Lenkt den Blick auf Symbol oder Initialen."
+    },
+    {
+      "rank": 12,
+      "name": "Doppelter Mittelstreifen",
+      "detail": "Prägnant und traditionsreich."
+    },
+    {
+      "rank": 13,
+      "name": "Dreifachstreifen",
+      "detail": "Sportlich und rhythmisch."
+    },
+    {
+      "rank": 14,
+      "name": "Seitliche Streifenbahnen",
+      "detail": "Lässt die Mitte für ein großes Symbol frei."
+    },
+    {
+      "rank": 15,
+      "name": "Diagonale Schärpe",
+      "detail": "Elegant und dynamisch, besonders mit Schriftzug."
+    },
+    {
+      "rank": 16,
+      "name": "Doppelte Diagonalschärpe",
+      "detail": "Auffällig und gut für moderne Identitäten."
+    },
+    {
+      "rank": 17,
+      "name": "Kreuzteilung",
+      "detail": "Vier klare Felder mit klassischem Wappencharakter."
+    },
+    {
+      "rank": 18,
+      "name": "Viertelteilung",
+      "detail": "Ideal für mehrere lokale oder historische Bezüge."
+    },
+    {
+      "rank": 19,
+      "name": "Zentrales Medaillon",
+      "detail": "Gibt dem Wappen einen starken Mittelpunkt."
+    },
+    {
+      "rank": 20,
+      "name": "Kreis im Schild",
+      "detail": "Verbindet klassische Schildform mit klarer Innenfläche."
+    },
+    {
+      "rank": 21,
+      "name": "Konzentrische Ringe",
+      "detail": "Symmetrisch und emblematisch."
+    },
+    {
+      "rank": 22,
+      "name": "Radiale Teilung",
+      "detail": "Strahlt vom Mittelpunkt aus und wirkt energiegeladen."
+    },
+    {
+      "rank": 23,
+      "name": "Sonnenstrahlen",
+      "detail": "Optimistisch, traditionsreich und dekorativ."
+    },
+    {
+      "rank": 24,
+      "name": "Sternenfeld",
+      "detail": "Gut für Stadt- oder Regionalbezüge."
+    },
+    {
+      "rank": 25,
+      "name": "Punktmuster",
+      "detail": "Dezent modern und gut als Hintergrundtextur."
+    },
+    {
+      "rank": 26,
+      "name": "Kleine Rauten",
+      "detail": "Elegante Textur mit klassischer Sportoptik."
+    },
+    {
+      "rank": 27,
+      "name": "Große Rauten",
+      "detail": "Markant und geometrisch."
+    },
+    {
+      "rank": 28,
+      "name": "Wellenlinien",
+      "detail": "Ideal für Fluss-, Küsten- oder Hafenstädte."
+    },
+    {
+      "rank": 29,
+      "name": "Horizontale Wellen",
+      "detail": "Ruhig, maritim und regional interpretierbar."
+    },
+    {
+      "rank": 30,
+      "name": "Zickzacklinien",
+      "detail": "Energiegeladen und kantig."
+    },
+    {
+      "rank": 31,
+      "name": "Blitzlinien",
+      "detail": "Vermitteln Tempo und Stärke."
+    },
+    {
+      "rank": 32,
+      "name": "Flammenmuster",
+      "detail": "Intensiv und leidenschaftlich, sparsam einsetzen."
+    },
+    {
+      "rank": 33,
+      "name": "Federtextur",
+      "detail": "Leicht und dynamisch."
+    },
+    {
+      "rank": 34,
+      "name": "Schuppenmuster",
+      "detail": "Passend zu Drachen, Fischen oder Reptilienmotiven."
+    },
+    {
+      "rank": 35,
+      "name": "Tierfell-Flecken",
+      "detail": "Wild und auffällig, eher für mutige Designs."
+    },
+    {
+      "rank": 36,
+      "name": "Zweifarbiges Camouflage",
+      "detail": "Modern und robust, kann Details verschlucken."
+    },
+    {
+      "rank": 37,
+      "name": "Pixel-Camouflage",
+      "detail": "Digitaler, junger Look."
+    },
+    {
+      "rank": 38,
+      "name": "Pixelblöcke",
+      "detail": "Geometrisch und individuell."
+    },
+    {
+      "rank": 39,
+      "name": "Mosaikfelder",
+      "detail": "Künstlerisch und gut für Stadtgeschichte."
+    },
+    {
+      "rank": 40,
+      "name": "Bauhaus-Geometrie",
+      "detail": "Reduziert, modern und sauber."
+    },
+    {
+      "rank": 41,
+      "name": "Art-déco-Fächer",
+      "detail": "Elegant und traditionsbewusst."
+    },
+    {
+      "rank": 42,
+      "name": "Gotische Spitzbögen",
+      "detail": "Historisch und passend zu alten Städten."
+    },
+    {
+      "rank": 43,
+      "name": "Zinnenmauer-Muster",
+      "detail": "Verbindet Wappenoptik mit Stadtbefestigung."
+    },
+    {
+      "rank": 44,
+      "name": "Backsteinmuster",
+      "detail": "Urban und bodenständig."
+    },
+    {
+      "rank": 45,
+      "name": "Steinblockmuster",
+      "detail": "Historisch und robust."
+    },
+    {
+      "rank": 46,
+      "name": "Holzmaserung",
+      "detail": "Natürlich, regional und ungewöhnlich."
+    },
+    {
+      "rank": 47,
+      "name": "Wabenmuster",
+      "detail": "Modern, kompakt und technisch."
+    },
+    {
+      "rank": 48,
+      "name": "Hexagonraster",
+      "detail": "Geordnet und sportlich."
+    },
+    {
+      "rank": 49,
+      "name": "Dreiecksraster",
+      "detail": "Dynamisch und geometrisch."
+    },
+    {
+      "rank": 50,
+      "name": "Trapezfelder",
+      "detail": "Kantig und modern."
+    },
+    {
+      "rank": 51,
+      "name": "Polygon-Mosaik",
+      "detail": "Individuell, aber nicht zu kleinteilig."
+    },
+    {
+      "rank": 52,
+      "name": "Asymmetrische Farbblöcke",
+      "detail": "Modern und eigenständig."
+    },
+    {
+      "rank": 53,
+      "name": "Symmetrische Farbblöcke",
+      "detail": "Ausgewogen und klassisch."
+    },
+    {
+      "rank": 54,
+      "name": "Großes diagonales Farbband",
+      "detail": "Starkes grafisches Element mit Bewegung."
+    },
+    {
+      "rank": 55,
+      "name": "Schmale diagonale Linien",
+      "detail": "Dezent dynamisch und gut kombinierbar."
+    },
+    {
+      "rank": 56,
+      "name": "Gebrochene Streifen",
+      "detail": "Modern und etwas aggressiver."
+    },
+    {
+      "rank": 57,
+      "name": "Überlappende Bänder",
+      "detail": "Erzeugen Tiefe und Bewegung."
+    },
+    {
+      "rank": 58,
+      "name": "Umrandetes Innenfeld",
+      "detail": "Setzt das Hauptsymbol deutlich in Szene."
+    },
+    {
+      "rank": 59,
+      "name": "Doppelter Rahmen",
+      "detail": "Traditionell und hochwertig."
+    },
+    {
+      "rank": 60,
+      "name": "Dreifacher Rahmen",
+      "detail": "Dekorativ, aber noch kontrollierbar."
+    },
+    {
+      "rank": 61,
+      "name": "Wappen im Wappen",
+      "detail": "Klassisch für Stadtteile oder Vereinsfusionen."
+    },
+    {
+      "rank": 62,
+      "name": "Zentrales Schildfeld",
+      "detail": "Gibt dem Hauptmotiv eine eigene Bühne."
+    },
+    {
+      "rank": 63,
+      "name": "Geteilte obere Kopfzeile",
+      "detail": "Gut für Gründungsjahr oder Initialen."
+    },
+    {
+      "rank": 64,
+      "name": "Geteiltes Fußfeld",
+      "detail": "Platz für Motto oder Jahreszahl."
+    },
+    {
+      "rank": 65,
+      "name": "Farbige Ecken",
+      "detail": "Dezente Akzente an den Schildrändern."
+    },
+    {
+      "rank": 66,
+      "name": "Farbige Seitenfelder",
+      "detail": "Rahmen die zentrale Bildfläche."
+    },
+    {
+      "rank": 67,
+      "name": "Farbige Schildspitze",
+      "detail": "Lenkt den Blick nach unten."
+    },
+    {
+      "rank": 68,
+      "name": "Farbiger Schildkopf",
+      "detail": "Klassisch und gut für Schrift."
+    },
+    {
+      "rank": 69,
+      "name": "Farbige Basis",
+      "detail": "Schafft optisches Gewicht am unteren Rand."
+    },
+    {
+      "rank": 70,
+      "name": "Kreisförmige Segmente",
+      "detail": "Modernes Emblem mit klarer Bewegung."
+    },
+    {
+      "rank": 71,
+      "name": "Halbkreis-Hintergrund",
+      "detail": "Weich und gut für ein zentrales Motiv."
+    },
+    {
+      "rank": 72,
+      "name": "Bogenförmige Streifen",
+      "detail": "Eleganter als gerade Streifen."
+    },
+    {
+      "rank": 73,
+      "name": "Geschwungene Teilung",
+      "detail": "Organisch und eigenständig."
+    },
+    {
+      "rank": 74,
+      "name": "S-förmige Teilung",
+      "detail": "Fließend und auffällig."
+    },
+    {
+      "rank": 75,
+      "name": "Wellenförmige Diagonale",
+      "detail": "Dynamisch, besonders für Wasserstädte."
+    },
+    {
+      "rank": 76,
+      "name": "Zwei gekreuzte Bänder",
+      "detail": "Traditioneller Heraldik-Look."
+    },
+    {
+      "rank": 77,
+      "name": "Kreuzmuster",
+      "detail": "Starkes historisches Symbolfeld."
+    },
+    {
+      "rank": 78,
+      "name": "Andreaskreuz-Muster",
+      "detail": "Markant und symmetrisch."
+    },
+    {
+      "rank": 79,
+      "name": "Mittelkreuz mit vier Feldern",
+      "detail": "Sehr klassisch, aber visuell dicht."
+    },
+    {
+      "rank": 80,
+      "name": "Schmale Randstreifen",
+      "detail": "Kleine Details ohne überladenen Hintergrund."
+    },
+    {
+      "rank": 81,
+      "name": "Breiter Außenrand",
+      "detail": "Sorgt für starke Fernwirkung."
+    },
+    {
+      "rank": 82,
+      "name": "Kontrastierende Innenkontur",
+      "detail": "Macht das Wappen auf Trikots gut erkennbar."
+    },
+    {
+      "rank": 83,
+      "name": "Dünne Liniengravur",
+      "detail": "Fein und hochwertig, klein aber weniger lesbar."
+    },
+    {
+      "rank": 84,
+      "name": "Gravurstruktur",
+      "detail": "Historischer Charakter ohne Fotorealismus."
+    },
+    {
+      "rank": 85,
+      "name": "Schatten-Silhouette",
+      "detail": "Modern und klar, wenn nur eine Ebene genutzt wird."
+    },
+    {
+      "rank": 86,
+      "name": "Ton-in-Ton-Muster",
+      "detail": "Dezent und edel."
+    },
+    {
+      "rank": 87,
+      "name": "Negativform-Muster",
+      "detail": "Nutzt freie Flächen kreativ."
+    },
+    {
+      "rank": 88,
+      "name": "Aussparungsstreifen",
+      "detail": "Minimalistisch und prägnant."
+    },
+    {
+      "rank": 89,
+      "name": "Überkreuzte Streifen",
+      "detail": "Sportlich und geordnet."
+    },
+    {
+      "rank": 90,
+      "name": "Versetzte Streifen",
+      "detail": "Modern und asymmetrisch."
+    },
+    {
+      "rank": 91,
+      "name": "Unterbrochene Streifen",
+      "detail": "Leicht und dynamisch."
+    },
+    {
+      "rank": 92,
+      "name": "Schmale Mittelraute",
+      "detail": "Traditionell und elegant."
+    },
+    {
+      "rank": 93,
+      "name": "Große zentrale Raute",
+      "detail": "Starkes, ikonisches Zentrum."
+    },
+    {
+      "rank": 94,
+      "name": "Rautenband",
+      "detail": "Gut als dekorativer Rahmen."
+    },
+    {
+      "rank": 95,
+      "name": "Dreieckige Sonnenfläche",
+      "detail": "Geometrisch und energisch."
+    },
+    {
+      "rank": 96,
+      "name": "Fächerförmige Teilung",
+      "detail": "Strahlt Kraft und Bewegung aus."
+    },
+    {
+      "rank": 97,
+      "name": "Kreissegment-Muster",
+      "detail": "Modern und gut skalierbar."
+    },
+    {
+      "rank": 98,
+      "name": "Stilisierte Stadtkarte",
+      "detail": "Individuell, wenn vereinfacht gehalten."
+    },
+    {
+      "rank": 99,
+      "name": "Topografische Höhenlinien",
+      "detail": "Regional, modern und subtil."
+    },
+    {
+      "rank": 100,
+      "name": "Sternbild-Linien",
+      "detail": "Atmosphärisch und symbolisch."
+    }
+  ],
+  "crestSymbols": [
+    {
+      "rank": 1,
+      "name": "Löwe",
+      "detail": "Mut, Stärke und Tradition; eines der stärksten Wappentiere."
+    },
+    {
+      "rank": 2,
+      "name": "Adler",
+      "detail": "Freiheit, Macht und Weitblick; klassische Heraldik."
+    },
+    {
+      "rank": 3,
+      "name": "Drache",
+      "detail": "Kraftvoll, mystisch und extrem einprägsam."
+    },
+    {
+      "rank": 4,
+      "name": "Bär",
+      "detail": "Robust, bodenständig und regional vielseitig."
+    },
+    {
+      "rank": 5,
+      "name": "Wolf",
+      "detail": "Teamgeist, Wildheit und Zusammenhalt."
+    },
+    {
+      "rank": 6,
+      "name": "Pferd",
+      "detail": "Tempo, Eleganz und Stärke."
+    },
+    {
+      "rank": 7,
+      "name": "Stier",
+      "detail": "Kraft und Durchsetzungsvermögen."
+    },
+    {
+      "rank": 8,
+      "name": "Greif",
+      "detail": "Mythisch, majestätisch und heraldisch."
+    },
+    {
+      "rank": 9,
+      "name": "Falke",
+      "detail": "Schnelligkeit und Präzision."
+    },
+    {
+      "rank": 10,
+      "name": "Rabe",
+      "detail": "Intelligent, geheimnisvoll und markant."
+    },
+    {
+      "rank": 11,
+      "name": "Phönix",
+      "detail": "Neuanfang, Widerstandskraft und Aufstieg."
+    },
+    {
+      "rank": 12,
+      "name": "Schwert",
+      "detail": "Kampfgeist und Entschlossenheit; klare Form."
+    },
+    {
+      "rank": 13,
+      "name": "Krone",
+      "detail": "Tradition und königlicher Charakter."
+    },
+    {
+      "rank": 14,
+      "name": "Stern",
+      "detail": "Erfolg, Orientierung und sportliche Ambition."
+    },
+    {
+      "rank": 15,
+      "name": "Fußball",
+      "detail": "Direkter Fußballbezug und sofort verständlich."
+    },
+    {
+      "rank": 16,
+      "name": "Burg / Schloss",
+      "detail": "Stadtgeschichte, Schutz und Tradition."
+    },
+    {
+      "rank": 17,
+      "name": "Stadttor",
+      "detail": "Starker lokaler Bezug und klassische Silhouette."
+    },
+    {
+      "rank": 18,
+      "name": "Turm",
+      "detail": "Standfestigkeit und Stadtidentität."
+    },
+    {
+      "rank": 19,
+      "name": "Brücke",
+      "detail": "Verbindung, Zusammenhalt und regionale Geografie."
+    },
+    {
+      "rank": 20,
+      "name": "Flusswelle",
+      "detail": "Ideal für Flussstädte und klare Grafik."
+    },
+    {
+      "rank": 21,
+      "name": "Berg",
+      "detail": "Heimat, Beständigkeit und Natur."
+    },
+    {
+      "rank": 22,
+      "name": "Eiche",
+      "detail": "Wachstum, Verwurzelung und Stärke."
+    },
+    {
+      "rank": 23,
+      "name": "Eichenblatt",
+      "detail": "Tradition und Standhaftigkeit."
+    },
+    {
+      "rank": 24,
+      "name": "Lorbeerkranz",
+      "detail": "Erfolg und sportliche Auszeichnung."
+    },
+    {
+      "rank": 25,
+      "name": "Fackel",
+      "detail": "Leidenschaft und Inspiration."
+    },
+    {
+      "rank": 26,
+      "name": "Sonne",
+      "detail": "Energie, Hoffnung und Wiedererkennung."
+    },
+    {
+      "rank": 27,
+      "name": "Mond",
+      "detail": "Eigenständig und geheimnisvoll."
+    },
+    {
+      "rank": 28,
+      "name": "Kompass",
+      "detail": "Orientierung und regionale Identität."
+    },
+    {
+      "rank": 29,
+      "name": "Anker",
+      "detail": "Hafen, Treue und Stabilität."
+    },
+    {
+      "rank": 30,
+      "name": "Schiff",
+      "detail": "Seefahrt, Handel und Stadtgeschichte."
+    },
+    {
+      "rank": 31,
+      "name": "Leuchtturm",
+      "detail": "Orientierung und Küstenbezug."
+    },
+    {
+      "rank": 32,
+      "name": "Fisch",
+      "detail": "Fluss, Meer oder lokale Geschichte."
+    },
+    {
+      "rank": 33,
+      "name": "Wal",
+      "detail": "Kraft und maritimes Erbe."
+    },
+    {
+      "rank": 34,
+      "name": "Delphin",
+      "detail": "Beweglichkeit und Küstenbezug."
+    },
+    {
+      "rank": 35,
+      "name": "Hai",
+      "detail": "Dynamik und Stärke, eher modern."
+    },
+    {
+      "rank": 36,
+      "name": "Hirsch",
+      "detail": "Würde, Natur und Eleganz."
+    },
+    {
+      "rank": 37,
+      "name": "Wildschwein",
+      "detail": "Mut und robuste Regionalität."
+    },
+    {
+      "rank": 38,
+      "name": "Fuchs",
+      "detail": "Schlauheit und Wendigkeit."
+    },
+    {
+      "rank": 39,
+      "name": "Eberkopf",
+      "detail": "Kraftvoll und markant."
+    },
+    {
+      "rank": 40,
+      "name": "Hund",
+      "detail": "Treue und Zusammenhalt."
+    },
+    {
+      "rank": 41,
+      "name": "Schlange",
+      "detail": "Wandlung und Schutz; ungewöhnlich."
+    },
+    {
+      "rank": 42,
+      "name": "Greifenkopf",
+      "detail": "Prägnant und majestätisch."
+    },
+    {
+      "rank": 43,
+      "name": "Flügel",
+      "detail": "Tempo, Freiheit und Aufbruch."
+    },
+    {
+      "rank": 44,
+      "name": "Adlerkopf",
+      "detail": "Starke Silhouette und Fernwirkung."
+    },
+    {
+      "rank": 45,
+      "name": "Löwenkopf",
+      "detail": "Klassisch und ausdrucksstark."
+    },
+    {
+      "rank": 46,
+      "name": "Drachenkopf",
+      "detail": "Fantastisch und aggressiv-sportlich."
+    },
+    {
+      "rank": 47,
+      "name": "Pferdekopf",
+      "detail": "Tempo und Eleganz."
+    },
+    {
+      "rank": 48,
+      "name": "Bärenkopf",
+      "detail": "Kompakt und kraftvoll."
+    },
+    {
+      "rank": 49,
+      "name": "Wolfskopf",
+      "detail": "Moderner, starker Teamcharakter."
+    },
+    {
+      "rank": 50,
+      "name": "Eule",
+      "detail": "Weisheit und Nachtbezug."
+    },
+    {
+      "rank": 51,
+      "name": "Eichhörnchen",
+      "detail": "Lokaler Charme und Beweglichkeit."
+    },
+    {
+      "rank": 52,
+      "name": "Fledermaus",
+      "detail": "Nacht, Schnelligkeit und markante Flügel."
+    },
+    {
+      "rank": 53,
+      "name": "Schmetterling",
+      "detail": "Wandel und Leichtigkeit."
+    },
+    {
+      "rank": 54,
+      "name": "Biene",
+      "detail": "Fleiß, Gemeinschaft und Stadtbezug."
+    },
+    {
+      "rank": 55,
+      "name": "Ameise",
+      "detail": "Teamarbeit und Disziplin."
+    },
+    {
+      "rank": 56,
+      "name": "Widder",
+      "detail": "Energie und Angriffslust."
+    },
+    {
+      "rank": 57,
+      "name": "Ziege",
+      "detail": "Eigenständigkeit und regionale Symbolik."
+    },
+    {
+      "rank": 58,
+      "name": "Gämse",
+      "detail": "Alpine Heimat und Wendigkeit."
+    },
+    {
+      "rank": 59,
+      "name": "Steinbock",
+      "detail": "Ausdauer und Bergbezug."
+    },
+    {
+      "rank": 60,
+      "name": "Kranich",
+      "detail": "Eleganz und regionale Natur."
+    },
+    {
+      "rank": 61,
+      "name": "Storch",
+      "detail": "Heimat, Glück und Wiedererkennung."
+    },
+    {
+      "rank": 62,
+      "name": "Schwan",
+      "detail": "Eleganz und Wasserbezug."
+    },
+    {
+      "rank": 63,
+      "name": "Pfau",
+      "detail": "Stolz und auffällige Optik."
+    },
+    {
+      "rank": 64,
+      "name": "Hahn",
+      "detail": "Wachsamkeit und Kampfgeist."
+    },
+    {
+      "rank": 65,
+      "name": "Doppelschlüssel",
+      "detail": "Stadtgeschichte, Zugang und Verantwortung."
+    },
+    {
+      "rank": 66,
+      "name": "Schlüssel",
+      "detail": "Historisches Stadtsymbol und klare Form."
+    },
+    {
+      "rank": 67,
+      "name": "Rad",
+      "detail": "Industrie, Bewegung und Fortschritt."
+    },
+    {
+      "rank": 68,
+      "name": "Zahnrad",
+      "detail": "Arbeit, Industrie und Technik."
+    },
+    {
+      "rank": 69,
+      "name": "Hammer",
+      "detail": "Handwerk und Arbeitertradition."
+    },
+    {
+      "rank": 70,
+      "name": "Amboss",
+      "detail": "Beständigkeit und Handwerk."
+    },
+    {
+      "rank": 71,
+      "name": "Buch",
+      "detail": "Bildung und Kultur."
+    },
+    {
+      "rank": 72,
+      "name": "Feder",
+      "detail": "Wissen, Geschichte und Eleganz."
+    },
+    {
+      "rank": 73,
+      "name": "Brunnen",
+      "detail": "Stadtplatz, Wasser und Gemeinschaft."
+    },
+    {
+      "rank": 74,
+      "name": "Wasserrad",
+      "detail": "Fluss, Handwerk und Geschichte."
+    },
+    {
+      "rank": 75,
+      "name": "Mauerkrone",
+      "detail": "Städtische Selbstverwaltung und Geschichte."
+    },
+    {
+      "rank": 76,
+      "name": "Dreiturmkrone",
+      "detail": "Klassisches Stadtwappen-Element."
+    },
+    {
+      "rank": 77,
+      "name": "Stadtmauer",
+      "detail": "Schutz und historische Identität."
+    },
+    {
+      "rank": 78,
+      "name": "Tor mit Türmen",
+      "detail": "Gut als lokales Wahrzeichen."
+    },
+    {
+      "rank": 79,
+      "name": "Kirchturm",
+      "detail": "Historische Stadtsilhouette."
+    },
+    {
+      "rank": 80,
+      "name": "Rathaus",
+      "detail": "Stadtidentität und kommunale Geschichte."
+    },
+    {
+      "rank": 81,
+      "name": "Rathausuhr",
+      "detail": "Zeit, Tradition und Treffpunkt."
+    },
+    {
+      "rank": 82,
+      "name": "Amphitheater",
+      "detail": "Kultur und historische Architektur."
+    },
+    {
+      "rank": 83,
+      "name": "Säule",
+      "detail": "Klassik und Beständigkeit."
+    },
+    {
+      "rank": 84,
+      "name": "Weintraube",
+      "detail": "Weinbau und regionale Kultur."
+    },
+    {
+      "rank": 85,
+      "name": "Ähre",
+      "detail": "Landwirtschaft und Verwurzelung."
+    },
+    {
+      "rank": 86,
+      "name": "Apfel",
+      "detail": "Regionale Produkte und Natur."
+    },
+    {
+      "rank": 87,
+      "name": "Traubenblatt",
+      "detail": "Weinregion und Tradition."
+    },
+    {
+      "rank": 88,
+      "name": "Rose",
+      "detail": "Stadtname, Schönheit und Tradition."
+    },
+    {
+      "rank": 89,
+      "name": "Tulpe",
+      "detail": "Regionalität und klare Form."
+    },
+    {
+      "rank": 90,
+      "name": "Edelweiß",
+      "detail": "Alpine Identität."
+    },
+    {
+      "rank": 91,
+      "name": "Kiefer",
+      "detail": "Wald, Natur und Heimat."
+    },
+    {
+      "rank": 92,
+      "name": "Berggipfel mit Sonne",
+      "detail": "Heimat und Aufbruch."
+    },
+    {
+      "rank": 93,
+      "name": "Flamme",
+      "detail": "Leidenschaft und Energie."
+    },
+    {
+      "rank": 94,
+      "name": "Blitz",
+      "detail": "Tempo und Kraft."
+    },
+    {
+      "rank": 95,
+      "name": "Dreizack",
+      "detail": "Meer, Mythologie und Stärke."
+    },
+    {
+      "rank": 96,
+      "name": "Pfeil",
+      "detail": "Zielstrebigkeit und Vorwärtsdrang."
+    },
+    {
+      "rank": 97,
+      "name": "Gekreuzte Schwerter",
+      "detail": "Kampfgeist, eher martialisch."
+    },
+    {
+      "rank": 98,
+      "name": "Schild",
+      "detail": "Schutz und klassische Heraldik."
+    },
+    {
+      "rank": 99,
+      "name": "Initialen / Monogramm",
+      "detail": "Sehr gut für moderne, reduzierte Vereinswappen."
+    },
+    {
+      "rank": 100,
+      "name": "Stadtwappen-Siegel",
+      "detail": "Kompaktes historisches Zeichen mit hohem Wiedererkennungswert."
+    }
+  ],
+  "crestCities": [
+    {
+      "rank": 1,
+      "name": "Freiburg im Breisgau",
+      "detail": "Münster, Bächle, Schwarzwald und sonnige Stadtidentität."
+    },
+    {
+      "rank": 2,
+      "name": "Barcelona",
+      "detail": "Sagrada Família, Mittelmeer und starke Fußballkultur."
+    },
+    {
+      "rank": 3,
+      "name": "München",
+      "detail": "Frauenkirche, Isar, Alpenrand und starke Wiedererkennbarkeit."
+    },
+    {
+      "rank": 4,
+      "name": "Liverpool",
+      "detail": "Hafen, Liver Bird und markante Fußballtradition."
+    },
+    {
+      "rank": 5,
+      "name": "London",
+      "detail": "Tower Bridge, Themse und ikonische Wahrzeichen."
+    },
+    {
+      "rank": 6,
+      "name": "Rom",
+      "detail": "Antike, Säulen und unverwechselbare Geschichte."
+    },
+    {
+      "rank": 7,
+      "name": "Paris",
+      "detail": "Eiffelturm, Seine und elegante Stadtikonografie."
+    },
+    {
+      "rank": 8,
+      "name": "Hamburg",
+      "detail": "Hafen, Elbe, Speicherstadt und maritime Symbole."
+    },
+    {
+      "rank": 9,
+      "name": "Dortmund",
+      "detail": "Industriegeschichte, Stadion und Fußballidentität."
+    },
+    {
+      "rank": 10,
+      "name": "Stuttgart",
+      "detail": "Fernsehturm, Kessel, Weinberge und Automobilgeschichte."
+    },
+    {
+      "rank": 11,
+      "name": "Amsterdam",
+      "detail": "Grachten, Brücken und klare Stadtsymbole."
+    },
+    {
+      "rank": 12,
+      "name": "Venedig",
+      "detail": "Kanäle, Gondeln und Markuslöwe."
+    },
+    {
+      "rank": 13,
+      "name": "Lissabon",
+      "detail": "Tram, Hügel, Tejo und maritime Geschichte."
+    },
+    {
+      "rank": 14,
+      "name": "Porto",
+      "detail": "Douro, Brücken und Azulejo-Kunst."
+    },
+    {
+      "rank": 15,
+      "name": "Madrid",
+      "detail": "Königliche Architektur, Bär und Erdbeerbaum."
+    },
+    {
+      "rank": 16,
+      "name": "Sevilla",
+      "detail": "Giralda, Orangenbäume und andalusische Muster."
+    },
+    {
+      "rank": 17,
+      "name": "Mailand",
+      "detail": "Dom, Mode und starke geometrische Architektur."
+    },
+    {
+      "rank": 18,
+      "name": "Turin",
+      "detail": "Alpenkulisse, Mole Antonelliana und Industriegeschichte."
+    },
+    {
+      "rank": 19,
+      "name": "Neapel",
+      "detail": "Vesuv, Golf und mediterrane Bildsprache."
+    },
+    {
+      "rank": 20,
+      "name": "Florenz",
+      "detail": "Domkuppel, Renaissance und Lilie."
+    },
+    {
+      "rank": 21,
+      "name": "Dresden",
+      "detail": "Frauenkirche, Elbe und barocke Silhouette."
+    },
+    {
+      "rank": 22,
+      "name": "Berlin",
+      "detail": "Brandenburger Tor, Bär und Großstadtgeschichte."
+    },
+    {
+      "rank": 23,
+      "name": "Köln",
+      "detail": "Dom, Rhein und markante Stadtfarben."
+    },
+    {
+      "rank": 24,
+      "name": "Bremen",
+      "detail": "Stadtmusikanten, Weser und Hanse."
+    },
+    {
+      "rank": 25,
+      "name": "Nürnberg",
+      "detail": "Kaiserburg, Fachwerk und mittelalterliche Stadtmauer."
+    },
+    {
+      "rank": 26,
+      "name": "Leipzig",
+      "detail": "Völkerschlachtdenkmal, Musik und Messegeschichte."
+    },
+    {
+      "rank": 27,
+      "name": "Heidelberg",
+      "detail": "Schloss, Neckar und romantische Altstadt."
+    },
+    {
+      "rank": 28,
+      "name": "Augsburg",
+      "detail": "Fuggerei, Renaissance und Wasserwirtschaft."
+    },
+    {
+      "rank": 29,
+      "name": "Mainz",
+      "detail": "Dom, Rhein und Gutenberg-Tradition."
+    },
+    {
+      "rank": 30,
+      "name": "Trier",
+      "detail": "Porta Nigra und römisches Erbe."
+    },
+    {
+      "rank": 31,
+      "name": "Ulm",
+      "detail": "Münster, Donau und moderne Architektur."
+    },
+    {
+      "rank": 32,
+      "name": "Regensburg",
+      "detail": "Steinerne Brücke, Dom und mittelalterliche Altstadt."
+    },
+    {
+      "rank": 33,
+      "name": "Würzburg",
+      "detail": "Festung, Residenz und Weinberge."
+    },
+    {
+      "rank": 34,
+      "name": "Bonn",
+      "detail": "Beethoven, Rhein und ehemalige Hauptstadt."
+    },
+    {
+      "rank": 35,
+      "name": "Düsseldorf",
+      "detail": "Rheinturm, Rhein und moderne Architektur."
+    },
+    {
+      "rank": 36,
+      "name": "Essen",
+      "detail": "Industriekultur, Zeche Zollverein und Ruhrgebiet."
+    },
+    {
+      "rank": 37,
+      "name": "Bochum",
+      "detail": "Bergbaugeschichte, Förderturm und Ruhrgebiet."
+    },
+    {
+      "rank": 38,
+      "name": "Karlsruhe",
+      "detail": "Fächerstadt-Grundriss und Schloss."
+    },
+    {
+      "rank": 39,
+      "name": "Mannheim",
+      "detail": "Quadrate, Wasserturm und Industriegeschichte."
+    },
+    {
+      "rank": 40,
+      "name": "Freiberg",
+      "detail": "Bergbau, Silber und historische Altstadt."
+    },
+    {
+      "rank": 41,
+      "name": "Basel",
+      "detail": "Rhein, Münster und Dreiländereck."
+    },
+    {
+      "rank": 42,
+      "name": "Zürich",
+      "detail": "See, Alpenblick und Limmat."
+    },
+    {
+      "rank": 43,
+      "name": "Bern",
+      "detail": "Bär, Arkaden und Aare."
+    },
+    {
+      "rank": 44,
+      "name": "Genf",
+      "detail": "See, Jet d’Eau und internationale Geschichte."
+    },
+    {
+      "rank": 45,
+      "name": "Lausanne",
+      "detail": "Olympische Bewegung, See und Hügellage."
+    },
+    {
+      "rank": 46,
+      "name": "Wien",
+      "detail": "Stephansdom, Riesenrad und imperiale Architektur."
+    },
+    {
+      "rank": 47,
+      "name": "Salzburg",
+      "detail": "Festung, Mozart und Alpenkulisse."
+    },
+    {
+      "rank": 48,
+      "name": "Innsbruck",
+      "detail": "Goldenes Dachl und Bergpanorama."
+    },
+    {
+      "rank": 49,
+      "name": "Graz",
+      "detail": "Uhrturm, Mur und rote Dächer."
+    },
+    {
+      "rank": 50,
+      "name": "Prag",
+      "detail": "Karlsbrücke, Burg und Moldau."
+    },
+    {
+      "rank": 51,
+      "name": "Budapest",
+      "detail": "Parlament, Donau und Kettenbrücke."
+    },
+    {
+      "rank": 52,
+      "name": "Krakau",
+      "detail": "Wawel, Marktplatz und Drachenlegende."
+    },
+    {
+      "rank": 53,
+      "name": "Warschau",
+      "detail": "Meerjungfrau und moderne Skyline."
+    },
+    {
+      "rank": 54,
+      "name": "Danzig",
+      "detail": "Hafen, Krantor und Backsteingotik."
+    },
+    {
+      "rank": 55,
+      "name": "Kopenhagen",
+      "detail": "Nyhavn, Meerjungfrau und skandinavisches Design."
+    },
+    {
+      "rank": 56,
+      "name": "Stockholm",
+      "detail": "Inseln, Schären und Rathaus."
+    },
+    {
+      "rank": 57,
+      "name": "Oslo",
+      "detail": "Fjord, Oper und nordische Natur."
+    },
+    {
+      "rank": 58,
+      "name": "Helsinki",
+      "detail": "Dom, Hafen und klare nordische Formen."
+    },
+    {
+      "rank": 59,
+      "name": "Reykjavík",
+      "detail": "Vulkanlandschaft, Nordlicht und Hallgrímskirkja."
+    },
+    {
+      "rank": 60,
+      "name": "Athen",
+      "detail": "Akropolis und antike Säulen."
+    },
+    {
+      "rank": 61,
+      "name": "Thessaloniki",
+      "detail": "Weißer Turm und Hafen."
+    },
+    {
+      "rank": 62,
+      "name": "Istanbul",
+      "detail": "Bosporus, Hagia Sophia und Brücken."
+    },
+    {
+      "rank": 63,
+      "name": "Belgrad",
+      "detail": "Festung, Donau und Save."
+    },
+    {
+      "rank": 64,
+      "name": "Zagreb",
+      "detail": "Dächer, Kathedrale und Wappenmotive."
+    },
+    {
+      "rank": 65,
+      "name": "Split",
+      "detail": "Diokletianpalast und Adriaküste."
+    },
+    {
+      "rank": 66,
+      "name": "Dubrovnik",
+      "detail": "Stadtmauer und Adriaperle."
+    },
+    {
+      "rank": 67,
+      "name": "Sarajevo",
+      "detail": "Berge, Basare und Brücken."
+    },
+    {
+      "rank": 68,
+      "name": "Ljubljana",
+      "detail": "Drachenbrücke und Burg."
+    },
+    {
+      "rank": 69,
+      "name": "Bratislava",
+      "detail": "Burg und Donau."
+    },
+    {
+      "rank": 70,
+      "name": "Tallinn",
+      "detail": "Mittelalterliche Türme und Stadtmauer."
+    },
+    {
+      "rank": 71,
+      "name": "Riga",
+      "detail": "Jugendstil und Daugava."
+    },
+    {
+      "rank": 72,
+      "name": "Vilnius",
+      "detail": "Barocke Altstadt und Hügel."
+    },
+    {
+      "rank": 73,
+      "name": "Edinburgh",
+      "detail": "Burg, Felsen und schottische Heraldik."
+    },
+    {
+      "rank": 74,
+      "name": "Glasgow",
+      "detail": "Industrie, Clyde und Jugendstil."
+    },
+    {
+      "rank": 75,
+      "name": "Manchester",
+      "detail": "Industriegeschichte und Fußballkultur."
+    },
+    {
+      "rank": 76,
+      "name": "Birmingham",
+      "detail": "Kanäle, Industrie und moderne Skyline."
+    },
+    {
+      "rank": 77,
+      "name": "Newcastle upon Tyne",
+      "detail": "Tyne Bridge und industrielle Geschichte."
+    },
+    {
+      "rank": 78,
+      "name": "Dublin",
+      "detail": "Liffey, Brücken und keltische Motive."
+    },
+    {
+      "rank": 79,
+      "name": "Cork",
+      "detail": "Hafen, Fluss und maritime Geschichte."
+    },
+    {
+      "rank": 80,
+      "name": "Belfast",
+      "detail": "Werftgeschichte und Titanic-Bezug."
+    },
+    {
+      "rank": 81,
+      "name": "Cardiff",
+      "detail": "Schloss, Drache und walisische Identität."
+    },
+    {
+      "rank": 82,
+      "name": "Swansea",
+      "detail": "Küste, Hafen und walisische Symbole."
+    },
+    {
+      "rank": 83,
+      "name": "Marseille",
+      "detail": "Alter Hafen, Mittelmeer und Notre-Dame de la Garde."
+    },
+    {
+      "rank": 84,
+      "name": "Lyon",
+      "detail": "Flüsse, Altstadt und Löwenmotiv."
+    },
+    {
+      "rank": 85,
+      "name": "Bordeaux",
+      "detail": "Weinbau, Garonne und klassizistische Architektur."
+    },
+    {
+      "rank": 86,
+      "name": "Nizza",
+      "detail": "Promenade, Mittelmeer und Küstenfarben."
+    },
+    {
+      "rank": 87,
+      "name": "Toulouse",
+      "detail": "Backsteinarchitektur und Luftfahrt."
+    },
+    {
+      "rank": 88,
+      "name": "Nantes",
+      "detail": "Schloss, Loire und maritime Geschichte."
+    },
+    {
+      "rank": 89,
+      "name": "Monaco",
+      "detail": "Hafen, Felsen und Fürstenpalast."
+    },
+    {
+      "rank": 90,
+      "name": "Brüssel",
+      "detail": "Atomium, Grand-Place und belgische Heraldik."
+    },
+    {
+      "rank": 91,
+      "name": "Antwerpen",
+      "detail": "Hafen, Diamanten und Schelde."
+    },
+    {
+      "rank": 92,
+      "name": "Rotterdam",
+      "detail": "Hafen, moderne Architektur und Erasmusbrücke."
+    },
+    {
+      "rank": 93,
+      "name": "Den Haag",
+      "detail": "Regierungssitz, Strand und königliche Symbole."
+    },
+    {
+      "rank": 94,
+      "name": "Eindhoven",
+      "detail": "Design, Technik und Glühbirnen-Geschichte."
+    },
+    {
+      "rank": 95,
+      "name": "São Paulo",
+      "detail": "Großstadt-Skyline und urbane Identität."
+    },
+    {
+      "rank": 96,
+      "name": "Rio de Janeiro",
+      "detail": "Zuckerhut, Christusstatue und Küstenberge."
+    },
+    {
+      "rank": 97,
+      "name": "Buenos Aires",
+      "detail": "Obelisk, Tango und breite Boulevards."
+    },
+    {
+      "rank": 98,
+      "name": "Montevideo",
+      "detail": "Rambla, Hafen und Küstenstadtcharakter."
+    },
+    {
+      "rank": 99,
+      "name": "New York",
+      "detail": "Freiheitsstatue, Skyline und Brücken."
+    },
+    {
+      "rank": 100,
+      "name": "Chicago",
+      "detail": "Skyline, Fluss und Architekturgeschichte."
+    }
   ]
 }
