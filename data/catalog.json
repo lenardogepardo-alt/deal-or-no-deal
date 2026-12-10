@@ -1,0 +1,1684 @@
+{
+  "colors": [
+    {
+      "rank": 1,
+      "name": "Gold – Weiß"
+    },
+    {
+      "rank": 2,
+      "name": "Schwarz – Gold"
+    },
+    {
+      "rank": 3,
+      "name": "Dunkelblau – Weiß"
+    },
+    {
+      "rank": 4,
+      "name": "Schwarz – Weiß"
+    },
+    {
+      "rank": 5,
+      "name": "Dunkelgrün – Weiß"
+    },
+    {
+      "rank": 6,
+      "name": "Bordeaux – Gold"
+    },
+    {
+      "rank": 7,
+      "name": "Königsblau – Weiß"
+    },
+    {
+      "rank": 8,
+      "name": "Rot – Weiß"
+    },
+    {
+      "rank": 9,
+      "name": "Dunkelblau – Gold"
+    },
+    {
+      "rank": 10,
+      "name": "Violett – Weiß"
+    },
+    {
+      "rank": 11,
+      "name": "Weinrot – Weiß"
+    },
+    {
+      "rank": 12,
+      "name": "Schwarz – Rot"
+    },
+    {
+      "rank": 13,
+      "name": "Petrol – Weiß"
+    },
+    {
+      "rank": 14,
+      "name": "Creme – Bordeaux"
+    },
+    {
+      "rank": 15,
+      "name": "Hellblau – Weiß"
+    },
+    {
+      "rank": 16,
+      "name": "Grün – Weiß"
+    },
+    {
+      "rank": 17,
+      "name": "Orange – Schwarz"
+    },
+    {
+      "rank": 18,
+      "name": "Dunkelgrau – Neonlime"
+    },
+    {
+      "rank": 19,
+      "name": "Navy – Türkis"
+    },
+    {
+      "rank": 20,
+      "name": "Creme – Schwarz"
+    },
+    {
+      "rank": 21,
+      "name": "Rot – Schwarz"
+    },
+    {
+      "rank": 22,
+      "name": "Hellgrau – Schwarz"
+    },
+    {
+      "rank": 23,
+      "name": "Türkis – Weiß"
+    },
+    {
+      "rank": 24,
+      "name": "Royalblau – Gelb"
+    },
+    {
+      "rank": 25,
+      "name": "Dunkelgrün – Gold"
+    },
+    {
+      "rank": 26,
+      "name": "Lila – Schwarz"
+    },
+    {
+      "rank": 27,
+      "name": "Mint – Dunkelgrün"
+    },
+    {
+      "rank": 28,
+      "name": "Hellblau – Navy"
+    },
+    {
+      "rank": 29,
+      "name": "Koralle – Navy"
+    },
+    {
+      "rank": 30,
+      "name": "Beige – Dunkelgrün"
+    },
+    {
+      "rank": 31,
+      "name": "Schwarz – Türkis"
+    },
+    {
+      "rank": 32,
+      "name": "Weiß – Silber"
+    },
+    {
+      "rank": 33,
+      "name": "Rot – Gold"
+    },
+    {
+      "rank": 34,
+      "name": "Gelb – Schwarz"
+    },
+    {
+      "rank": 35,
+      "name": "Dunkelrot – Navy"
+    },
+    {
+      "rank": 36,
+      "name": "Lavendel – Weiß"
+    },
+    {
+      "rank": 37,
+      "name": "Petrol – Schwarz"
+    },
+    {
+      "rank": 38,
+      "name": "Smaragdgrün – Schwarz"
+    },
+    {
+      "rank": 39,
+      "name": "Himmelblau – Navy"
+    },
+    {
+      "rank": 40,
+      "name": "Orange – Navy"
+    },
+    {
+      "rank": 41,
+      "name": "Weiß – Rot"
+    },
+    {
+      "rank": 42,
+      "name": "Weiß – Grün"
+    },
+    {
+      "rank": 43,
+      "name": "Weiß – Navy"
+    },
+    {
+      "rank": 44,
+      "name": "Grau – Bordeaux"
+    },
+    {
+      "rank": 45,
+      "name": "Sand – Schwarz"
+    },
+    {
+      "rank": 46,
+      "name": "Dunkelblau – Rot"
+    },
+    {
+      "rank": 47,
+      "name": "Lime – Schwarz"
+    },
+    {
+      "rank": 48,
+      "name": "Türkis – Navy – Weiß"
+    },
+    {
+      "rank": 49,
+      "name": "Schwarz – Lila"
+    },
+    {
+      "rank": 50,
+      "name": "Weiß – Gold – Navy"
+    },
+    {
+      "rank": 51,
+      "name": "Dunkelgrün – Creme"
+    },
+    {
+      "rank": 52,
+      "name": "Rot – Navy – Weiß"
+    },
+    {
+      "rank": 53,
+      "name": "Blau – Silber"
+    },
+    {
+      "rank": 54,
+      "name": "Gelb – Navy"
+    },
+    {
+      "rank": 55,
+      "name": "Pink – Schwarz"
+    },
+    {
+      "rank": 56,
+      "name": "Magenta – Navy"
+    },
+    {
+      "rank": 57,
+      "name": "Orange – Weiß"
+    },
+    {
+      "rank": 58,
+      "name": "Mint – Weiß"
+    },
+    {
+      "rank": 59,
+      "name": "Grau – Neonorange"
+    },
+    {
+      "rank": 60,
+      "name": "Dunkelbraun – Creme"
+    },
+    {
+      "rank": 61,
+      "name": "Cyan – Schwarz"
+    },
+    {
+      "rank": 62,
+      "name": "Bordeaux – Navy"
+    },
+    {
+      "rank": 63,
+      "name": "Flaschengrün – Gold – Weiß"
+    },
+    {
+      "rank": 64,
+      "name": "Kobaltblau – Orange"
+    },
+    {
+      "rank": 65,
+      "name": "Rot – Creme"
+    },
+    {
+      "rank": 66,
+      "name": "Violett – Gold"
+    },
+    {
+      "rank": 67,
+      "name": "Weiß – Mint – Navy"
+    },
+    {
+      "rank": 68,
+      "name": "Grau – Schwarz – Weiß"
+    },
+    {
+      "rank": 69,
+      "name": "Oliv – Creme"
+    },
+    {
+      "rank": 70,
+      "name": "Blau – Gelb – Weiß"
+    },
+    {
+      "rank": 71,
+      "name": "Türkis – Koralle"
+    },
+    {
+      "rank": 72,
+      "name": "Dunkelrot – Schwarz"
+    },
+    {
+      "rank": 73,
+      "name": "Hellgrün – Weiß"
+    },
+    {
+      "rank": 74,
+      "name": "Navy – Neonorange"
+    },
+    {
+      "rank": 75,
+      "name": "Schwarz – Kupfer"
+    },
+    {
+      "rank": 76,
+      "name": "Weiß – Roségold"
+    },
+    {
+      "rank": 77,
+      "name": "Lila – Türkis"
+    },
+    {
+      "rank": 78,
+      "name": "Gelb – Weiß"
+    },
+    {
+      "rank": 79,
+      "name": "Rot – Blau"
+    },
+    {
+      "rank": 80,
+      "name": "Grün – Gelb"
+    },
+    {
+      "rank": 81,
+      "name": "Braun – Orange"
+    },
+    {
+      "rank": 82,
+      "name": "Pink – Weiß"
+    },
+    {
+      "rank": 83,
+      "name": "Neonlime – Schwarz – Weiß"
+    },
+    {
+      "rank": 84,
+      "name": "Neonorange – Schwarz"
+    },
+    {
+      "rank": 85,
+      "name": "Neongelb – Navy"
+    },
+    {
+      "rank": 86,
+      "name": "Neonpink – Schwarz"
+    },
+    {
+      "rank": 87,
+      "name": "Neonblau – Schwarz"
+    },
+    {
+      "rank": 88,
+      "name": "Neongrün – Weiß"
+    },
+    {
+      "rank": 89,
+      "name": "Neongelb – Neonorange"
+    },
+    {
+      "rank": 90,
+      "name": "Rot – Pink"
+    },
+    {
+      "rank": 91,
+      "name": "Lila – Orange"
+    },
+    {
+      "rank": 92,
+      "name": "Hellgrün – Pink"
+    },
+    {
+      "rank": 93,
+      "name": "Neongrün – Knallpink"
+    },
+    {
+      "rank": 94,
+      "name": "Neongelb – Knallpink – Orange"
+    },
+    {
+      "rank": 95,
+      "name": "Neongrün – Neonorange"
+    },
+    {
+      "rank": 96,
+      "name": "Neonpink – Neongelb"
+    },
+    {
+      "rank": 97,
+      "name": "2.8/10"
+    },
+    {
+      "rank": 98,
+      "name": "Regenbogen-Neonmix"
+    },
+    {
+      "rank": 99,
+      "name": "Neonblau – Knallpink"
+    },
+    {
+      "rank": 100,
+      "name": "Signalgelb – Signalrot"
+    }
+  ],
+  "patterns": [
+    {
+      "rank": 1,
+      "name": "Klassische Längsstreifen"
+    },
+    {
+      "rank": 2,
+      "name": "Breite Mittelbahn"
+    },
+    {
+      "rank": 3,
+      "name": "Halb/halb vertikal"
+    },
+    {
+      "rank": 4,
+      "name": "Diagonale Schärpe"
+    },
+    {
+      "rank": 5,
+      "name": "Ton-in-Ton-Jacquard"
+    },
+    {
+      "rank": 6,
+      "name": "Feine Nadelstreifen"
+    },
+    {
+      "rank": 7,
+      "name": "Querstreifen breit"
+    },
+    {
+      "rank": 8,
+      "name": "Querstreifen schmal"
+    },
+    {
+      "rank": 9,
+      "name": "Raglan-Kontrastärmel"
+    },
+    {
+      "rank": 10,
+      "name": "Kontrast-Schulterpartie"
+    },
+    {
+      "rank": 11,
+      "name": "Farbblock Brust"
+    },
+    {
+      "rank": 12,
+      "name": "Zentraler vertikaler Streifen"
+    },
+    {
+      "rank": 13,
+      "name": "Zwei breite Längsbahnen"
+    },
+    {
+      "rank": 14,
+      "name": "Schmale Seitenbahnen"
+    },
+    {
+      "rank": 15,
+      "name": "Diagonal geteilte Brust"
+    },
+    {
+      "rank": 16,
+      "name": "Schachbrett groß"
+    },
+    {
+      "rank": 17,
+      "name": "Schachbrett klein"
+    },
+    {
+      "rank": 18,
+      "name": "Chevron / V-Form"
+    },
+    {
+      "rank": 19,
+      "name": "V-förmiger Brustbereich"
+    },
+    {
+      "rank": 20,
+      "name": "Senkrechte Seitenstreifen"
+    },
+    {
+      "rank": 21,
+      "name": "Brustband horizontal"
+    },
+    {
+      "rank": 22,
+      "name": "Zweifarbige Ärmel"
+    },
+    {
+      "rank": 23,
+      "name": "Kontrastkragen und Ärmelbündchen"
+    },
+    {
+      "rank": 24,
+      "name": "Asymmetrische Farbteilung"
+    },
+    {
+      "rank": 25,
+      "name": "Breite Diagonalstreifen"
+    },
+    {
+      "rank": 26,
+      "name": "Dünne Diagonalstreifen"
+    },
+    {
+      "rank": 27,
+      "name": "Schräg verlaufende Farbblöcke"
+    },
+    {
+      "rank": 28,
+      "name": "Farbverlauf zweifarbig"
+    },
+    {
+      "rank": 29,
+      "name": "Geteilte Ärmel links/rechts"
+    },
+    {
+      "rank": 30,
+      "name": "Linke/rechte Trikot-Hälfte"
+    },
+    {
+      "rank": 31,
+      "name": "Brust- und Bauchteilung"
+    },
+    {
+      "rank": 32,
+      "name": "Breiter Querbalken auf Brust"
+    },
+    {
+      "rank": 33,
+      "name": "Doppelter Bruststreifen"
+    },
+    {
+      "rank": 34,
+      "name": "Dünner Mittelstreifen"
+    },
+    {
+      "rank": 35,
+      "name": "Mittelbahn mit feinen Seitenlinien"
+    },
+    {
+      "rank": 36,
+      "name": "Seitliche Farbkeile"
+    },
+    {
+      "rank": 37,
+      "name": "Schulterpasse quer"
+    },
+    {
+      "rank": 38,
+      "name": "Kontrastpasse am oberen Rücken"
+    },
+    {
+      "rank": 39,
+      "name": "Zweifarbige Brusttaschen-Optik"
+    },
+    {
+      "rank": 40,
+      "name": "Zickzack-Streifen"
+    },
+    {
+      "rank": 41,
+      "name": "Wellenlinien"
+    },
+    {
+      "rank": 42,
+      "name": "Geometrische Dreiecke"
+    },
+    {
+      "rank": 43,
+      "name": "Große diagonale Blöcke"
+    },
+    {
+      "rank": 44,
+      "name": "Kleine geometrische Muster"
+    },
+    {
+      "rank": 45,
+      "name": "Pixelmuster"
+    },
+    {
+      "rank": 46,
+      "name": "Zweifarbige Rauten"
+    },
+    {
+      "rank": 47,
+      "name": "Rauten seitlich"
+    },
+    {
+      "rank": 48,
+      "name": "Wabenmuster Ton-in-Ton"
+    },
+    {
+      "rank": 49,
+      "name": "Streifen mit wechselnder Breite"
+    },
+    {
+      "rank": 50,
+      "name": "Unterbrochene Längsstreifen"
+    },
+    {
+      "rank": 51,
+      "name": "Unterbrochene Querstreifen"
+    },
+    {
+      "rank": 52,
+      "name": "Zwei breite Seitenstreifen vorne"
+    },
+    {
+      "rank": 53,
+      "name": "Zentrale Farbfläche mit Außenstreifen"
+    },
+    {
+      "rank": 54,
+      "name": "Mehrere schmale Bruststreifen"
+    },
+    {
+      "rank": 55,
+      "name": "Vertikale Blockstreifen ungleich"
+    },
+    {
+      "rank": 56,
+      "name": "Asymmetrische Schärpe"
+    },
+    {
+      "rank": 57,
+      "name": "Doppelte Diagonalschärpe"
+    },
+    {
+      "rank": 58,
+      "name": "Kreuzförmige Farbteilung"
+    },
+    {
+      "rank": 59,
+      "name": "Zentrales großes Rechteck"
+    },
+    {
+      "rank": 60,
+      "name": "Horizontale Farbblöcke in drei Zonen"
+    },
+    {
+      "rank": 61,
+      "name": "Vertikale Farbblöcke in drei Zonen"
+    },
+    {
+      "rank": 62,
+      "name": "Schmale Kontrastlinie an Seitennaht"
+    },
+    {
+      "rank": 63,
+      "name": "Kontraststreifen an den Flanken"
+    },
+    {
+      "rank": 64,
+      "name": "Kontraststreifen über den Ärmeln"
+    },
+    {
+      "rank": 65,
+      "name": "Zweifarbige Ärmel mit Mittelstreifen"
+    },
+    {
+      "rank": 66,
+      "name": "Kontrast-Schulterstreifen"
+    },
+    {
+      "rank": 67,
+      "name": "Große Schulterblöcke"
+    },
+    {
+      "rank": 68,
+      "name": "Farbige Seitenfelder"
+    },
+    {
+      "rank": 69,
+      "name": "Seitliche Dreiecks-Einsätze"
+    },
+    {
+      "rank": 70,
+      "name": "Farbkeil vom Kragen zur Seite"
+    },
+    {
+      "rank": 71,
+      "name": "Schräg geteilte Ärmel"
+    },
+    {
+      "rank": 72,
+      "name": "Ein Ärmel pro Farbe"
+    },
+    {
+      "rank": 73,
+      "name": "Zweifarbige Brust mit Mittelnaht"
+    },
+    {
+      "rank": 74,
+      "name": "Zweifarbige Rückenhälften"
+    },
+    {
+      "rank": 75,
+      "name": "Großes diagonales Dreieck auf Brust"
+    },
+    {
+      "rank": 76,
+      "name": "Kleine Dreiecke als Allover-Muster"
+    },
+    {
+      "rank": 77,
+      "name": "Pixel-Camouflage"
+    },
+    {
+      "rank": 78,
+      "name": "Klassische Camouflage zweifarbig"
+    },
+    {
+      "rank": 79,
+      "name": "Wellenförmige Querteilung"
+    },
+    {
+      "rank": 80,
+      "name": "Zwei versetzte Querbalken"
+    },
+    {
+      "rank": 81,
+      "name": "Breiter Block auf einer Brustseite"
+    },
+    {
+      "rank": 82,
+      "name": "Halb/halb diagonal"
+    },
+    {
+      "rank": 83,
+      "name": "Schmale diagonale Brustbänder"
+    },
+    {
+      "rank": 84,
+      "name": "Kreuzschraffur zweifarbig"
+    },
+    {
+      "rank": 85,
+      "name": "Starkes Zickzack-Allover"
+    },
+    {
+      "rank": 86,
+      "name": "Dichte Mini-Streifen"
+    },
+    {
+      "rank": 87,
+      "name": "Unregelmäßige Streifen"
+    },
+    {
+      "rank": 88,
+      "name": "Unregelmäßige Farbflächen"
+    },
+    {
+      "rank": 89,
+      "name": "Farb-Spritzer zweifarbig"
+    },
+    {
+      "rank": 90,
+      "name": "Marmorierung zweifarbig"
+    },
+    {
+      "rank": 91,
+      "name": "Abstrakte Pinselstriche"
+    },
+    {
+      "rank": 92,
+      "name": "Große Blockstreifen mit harten Kanten"
+    },
+    {
+      "rank": 93,
+      "name": "Wechselnde Streifenrichtungen"
+    },
+    {
+      "rank": 94,
+      "name": "Überkreuzte Diagonalbänder"
+    },
+    {
+      "rank": 95,
+      "name": "Geometrische Splitter"
+    },
+    {
+      "rank": 96,
+      "name": "Dichte Rauten-Allover"
+    },
+    {
+      "rank": 97,
+      "name": "Kleinteiliges Schachbrett-Allover"
+    },
+    {
+      "rank": 98,
+      "name": "Tarnfleck-Allover"
+    },
+    {
+      "rank": 99,
+      "name": "Neonartige Zickzack-Flächen"
+    },
+    {
+      "rank": 100,
+      "name": "Chaotischer Split-Print"
+    }
+  ],
+  "clubs": [
+    {
+      "rank": 1,
+      "name": "FC Barcelona"
+    },
+    {
+      "rank": 2,
+      "name": "Paris Saint-Germain"
+    },
+    {
+      "rank": 3,
+      "name": "Real Madrid"
+    },
+    {
+      "rank": 4,
+      "name": "Arsenal FC"
+    },
+    {
+      "rank": 5,
+      "name": "Liverpool FC"
+    },
+    {
+      "rank": 6,
+      "name": "Inter Mailand"
+    },
+    {
+      "rank": 7,
+      "name": "Manchester United"
+    },
+    {
+      "rank": 8,
+      "name": "AC Mailand"
+    },
+    {
+      "rank": 9,
+      "name": "Boca Juniors"
+    },
+    {
+      "rank": 10,
+      "name": "Ajax Amsterdam"
+    },
+    {
+      "rank": 11,
+      "name": "Manchester City"
+    },
+    {
+      "rank": 12,
+      "name": "Bayern München"
+    },
+    {
+      "rank": 13,
+      "name": "Juventus Turin"
+    },
+    {
+      "rank": 14,
+      "name": "Borussia Dortmund"
+    },
+    {
+      "rank": 15,
+      "name": "Flamengo"
+    },
+    {
+      "rank": 16,
+      "name": "Chelsea FC"
+    },
+    {
+      "rank": 17,
+      "name": "Inter Miami"
+    },
+    {
+      "rank": 18,
+      "name": "Atlético Madrid"
+    },
+    {
+      "rank": 19,
+      "name": "River Plate"
+    },
+    {
+      "rank": 20,
+      "name": "SSC Neapel"
+    },
+    {
+      "rank": 21,
+      "name": "Galatasaray"
+    },
+    {
+      "rank": 22,
+      "name": "Tottenham Hotspur"
+    },
+    {
+      "rank": 23,
+      "name": "AS Roma"
+    },
+    {
+      "rank": 24,
+      "name": "Celtic FC"
+    },
+    {
+      "rank": 25,
+      "name": "Benfica"
+    },
+    {
+      "rank": 26,
+      "name": "Olympique Marseille"
+    },
+    {
+      "rank": 27,
+      "name": "Sporting CP"
+    },
+    {
+      "rank": 28,
+      "name": "Fenerbahçe"
+    },
+    {
+      "rank": 29,
+      "name": "Club América"
+    },
+    {
+      "rank": 30,
+      "name": "FC Porto"
+    },
+    {
+      "rank": 31,
+      "name": "Palmeiras"
+    },
+    {
+      "rank": 32,
+      "name": "São Paulo FC"
+    },
+    {
+      "rank": 33,
+      "name": "Santos FC"
+    },
+    {
+      "rank": 34,
+      "name": "Newcastle United"
+    },
+    {
+      "rank": 35,
+      "name": "Besiktas"
+    },
+    {
+      "rank": 36,
+      "name": "Chivas Guadalajara"
+    },
+    {
+      "rank": 37,
+      "name": "Athletic Club Bilbao"
+    },
+    {
+      "rank": 38,
+      "name": "Aston Villa"
+    },
+    {
+      "rank": 39,
+      "name": "Feyenoord Rotterdam"
+    },
+    {
+      "rank": 40,
+      "name": "Hamburger SV"
+    },
+    {
+      "rank": 41,
+      "name": "Corinthians"
+    },
+    {
+      "rank": 42,
+      "name": "Al-Nassr"
+    },
+    {
+      "rank": 43,
+      "name": "AS Monaco"
+    },
+    {
+      "rank": 44,
+      "name": "PSV Eindhoven"
+    },
+    {
+      "rank": 45,
+      "name": "Eintracht Frankfurt"
+    },
+    {
+      "rank": 46,
+      "name": "Lazio Rom"
+    },
+    {
+      "rank": 47,
+      "name": "Valencia CF"
+    },
+    {
+      "rank": 48,
+      "name": "Al-Hilal"
+    },
+    {
+      "rank": 49,
+      "name": "Sevilla FC"
+    },
+    {
+      "rank": 50,
+      "name": "Al Ahly"
+    },
+    {
+      "rank": 51,
+      "name": "Rangers FC"
+    },
+    {
+      "rank": 52,
+      "name": "AC Florenz"
+    },
+    {
+      "rank": 53,
+      "name": "Bayer Leverkusen"
+    },
+    {
+      "rank": 54,
+      "name": "Real Sociedad"
+    },
+    {
+      "rank": 55,
+      "name": "Fluminense"
+    },
+    {
+      "rank": 56,
+      "name": "Schalke 04"
+    },
+    {
+      "rank": 57,
+      "name": "Borussia"
+    },
+    {
+      "rank": 58,
+      "name": "VfB Stuttgart"
+    },
+    {
+      "rank": 59,
+      "name": "Atalanta Bergamo"
+    },
+    {
+      "rank": 60,
+      "name": "Olympiacos"
+    },
+    {
+      "rank": 61,
+      "name": "LA Galaxy"
+    },
+    {
+      "rank": 62,
+      "name": "Grêmio"
+    },
+    {
+      "rank": 63,
+      "name": "Roter Stern Belgrad"
+    },
+    {
+      "rank": 64,
+      "name": "Pumas UNAM"
+    },
+    {
+      "rank": 65,
+      "name": "Botafogo"
+    },
+    {
+      "rank": 66,
+      "name": "Panathinaikos"
+    },
+    {
+      "rank": 67,
+      "name": "Vasco da Gama"
+    },
+    {
+      "rank": 68,
+      "name": "Independiente"
+    },
+    {
+      "rank": 69,
+      "name": "Los Angeles FC"
+    },
+    {
+      "rank": 70,
+      "name": "Olympique Lyon"
+    },
+    {
+      "rank": 71,
+      "name": "Dinamo Zagreb"
+    },
+    {
+      "rank": 72,
+      "name": "Trabzonspor"
+    },
+    {
+      "rank": 73,
+      "name": "West Ham United"
+    },
+    {
+      "rank": 74,
+      "name": "Nottingham Forest"
+    },
+    {
+      "rank": 75,
+      "name": "Werder Bremen"
+    },
+    {
+      "rank": 76,
+      "name": "Racing Club"
+    },
+    {
+      "rank": 77,
+      "name": "CF Monterrey"
+    },
+    {
+      "rank": 78,
+      "name": "Atlético Mineiro"
+    },
+    {
+      "rank": 79,
+      "name": "Internacional Porto Alegre Brasilien"
+    },
+    {
+      "rank": 80,
+      "name": "Leeds United"
+    },
+    {
+      "rank": 81,
+      "name": "RC Lens"
+    },
+    {
+      "rank": 82,
+      "name": "1. FC Köln"
+    },
+    {
+      "rank": 83,
+      "name": "Tigres UANL"
+    },
+    {
+      "rank": 84,
+      "name": "Villarreal CF"
+    },
+    {
+      "rank": 85,
+      "name": "AS Saint-Étienne"
+    },
+    {
+      "rank": 86,
+      "name": "Everton"
+    },
+    {
+      "rank": 87,
+      "name": "Wolverhampton"
+    },
+    {
+      "rank": 88,
+      "name": "RB Leipzig"
+    },
+    {
+      "rank": 89,
+      "name": "Lille OSC"
+    },
+    {
+      "rank": 90,
+      "name": "New York City FC"
+    },
+    {
+      "rank": 91,
+      "name": "Seattle Sounders"
+    },
+    {
+      "rank": 92,
+      "name": "Sunderland AFC"
+    },
+    {
+      "rank": 93,
+      "name": "Girona FC"
+    },
+    {
+      "rank": 94,
+      "name": "1. FC Kaiserslautern"
+    },
+    {
+      "rank": 95,
+      "name": "Hertha BSC"
+    },
+    {
+      "rank": 96,
+      "name": "VfL Wolfsburg"
+    },
+    {
+      "rank": 97,
+      "name": "Pachuca"
+    },
+    {
+      "rank": 98,
+      "name": "RCD Espanyol"
+    },
+    {
+      "rank": 99,
+      "name": "Burnley FC"
+    },
+    {
+      "rank": 100,
+      "name": "Coritiba"
+    }
+  ],
+  "sponsors": [
+    {
+      "rank": 1,
+      "name": "Ferrari"
+    },
+    {
+      "rank": 2,
+      "name": "Porsche"
+    },
+    {
+      "rank": 3,
+      "name": "Red Bull"
+    },
+    {
+      "rank": 4,
+      "name": "Mercedes-Benz"
+    },
+    {
+      "rank": 5,
+      "name": "Rolex"
+    },
+    {
+      "rank": 6,
+      "name": "Spotify"
+    },
+    {
+      "rank": 7,
+      "name": "PlayStation"
+    },
+    {
+      "rank": 8,
+      "name": "BMW"
+    },
+    {
+      "rank": 9,
+      "name": "Emirates"
+    },
+    {
+      "rank": 10,
+      "name": "Coca-Cola"
+    },
+    {
+      "rank": 11,
+      "name": "EA Sports"
+    },
+    {
+      "rank": 12,
+      "name": "Lufthansa"
+    },
+    {
+      "rank": 13,
+      "name": "Apple"
+    },
+    {
+      "rank": 14,
+      "name": "Netflix"
+    },
+    {
+      "rank": 15,
+      "name": "Google"
+    },
+    {
+      "rank": 16,
+      "name": "Samsung"
+    },
+    {
+      "rank": 17,
+      "name": "Audi"
+    },
+    {
+      "rank": 18,
+      "name": "Lamborghini"
+    },
+    {
+      "rank": 19,
+      "name": "Qatar Airways"
+    },
+    {
+      "rank": 20,
+      "name": "Deutsche Telekom"
+    },
+    {
+      "rank": 21,
+      "name": "Volkswagen"
+    },
+    {
+      "rank": 22,
+      "name": "YouTube"
+    },
+    {
+      "rank": 23,
+      "name": "Amazon"
+    },
+    {
+      "rank": 24,
+      "name": "Mastercard"
+    },
+    {
+      "rank": 25,
+      "name": "Visa"
+    },
+    {
+      "rank": 26,
+      "name": "Pirelli"
+    },
+    {
+      "rank": 27,
+      "name": "DHL"
+    },
+    {
+      "rank": 28,
+      "name": "Kärcher"
+    },
+    {
+      "rank": 29,
+      "name": "Lego"
+    },
+    {
+      "rank": 30,
+      "name": "Nintendo"
+    },
+    {
+      "rank": 31,
+      "name": "Uber"
+    },
+    {
+      "rank": 32,
+      "name": "PayPal"
+    },
+    {
+      "rank": 33,
+      "name": "FedEx"
+    },
+    {
+      "rank": 34,
+      "name": "Shell"
+    },
+    {
+      "rank": 35,
+      "name": "Castrol"
+    },
+    {
+      "rank": 36,
+      "name": "Goodyear"
+    },
+    {
+      "rank": 37,
+      "name": "Opel"
+    },
+    {
+      "rank": 38,
+      "name": "Škoda"
+    },
+    {
+      "rank": 39,
+      "name": "Toyota"
+    },
+    {
+      "rank": 40,
+      "name": "Honda"
+    },
+    {
+      "rank": 41,
+      "name": "BOSS"
+    },
+    {
+      "rank": 42,
+      "name": "Allianz"
+    },
+    {
+      "rank": 43,
+      "name": "Deutsche Bank"
+    },
+    {
+      "rank": 44,
+      "name": "Sparkasse"
+    },
+    {
+      "rank": 45,
+      "name": "REWE"
+    },
+    {
+      "rank": 46,
+      "name": "Lidl"
+    },
+    {
+      "rank": 47,
+      "name": "Edeka"
+    },
+    {
+      "rank": 48,
+      "name": "IKEA"
+    },
+    {
+      "rank": 49,
+      "name": "Aldi"
+    },
+    {
+      "rank": 50,
+      "name": "McDonald's"
+    },
+    {
+      "rank": 51,
+      "name": "Burger King"
+    },
+    {
+      "rank": 52,
+      "name": "KFC"
+    },
+    {
+      "rank": 53,
+      "name": "M&M;'s"
+    },
+    {
+      "rank": 54,
+      "name": "Milka"
+    },
+    {
+      "rank": 55,
+      "name": "Haribo"
+    },
+    {
+      "rank": 56,
+      "name": "Nivea"
+    },
+    {
+      "rank": 57,
+      "name": "Wiesenhof"
+    },
+    {
+      "rank": 58,
+      "name": "EnBW"
+    },
+    {
+      "rank": 59,
+      "name": "E.ON"
+    },
+    {
+      "rank": 60,
+      "name": "ERGO"
+    },
+    {
+      "rank": 61,
+      "name": "DEVK"
+    },
+    {
+      "rank": 62,
+      "name": "Volksbank"
+    },
+    {
+      "rank": 63,
+      "name": "Commerzbank"
+    },
+    {
+      "rank": 64,
+      "name": "Targobank"
+    },
+    {
+      "rank": 65,
+      "name": "Postbank"
+    },
+    {
+      "rank": 66,
+      "name": "Würth"
+    },
+    {
+      "rank": 67,
+      "name": "Hornbach"
+    },
+    {
+      "rank": 68,
+      "name": "OBI"
+    },
+    {
+      "rank": 69,
+      "name": "Hagebau"
+    },
+    {
+      "rank": 70,
+      "name": "Toom"
+    },
+    {
+      "rank": 71,
+      "name": "Check24"
+    },
+    {
+      "rank": 72,
+      "name": "FlixBus"
+    },
+    {
+      "rank": 73,
+      "name": "Lieferando"
+    },
+    {
+      "rank": 74,
+      "name": "HelloFresh"
+    },
+    {
+      "rank": 75,
+      "name": "TUI"
+    },
+    {
+      "rank": 76,
+      "name": "Microsoft"
+    },
+    {
+      "rank": 77,
+      "name": "Bosch"
+    },
+    {
+      "rank": 78,
+      "name": "Miele"
+    },
+    {
+      "rank": 79,
+      "name": "Siemens"
+    },
+    {
+      "rank": 80,
+      "name": "Deutsche Bahn"
+    },
+    {
+      "rank": 81,
+      "name": "Post"
+    },
+    {
+      "rank": 82,
+      "name": "dm"
+    },
+    {
+      "rank": 83,
+      "name": "Rossmann"
+    },
+    {
+      "rank": 84,
+      "name": "Jack Wolfskin"
+    },
+    {
+      "rank": 85,
+      "name": "The North Face"
+    },
+    {
+      "rank": 86,
+      "name": "Kia"
+    },
+    {
+      "rank": 87,
+      "name": "Hyundai"
+    },
+    {
+      "rank": 88,
+      "name": "T-Mobile"
+    },
+    {
+      "rank": 89,
+      "name": "Kaufland"
+    },
+    {
+      "rank": 90,
+      "name": "Penny"
+    },
+    {
+      "rank": 91,
+      "name": "Netto"
+    },
+    {
+      "rank": 92,
+      "name": "Möbelhaus XXXLutz"
+    },
+    {
+      "rank": 93,
+      "name": "Adidas"
+    },
+    {
+      "rank": 94,
+      "name": "Nike"
+    },
+    {
+      "rank": 95,
+      "name": "Puma"
+    },
+    {
+      "rank": 96,
+      "name": "New Balance"
+    },
+    {
+      "rank": 97,
+      "name": "Under Armour"
+    },
+    {
+      "rank": 98,
+      "name": "Kappa"
+    },
+    {
+      "rank": 99,
+      "name": "Umbro"
+    },
+    {
+      "rank": 100,
+      "name": "Hummel"
+    }
+  ],
+  "makers": [
+    {
+      "rank": 1,
+      "name": "adidas"
+    },
+    {
+      "rank": 2,
+      "name": "Nike"
+    },
+    {
+      "rank": 3,
+      "name": "Puma"
+    },
+    {
+      "rank": 4,
+      "name": "adidas Originals"
+    },
+    {
+      "rank": 5,
+      "name": "Jordan Brand"
+    },
+    {
+      "rank": 6,
+      "name": "New Balance"
+    },
+    {
+      "rank": 7,
+      "name": "Under Armour"
+    },
+    {
+      "rank": 8,
+      "name": "Kappa"
+    },
+    {
+      "rank": 9,
+      "name": "Umbro"
+    },
+    {
+      "rank": 10,
+      "name": "Hummel"
+    },
+    {
+      "rank": 11,
+      "name": "Macron"
+    },
+    {
+      "rank": 12,
+      "name": "Joma"
+    },
+    {
+      "rank": 13,
+      "name": "Castore"
+    },
+    {
+      "rank": 14,
+      "name": "Mizuno"
+    },
+    {
+      "rank": 15,
+      "name": "Reebok"
+    },
+    {
+      "rank": 16,
+      "name": "Lotto"
+    },
+    {
+      "rank": 17,
+      "name": "Erreà"
+    },
+    {
+      "rank": 18,
+      "name": "Uhlsport"
+    }
+  ]
+}
