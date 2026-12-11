@@ -68,3 +68,7 @@ body.christmas-active .primary-action{background:linear-gradient(110deg,#9c292d,
  .mode-layout>.mini-mode{min-height:145px}
  .mode-layout>.christmas-mode{min-height:217.5px}
 }
+
+/* Fix: grid rows may be tall, but individual mode cards must keep their own heights. */
+.mode-layout>.mini-mode,
+.mode-layout>.mode-card{height:auto;align-self:start}
