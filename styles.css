@@ -69,6 +69,38 @@ body.christmas-active .primary-action{background:linear-gradient(110deg,#9c292d,
  .mode-layout>.christmas-mode{min-height:217.5px}
 }
 
-/* Fix: grid rows may be tall, but individual mode cards must keep their own heights. */
-.mode-layout>.mini-mode,
-.mode-layout>.mode-card{height:auto;align-self:start}
+
+/* Final home layout: Classic gets its own full-width hero row; all other modes form a clean grid below. */
+.mode-layout{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:start;
+  grid-auto-rows:auto;
+  gap:13px;
+}
+.mode-layout>.mode-card.primary{
+  grid-column:1 / -1;
+  min-height:320px;
+  height:auto;
+}
+.mode-layout>.mini-mode{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  min-height:184px;
+  height:auto;
+}
+.mode-layout>.mini-mode .mode-start{margin-top:auto}
+.mode-layout>.christmas-mode{min-height:276px;height:auto}
+@media(max-width:760px){
+  .mode-layout{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .mode-layout>.mode-card.primary{grid-column:1 / -1;min-height:270px}
+  .mode-layout>.mini-mode{min-height:166px}
+  .mode-layout>.christmas-mode{min-height:249px}
+}
+@media(max-width:420px){
+  .mode-layout{grid-template-columns:1fr}
+  .mode-layout>.mode-card.primary{grid-column:1;min-height:250px}
+  .mode-layout>.mini-mode{min-height:145px}
+  .mode-layout>.christmas-mode{min-height:217.5px}
+}
