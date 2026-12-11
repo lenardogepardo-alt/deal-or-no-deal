@@ -50,3 +50,21 @@ body.christmas-active .primary-action{background:linear-gradient(110deg,#9c292d,
 @media(max-width:420px){.mode-layout{grid-template-columns:1fr}.mode-card.primary,.mini-mode,.christmas-mode{min-height:145px}}
 @media(max-width:760px){.mode-card.primary{min-height:190px}.mini-mode{min-height:166px}.christmas-mode{min-height:182px}}
 @media(max-width:420px){.mode-card.primary{min-height:165px}.mini-mode{min-height:145px}.christmas-mode{min-height:155px}}
+
+/* Home screen hierarchy: Classic is the largest card; Christmas is 1.5x standard modes. */
+.mode-layout{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;grid-auto-rows:minmax(184px,auto);gap:13px}
+.mode-card.primary{grid-column:span 2;min-height:320px}
+.mode-layout>.mini-mode{min-height:184px;height:100%}
+.mode-layout>.christmas-mode{min-height:276px;height:100%}
+@media(max-width:760px){
+ .mode-layout{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;grid-auto-rows:minmax(166px,auto)}
+ .mode-card.primary{grid-column:span 2;min-height:270px}
+ .mode-layout>.mini-mode{min-height:166px}
+ .mode-layout>.christmas-mode{min-height:249px}
+}
+@media(max-width:420px){
+ .mode-layout{grid-template-columns:1fr;grid-auto-rows:auto}
+ .mode-card.primary{grid-column:span 1;min-height:250px}
+ .mode-layout>.mini-mode{min-height:145px}
+ .mode-layout>.christmas-mode{min-height:217.5px}
+}
