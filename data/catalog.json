@@ -4090,5 +4090,9448 @@
       "name": "Chicago",
       "detail": "Skyline, Fluss und Architekturgeschichte."
     }
+  ],
+  "shoeColors": [
+    {
+      "rank": 1,
+      "name": "Cremeweiß – Bordeaux – Gold"
+    },
+    {
+      "rank": 2,
+      "name": "Türkis – Kupfer – Schwarz"
+    },
+    {
+      "rank": 3,
+      "name": "Neonpink – Dunkelgrün – Silber"
+    },
+    {
+      "rank": 4,
+      "name": "Eisblau – Violett – Chrom"
+    },
+    {
+      "rank": 5,
+      "name": "Schwarz – Voltgelb – Weiß"
+    },
+    {
+      "rank": 6,
+      "name": "Perlweiß – Königsblau – Silber"
+    },
+    {
+      "rank": 7,
+      "name": "Mitternachtsblau – Roségold – Creme"
+    },
+    {
+      "rank": 8,
+      "name": "Koralle – Navy – Eisweiß"
+    },
+    {
+      "rank": 9,
+      "name": "Lavendel – Graphit – Neonlime"
+    },
+    {
+      "rank": 10,
+      "name": "Signalorange – Anthrazit – Silber"
+    },
+    {
+      "rank": 11,
+      "name": "Champagner – Dunkelbraun – Gold"
+    },
+    {
+      "rank": 12,
+      "name": "Mint – Petrol – Weiß"
+    },
+    {
+      "rank": 13,
+      "name": "Rubinrot – Schwarz – Platin"
+    },
+    {
+      "rank": 14,
+      "name": "Smaragd – Elfenbein – Kupfer"
+    },
+    {
+      "rank": 15,
+      "name": "Flieder – Türkis – Schwarz"
+    },
+    {
+      "rank": 16,
+      "name": "Neongrün – Marineblau – Weiß"
+    },
+    {
+      "rank": 17,
+      "name": "Himmelblau – Magenta – Silber"
+    },
+    {
+      "rank": 18,
+      "name": "Sandbeige – Waldgrün – Gold"
+    },
+    {
+      "rank": 19,
+      "name": "Candyrot – Weiß – Chrom"
+    },
+    {
+      "rank": 20,
+      "name": "Aubergine – Hellgrau – Neonpink"
+    },
+    {
+      "rank": 21,
+      "name": "Royalblau – Orange – Weiß"
+    },
+    {
+      "rank": 22,
+      "name": "Schiefergrau – Limette – Schwarz"
+    },
+    {
+      "rank": 23,
+      "name": "Pfirsich – Burgunderrot – Creme"
+    },
+    {
+      "rank": 24,
+      "name": "Cyan – Violett – Schwarz"
+    },
+    {
+      "rank": 25,
+      "name": "Goldgelb – Dunkelblau – Silber"
+    },
+    {
+      "rank": 26,
+      "name": "Frostweiß – Eisgrau – Türkis"
+    },
+    {
+      "rank": 27,
+      "name": "Dunkelrot – Rosa – Schwarz"
+    },
+    {
+      "rank": 28,
+      "name": "Kobaltblau – Silber – Neonorange"
+    },
+    {
+      "rank": 29,
+      "name": "Moosgrün – Beige – Schwarz"
+    },
+    {
+      "rank": 30,
+      "name": "Perlmutt – Petrol – Kupfer"
+    },
+    {
+      "rank": 31,
+      "name": "Neonviolett – Schwarz – Weiß"
+    },
+    {
+      "rank": 32,
+      "name": "Apricot – Himmelblau – Navy"
+    },
+    {
+      "rank": 33,
+      "name": "Graphit – Kupfer – Türkis"
+    },
+    {
+      "rank": 34,
+      "name": "Weinrot – Roségold – Schwarz"
+    },
+    {
+      "rank": 35,
+      "name": "Electric Blue – Volt – Weiß"
+    },
+    {
+      "rank": 36,
+      "name": "Creme – Salbeigrün – Bronze"
+    },
+    {
+      "rank": 37,
+      "name": "Magenta – Königsblau – Silber"
+    },
+    {
+      "rank": 38,
+      "name": "Schwarz – Smaragd – Gold"
+    },
+    {
+      "rank": 39,
+      "name": "Eisrosa – Anthrazit – Weiß"
+    },
+    {
+      "rank": 40,
+      "name": "Mandarine – Lila – Schwarz"
+    },
+    {
+      "rank": 41,
+      "name": "Polarweiß – Marine – Rot"
+    },
+    {
+      "rank": 42,
+      "name": "Bronze – Petrol – Elfenbein"
+    },
+    {
+      "rank": 43,
+      "name": "Neonkoralle – Dunkelviolett – Silber"
+    },
+    {
+      "rank": 44,
+      "name": "Jeansblau – Limette – Weiß"
+    },
+    {
+      "rank": 45,
+      "name": "Schokoladenbraun – Gold – Creme"
+    },
+    {
+      "rank": 46,
+      "name": "Kristallblau – Schwarz – Chrom"
+    },
+    {
+      "rank": 47,
+      "name": "Kirschrot – Eisblau – Weiß"
+    },
+    {
+      "rank": 48,
+      "name": "Neonorange – Waldgrün – Schwarz"
+    },
+    {
+      "rank": 49,
+      "name": "Silber – Lavendel – Navy"
+    },
+    {
+      "rank": 50,
+      "name": "Oliv – Magenta – Graphit"
+    },
+    {
+      "rank": 51,
+      "name": "Azur – Sonnengelb – Schwarz"
+    },
+    {
+      "rank": 52,
+      "name": "Bordeaux – Mint – Weiß"
+    },
+    {
+      "rank": 53,
+      "name": "Rosé – Dunkelgrau – Kupfer"
+    },
+    {
+      "rank": 54,
+      "name": "Violett – Voltgelb – Navy"
+    },
+    {
+      "rank": 55,
+      "name": "Weiß – Türkis – Kobaltblau"
+    },
+    {
+      "rank": 56,
+      "name": "Schwarz – Eisblau – Roségold"
+    },
+    {
+      "rank": 57,
+      "name": "Limette – Koralle – Dunkelblau"
+    },
+    {
+      "rank": 58,
+      "name": "Sand – Rostrot – Anthrazit"
+    },
+    {
+      "rank": 59,
+      "name": "Platin – Königsblau – Neonpink"
+    },
+    {
+      "rank": 60,
+      "name": "Petrol – Senfgelb – Creme"
+    },
+    {
+      "rank": 61,
+      "name": "Neonrot – Silber – Schwarz"
+    },
+    {
+      "rank": 62,
+      "name": "Helllila – Jadegrün – Weiß"
+    },
+    {
+      "rank": 63,
+      "name": "Tiefseegrün – Cyan – Chrom"
+    },
+    {
+      "rank": 64,
+      "name": "Gold – Karmesin – Schwarz"
+    },
+    {
+      "rank": 65,
+      "name": "Gletscherblau – Orange – Graphit"
+    },
+    {
+      "rank": 66,
+      "name": "Kirschblüte – Creme – Bronze"
+    },
+    {
+      "rank": 67,
+      "name": "Dunkelbraun – Türkis – Gold"
+    },
+    {
+      "rank": 68,
+      "name": "Weiß – Neonmint – Violett"
+    },
+    {
+      "rank": 69,
+      "name": "Nachtblau – Kupfer – Signalrot"
+    },
+    {
+      "rank": 70,
+      "name": "Rauchgrau – Neonpink – Weiß"
+    },
+    {
+      "rank": 71,
+      "name": "Ultramarin – Limette – Silber"
+    },
+    {
+      "rank": 72,
+      "name": "Koralle – Flieder – Navy"
+    },
+    {
+      "rank": 73,
+      "name": "Schwarz – Champagner – Türkis"
+    },
+    {
+      "rank": 74,
+      "name": "Eierschale – Rubin – Graphit"
+    },
+    {
+      "rank": 75,
+      "name": "Neonlime – Eisblau – Violett"
+    },
+    {
+      "rank": 76,
+      "name": "Rostorange – Petrol – Creme"
+    },
+    {
+      "rank": 77,
+      "name": "Silber – Karmesin – Königsblau"
+    },
+    {
+      "rank": 78,
+      "name": "Dunkelgrün – Lavendel – Weiß"
+    },
+    {
+      "rank": 79,
+      "name": "Fuchsia – Gold – Schwarz"
+    },
+    {
+      "rank": 80,
+      "name": "Eisgrau – Cyan – Navy"
+    },
+    {
+      "rank": 81,
+      "name": "Beige – Neonorange – Dunkelbraun"
+    },
+    {
+      "rank": 82,
+      "name": "Saphir – Rosé – Weiß"
+    },
+    {
+      "rank": 83,
+      "name": "Schwarz – Kupfer – Voltgelb"
+    },
+    {
+      "rank": 84,
+      "name": "Mint – Bordeaux – Silber"
+    },
+    {
+      "rank": 85,
+      "name": "Violett – Pfirsich – Graphit"
+    },
+    {
+      "rank": 86,
+      "name": "Reinweiß – Smaragd – Gold"
+    },
+    {
+      "rank": 87,
+      "name": "Neonblau – Koralle – Schwarz"
+    },
+    {
+      "rank": 88,
+      "name": "Ziegelrot – Creme – Petrol"
+    },
+    {
+      "rank": 89,
+      "name": "Chrom – Magenta – Dunkelgrün"
+    },
+    {
+      "rank": 90,
+      "name": "Marine – Eisrosa – Silber"
+    },
+    {
+      "rank": 91,
+      "name": "Limette – Bronze – Schwarz"
+    },
+    {
+      "rank": 92,
+      "name": "Lavendel – Kobaltblau – Weiß"
+    },
+    {
+      "rank": 93,
+      "name": "Burgunder – Türkis – Gold"
+    },
+    {
+      "rank": 94,
+      "name": "Graphit – Neonorange – Eisblau"
+    },
+    {
+      "rank": 95,
+      "name": "Perlweiß – Jade – Roségold"
+    },
+    {
+      "rank": 96,
+      "name": "Schwarz – Rubinrot – Chrom"
+    },
+    {
+      "rank": 97,
+      "name": "Sonnengelb – Violett – Navy"
+    },
+    {
+      "rank": 98,
+      "name": "Tannengrün – Creme – Kupfer"
+    },
+    {
+      "rank": 99,
+      "name": "Cyan – Silber – Neonpink"
+    },
+    {
+      "rank": 100,
+      "name": "Fußballschuh-Muster & Oberflächen"
+    }
+  ],
+  "shoePatterns": [
+    {
+      "rank": 1,
+      "name": "Galaxy / Sternennebel"
+    },
+    {
+      "rank": 2,
+      "name": "Facettierter Kristall"
+    },
+    {
+      "rank": 3,
+      "name": "Cyber-Schaltkreise"
+    },
+    {
+      "rank": 4,
+      "name": "Drachenhaut-Schuppen"
+    },
+    {
+      "rank": 5,
+      "name": "Flammenverlauf"
+    },
+    {
+      "rank": 6,
+      "name": "Marmoradern"
+    },
+    {
+      "rank": 7,
+      "name": "Carbon-Gewebe"
+    },
+    {
+      "rank": 8,
+      "name": "Holografischer Farbverlauf"
+    },
+    {
+      "rank": 9,
+      "name": "Eiskristall-Risse"
+    },
+    {
+      "rank": 10,
+      "name": "Blitzadern"
+    },
+    {
+      "rank": 11,
+      "name": "Wabenstruktur"
+    },
+    {
+      "rank": 12,
+      "name": "Reptilienprägung"
+    },
+    {
+      "rank": 13,
+      "name": "Sternbild-Konstellationen"
+    },
+    {
+      "rank": 14,
+      "name": "Topografische Höhenlinien"
+    },
+    {
+      "rank": 15,
+      "name": "Pixel-Camouflage"
+    },
+    {
+      "rank": 16,
+      "name": "Digitaler Glitch"
+    },
+    {
+      "rank": 17,
+      "name": "Tarnmuster in Ton-in-Ton"
+    },
+    {
+      "rank": 18,
+      "name": "Geometrische Dreiecke"
+    },
+    {
+      "rank": 19,
+      "name": "Diamant-Rauten"
+    },
+    {
+      "rank": 20,
+      "name": "Wellenlinien"
+    },
+    {
+      "rank": 21,
+      "name": "Flüssigmetall-Wirbel"
+    },
+    {
+      "rank": 22,
+      "name": "Perlmutt-Schimmer"
+    },
+    {
+      "rank": 23,
+      "name": "Gebürstetes Metall"
+    },
+    {
+      "rank": 24,
+      "name": "Rissige Lava"
+    },
+    {
+      "rank": 25,
+      "name": "Vulkanische Gesteinsstruktur"
+    },
+    {
+      "rank": 26,
+      "name": "Schlangenhaut"
+    },
+    {
+      "rank": 27,
+      "name": "Tigerstreifen abstrakt"
+    },
+    {
+      "rank": 28,
+      "name": "Leopardenpunkte grafisch"
+    },
+    {
+      "rank": 29,
+      "name": "Zebra-Linien"
+    },
+    {
+      "rank": 30,
+      "name": "Federn-Textur"
+    },
+    {
+      "rank": 31,
+      "name": "Flügelschlag-Motiv"
+    },
+    {
+      "rank": 32,
+      "name": "Federleichte Pinselstriche"
+    },
+    {
+      "rank": 33,
+      "name": "Graffiti-Spritzer"
+    },
+    {
+      "rank": 34,
+      "name": "Aquarell-Wolken"
+    },
+    {
+      "rank": 35,
+      "name": "Nebel-Schwaden"
+    },
+    {
+      "rank": 36,
+      "name": "Polarlicht-Schleier"
+    },
+    {
+      "rank": 37,
+      "name": "Sonnenkorona"
+    },
+    {
+      "rank": 38,
+      "name": "Mondkrater"
+    },
+    {
+      "rank": 39,
+      "name": "Sternenstaub"
+    },
+    {
+      "rank": 40,
+      "name": "Kosmische Spirale"
+    },
+    {
+      "rank": 41,
+      "name": "3D-Würfel"
+    },
+    {
+      "rank": 42,
+      "name": "Optische Illusion"
+    },
+    {
+      "rank": 43,
+      "name": "Isometrisches Gitter"
+    },
+    {
+      "rank": 44,
+      "name": "Hexagon-Netz"
+    },
+    {
+      "rank": 45,
+      "name": "Waben mit Farbwechsel"
+    },
+    {
+      "rank": 46,
+      "name": "Origami-Faltlinien"
+    },
+    {
+      "rank": 47,
+      "name": "Papierfaser-Optik"
+    },
+    {
+      "rank": 48,
+      "name": "Strickgewebe"
+    },
+    {
+      "rank": 49,
+      "name": "Denim-Textur"
+    },
+    {
+      "rank": 50,
+      "name": "Samt-Mattierung"
+    },
+    {
+      "rank": 51,
+      "name": "Lederprägung"
+    },
+    {
+      "rank": 52,
+      "name": "Wildleder-Optik"
+    },
+    {
+      "rank": 53,
+      "name": "Mikroperforation"
+    },
+    {
+      "rank": 54,
+      "name": "Punktmatrix"
+    },
+    {
+      "rank": 55,
+      "name": "Lasergravur-Linien"
+    },
+    {
+      "rank": 56,
+      "name": "Rennstreifen"
+    },
+    {
+      "rank": 57,
+      "name": "Asymmetrische Racing-Bänder"
+    },
+    {
+      "rank": 58,
+      "name": "Diagonalblöcke"
+    },
+    {
+      "rank": 59,
+      "name": "Schachbrett"
+    },
+    {
+      "rank": 60,
+      "name": "Checker-Verlauf"
+    },
+    {
+      "rank": 61,
+      "name": "Tribal-Linien"
+    },
+    {
+      "rank": 62,
+      "name": "Keltische Knoten"
+    },
+    {
+      "rank": 63,
+      "name": "Japanische Wellen"
+    },
+    {
+      "rank": 64,
+      "name": "Kirschblüten-Silhouetten"
+    },
+    {
+      "rank": 65,
+      "name": "Bambus-Schatten"
+    },
+    {
+      "rank": 66,
+      "name": "Dschungelblätter"
+    },
+    {
+      "rank": 67,
+      "name": "Tropische Blätter"
+    },
+    {
+      "rank": 68,
+      "name": "Dornenranken"
+    },
+    {
+      "rank": 69,
+      "name": "Rosetten-Ornament"
+    },
+    {
+      "rank": 70,
+      "name": "Barocke Ornamente"
+    },
+    {
+      "rank": 71,
+      "name": "Art-déco-Fächer"
+    },
+    {
+      "rank": 72,
+      "name": "Bauhaus-Geometrie"
+    },
+    {
+      "rank": 73,
+      "name": "Graustufen-Camouflage"
+    },
+    {
+      "rank": 74,
+      "name": "Wüsten-Dünen"
+    },
+    {
+      "rank": 75,
+      "name": "Schneeverwehungen"
+    },
+    {
+      "rank": 76,
+      "name": "Regentropfen"
+    },
+    {
+      "rank": 77,
+      "name": "Wasser-Spritzer"
+    },
+    {
+      "rank": 78,
+      "name": "Meereswellen"
+    },
+    {
+      "rank": 79,
+      "name": "Korallenriff"
+    },
+    {
+      "rank": 80,
+      "name": "Quallen-Leuchten"
+    },
+    {
+      "rank": 81,
+      "name": "Biolumineszenz"
+    },
+    {
+      "rank": 82,
+      "name": "Schmetterlingsflügel"
+    },
+    {
+      "rank": 83,
+      "name": "Pfauenfeder-Augen"
+    },
+    {
+      "rank": 84,
+      "name": "Bienenwaben mit Honigglanz"
+    },
+    {
+      "rank": 85,
+      "name": "Dinosaurier-Schuppen"
+    },
+    {
+      "rank": 86,
+      "name": "Fossilien-Abdruck"
+    },
+    {
+      "rank": 87,
+      "name": "Skelettlinien stilisiert"
+    },
+    {
+      "rank": 88,
+      "name": "Flugzeug-Turbinenwirbel"
+    },
+    {
+      "rank": 89,
+      "name": "Schallwellen"
+    },
+    {
+      "rank": 90,
+      "name": "Equalizer-Balken"
+    },
+    {
+      "rank": 91,
+      "name": "Fußball-Netzstruktur"
+    },
+    {
+      "rank": 92,
+      "name": "Taktikpfeile"
+    },
+    {
+      "rank": 93,
+      "name": "Stadion-Flutlichtstrahlen"
+    },
+    {
+      "rank": 94,
+      "name": "Schnürsenkel-Kreuzmuster"
+    },
+    {
+      "rank": 95,
+      "name": "Satin-Glanzstreifen"
+    },
+    {
+      "rank": 96,
+      "name": "Matt-glänzender Split"
+    },
+    {
+      "rank": 97,
+      "name": "Thermochromer Farbwechsel"
+    },
+    {
+      "rank": 98,
+      "name": "Irideszierende Mikroflakes"
+    },
+    {
+      "rank": 99,
+      "name": "Sprenkel aus Metallic-Folie"
+    },
+    {
+      "rank": 100,
+      "name": "Fußballschuh-Ausrüster & Untermarken"
+    }
+  ],
+  "shoeMakers": [
+    {
+      "rank": 1,
+      "name": "adidas"
+    },
+    {
+      "rank": 2,
+      "name": "Nike"
+    },
+    {
+      "rank": 3,
+      "name": "Puma"
+    },
+    {
+      "rank": 4,
+      "name": "New Balance"
+    },
+    {
+      "rank": 5,
+      "name": "Mizuno"
+    },
+    {
+      "rank": 6,
+      "name": "ASICS"
+    },
+    {
+      "rank": 7,
+      "name": "Under Armour"
+    },
+    {
+      "rank": 8,
+      "name": "Joma"
+    },
+    {
+      "rank": 9,
+      "name": "Umbro"
+    },
+    {
+      "rank": 10,
+      "name": "Diadora"
+    },
+    {
+      "rank": 11,
+      "name": "lotto"
+    },
+    {
+      "rank": 12,
+      "name": "Hummel"
+    },
+    {
+      "rank": 13,
+      "name": "Kappa"
+    },
+    {
+      "rank": 14,
+      "name": "Macron"
+    },
+    {
+      "rank": 15,
+      "name": "Uhlsport"
+    },
+    {
+      "rank": 16,
+      "name": "Kelme"
+    },
+    {
+      "rank": 17,
+      "name": "Skechers Football"
+    },
+    {
+      "rank": 18,
+      "name": "Reebok"
+    },
+    {
+      "rank": 19,
+      "name": "Decathlon Kipsta"
+    },
+    {
+      "rank": 20,
+      "name": "Pantofola d’Oro"
+    },
+    {
+      "rank": 21,
+      "name": "Concave"
+    },
+    {
+      "rank": 22,
+      "name": "MUNICH"
+    },
+    {
+      "rank": 23,
+      "name": "Pantofola d’Oro Heritage"
+    },
+    {
+      "rank": 24,
+      "name": "Lotto Leggenda"
+    },
+    {
+      "rank": 25,
+      "name": "adidas Originals"
+    },
+    {
+      "rank": 26,
+      "name": "Nike Tiempo"
+    },
+    {
+      "rank": 27,
+      "name": "Nike Mercurial"
+    },
+    {
+      "rank": 28,
+      "name": "Nike Phantom"
+    },
+    {
+      "rank": 29,
+      "name": "Nike Streetgato"
+    },
+    {
+      "rank": 30,
+      "name": "Jordan Brand"
+    },
+    {
+      "rank": 31,
+      "name": "adidas Predator"
+    },
+    {
+      "rank": 32,
+      "name": "adidas Copa"
+    },
+    {
+      "rank": 33,
+      "name": "adidas F50"
+    },
+    {
+      "rank": 34,
+      "name": "adidas X"
+    },
+    {
+      "rank": 35,
+      "name": "Puma Future"
+    },
+    {
+      "rank": 36,
+      "name": "Puma Ultra"
+    },
+    {
+      "rank": 37,
+      "name": "Puma King"
+    },
+    {
+      "rank": 38,
+      "name": "New Balance Furon"
+    },
+    {
+      "rank": 39,
+      "name": "New Balance Tekela"
+    },
+    {
+      "rank": 40,
+      "name": "Mizuno Morelia"
+    },
+    {
+      "rank": 41,
+      "name": "Mizuno Alpha"
+    },
+    {
+      "rank": 42,
+      "name": "Mizuno Monarcida"
+    },
+    {
+      "rank": 43,
+      "name": "ASICS DS Light"
+    },
+    {
+      "rank": 44,
+      "name": "ASICS Ultrezza"
+    },
+    {
+      "rank": 45,
+      "name": "Under Armour Magnetico"
+    },
+    {
+      "rank": 46,
+      "name": "Under Armour Clone"
+    },
+    {
+      "rank": 47,
+      "name": "Joma Top Flex"
+    },
+    {
+      "rank": 48,
+      "name": "Joma Aguila"
+    },
+    {
+      "rank": 49,
+      "name": "Umbro Velocita"
+    },
+    {
+      "rank": 50,
+      "name": "Umbro Speciali"
+    },
+    {
+      "rank": 51,
+      "name": "Diadora Brasil"
+    },
+    {
+      "rank": 52,
+      "name": "Diadora Baggio"
+    },
+    {
+      "rank": 53,
+      "name": "Kappa Kombat"
+    },
+    {
+      "rank": 54,
+      "name": "Kappa Player"
+    },
+    {
+      "rank": 55,
+      "name": "Hummel Hive"
+    },
+    {
+      "rank": 56,
+      "name": "Hummel Reach"
+    },
+    {
+      "rank": 57,
+      "name": "Macron Football"
+    },
+    {
+      "rank": 58,
+      "name": "Uhlsport Speed Contact"
+    },
+    {
+      "rank": 59,
+      "name": "Kelme Precision"
+    },
+    {
+      "rank": 60,
+      "name": "Kipsta Viralto"
+    },
+    {
+      "rank": 61,
+      "name": "Decathlon Agility"
+    },
+    {
+      "rank": 62,
+      "name": "Decathlon CLR"
+    },
+    {
+      "rank": 63,
+      "name": "Sondico"
+    },
+    {
+      "rank": 64,
+      "name": "Pro:Direct Soccer"
+    },
+    {
+      "rank": 65,
+      "name": "New Balance Numeric (Lifestyle)"
+    },
+    {
+      "rank": 66,
+      "name": "adidas Y-3"
+    },
+    {
+      "rank": 67,
+      "name": "adidas Performance"
+    },
+    {
+      "rank": 68,
+      "name": "Nike ACG (Inspiration)"
+    },
+    {
+      "rank": 69,
+      "name": "Puma Select"
+    },
+    {
+      "rank": 70,
+      "name": "Puma King Platinum"
+    },
+    {
+      "rank": 71,
+      "name": "Reusch (Torwart-Spezialist)"
+    },
+    {
+      "rank": 72,
+      "name": "T1TAN (Torwart-Spezialist)"
+    },
+    {
+      "rank": 73,
+      "name": "Rinat (Torwart-Spezialist)"
+    },
+    {
+      "rank": 74,
+      "name": "Storelli"
+    },
+    {
+      "rank": 75,
+      "name": "Vizari"
+    },
+    {
+      "rank": 76,
+      "name": "Zeus Sport"
+    },
+    {
+      "rank": 77,
+      "name": "Erreà"
+    },
+    {
+      "rank": 78,
+      "name": "Legea"
+    },
+    {
+      "rank": 79,
+      "name": "Acerbis"
+    },
+    {
+      "rank": 80,
+      "name": "Jako"
+    },
+    {
+      "rank": 81,
+      "name": "Craft"
+    },
+    {
+      "rank": 82,
+      "name": "hummel Core"
+    },
+    {
+      "rank": 83,
+      "name": "Macron Hero"
+    },
+    {
+      "rank": 84,
+      "name": "Kappa Kontroll"
+    },
+    {
+      "rank": 85,
+      "name": "Umbro Pro Training"
+    },
+    {
+      "rank": 86,
+      "name": "Mizuno Alpha Japan"
+    },
+    {
+      "rank": 87,
+      "name": "Mizuno Made in Japan"
+    },
+    {
+      "rank": 88,
+      "name": "Nike By You"
+    },
+    {
+      "rank": 89,
+      "name": "adidas miCoach (Legacy)"
+    },
+    {
+      "rank": 90,
+      "name": "Puma evoSPEED (Legacy)"
+    },
+    {
+      "rank": 91,
+      "name": "adidas adiPure (Legacy)"
+    },
+    {
+      "rank": 92,
+      "name": "Nike Hypervenom (Legacy)"
+    },
+    {
+      "rank": 93,
+      "name": "Nike CTR"
+    },
+    {
+      "rank": 94,
+      "name": "Nike Total 90 (Legacy)"
+    },
+    {
+      "rank": 95,
+      "name": "Puma evoPOWER (Legacy)"
+    },
+    {
+      "rank": 96,
+      "name": "Puma evoKNIT (Legacy)"
+    },
+    {
+      "rank": 97,
+      "name": "New Balance"
+    },
+    {
+      "rank": 98,
+      "name": "New Balance Visaro (Legacy)"
+    },
+    {
+      "rank": 99,
+      "name": "Umbro UX-1 (Legacy)"
+    },
+    {
+      "rank": 100,
+      "name": "Schnürsenkel-Ideen"
+    }
+  ],
+  "shoeLaces": [
+    {
+      "rank": 1,
+      "name": "Metallicsilber"
+    },
+    {
+      "rank": 2,
+      "name": "Neonorange"
+    },
+    {
+      "rank": 3,
+      "name": "Violett"
+    },
+    {
+      "rank": 4,
+      "name": "Neongelb"
+    },
+    {
+      "rank": 5,
+      "name": "Chromweiß"
+    },
+    {
+      "rank": 6,
+      "name": "Schwarz matt"
+    },
+    {
+      "rank": 7,
+      "name": "Gold glänzend"
+    },
+    {
+      "rank": 8,
+      "name": "Kupfer metallic"
+    },
+    {
+      "rank": 9,
+      "name": "Türkis"
+    },
+    {
+      "rank": 10,
+      "name": "Bordeaux"
+    },
+    {
+      "rank": 11,
+      "name": "Cremeweiß"
+    },
+    {
+      "rank": 12,
+      "name": "Eisblau"
+    },
+    {
+      "rank": 13,
+      "name": "Neonpink"
+    },
+    {
+      "rank": 14,
+      "name": "Waldgrün"
+    },
+    {
+      "rank": 15,
+      "name": "Kobaltblau"
+    },
+    {
+      "rank": 16,
+      "name": "Roségold"
+    },
+    {
+      "rank": 17,
+      "name": "Perlmutt"
+    },
+    {
+      "rank": 18,
+      "name": "Graphit"
+    },
+    {
+      "rank": 19,
+      "name": "Limette"
+    },
+    {
+      "rank": 20,
+      "name": "Koralle"
+    },
+    {
+      "rank": 21,
+      "name": "Flieder"
+    },
+    {
+      "rank": 22,
+      "name": "Mitternachtsblau"
+    },
+    {
+      "rank": 23,
+      "name": "Signalrot"
+    },
+    {
+      "rank": 24,
+      "name": "Bronze"
+    },
+    {
+      "rank": 25,
+      "name": "Mintgrün"
+    },
+    {
+      "rank": 26,
+      "name": "Champagner"
+    },
+    {
+      "rank": 27,
+      "name": "Lavendel"
+    },
+    {
+      "rank": 28,
+      "name": "Petrol"
+    },
+    {
+      "rank": 29,
+      "name": "Schneeweiß"
+    },
+    {
+      "rank": 30,
+      "name": "Anthrazit"
+    },
+    {
+      "rank": 31,
+      "name": "Reflektierend silber"
+    },
+    {
+      "rank": 32,
+      "name": "Reflektierend neonlime"
+    },
+    {
+      "rank": 33,
+      "name": "Holografisch"
+    },
+    {
+      "rank": 34,
+      "name": "Irideszierend"
+    },
+    {
+      "rank": 35,
+      "name": "Glitzerstaub transparent"
+    },
+    {
+      "rank": 36,
+      "name": "Farbverlauf Blau–Violett"
+    },
+    {
+      "rank": 37,
+      "name": "Farbverlauf Orange–Rot"
+    },
+    {
+      "rank": 38,
+      "name": "Farbverlauf Pink–Gelb"
+    },
+    {
+      "rank": 39,
+      "name": "Zweifarbig Schwarz–Gold"
+    },
+    {
+      "rank": 40,
+      "name": "Zweifarbig Weiß–Türkis"
+    },
+    {
+      "rank": 41,
+      "name": "Rundsenkel – klassisch"
+    },
+    {
+      "rank": 42,
+      "name": "Flachsenkel – breit"
+    },
+    {
+      "rank": 43,
+      "name": "Ovalsenkel – sportlich"
+    },
+    {
+      "rank": 44,
+      "name": "Elastiksenkel"
+    },
+    {
+      "rank": 45,
+      "name": "Gewebte Struktur"
+    },
+    {
+      "rank": 46,
+      "name": "Gerippte Oberfläche"
+    },
+    {
+      "rank": 47,
+      "name": "Waben-Webung"
+    },
+    {
+      "rank": 48,
+      "name": "Fischgrät-Webung"
+    },
+    {
+      "rank": 49,
+      "name": "Satinband-Look"
+    },
+    {
+      "rank": 50,
+      "name": "Mattes Textilgewebe"
+    },
+    {
+      "rank": 51,
+      "name": "Micro-Dot-Print"
+    },
+    {
+      "rank": 52,
+      "name": "Sternchen-Print"
+    },
+    {
+      "rank": 53,
+      "name": "Blitz-Print"
+    },
+    {
+      "rank": 54,
+      "name": "Camouflage-Print"
+    },
+    {
+      "rank": 55,
+      "name": "Pixel-Print"
+    },
+    {
+      "rank": 56,
+      "name": "Schachbrett-Print"
+    },
+    {
+      "rank": 57,
+      "name": "Mini-Hexagon-Print"
+    },
+    {
+      "rank": 58,
+      "name": "Drachen-Schuppen-Print"
+    },
+    {
+      "rank": 59,
+      "name": "Galaxy-Print"
+    },
+    {
+      "rank": 60,
+      "name": "Marmor-Print"
+    },
+    {
+      "rank": 61,
+      "name": "Neonkoralle"
+    },
+    {
+      "rank": 62,
+      "name": "Eisviolett"
+    },
+    {
+      "rank": 63,
+      "name": "Jadegrün"
+    },
+    {
+      "rank": 64,
+      "name": "Saphirblau"
+    },
+    {
+      "rank": 65,
+      "name": "Rubinrot"
+    },
+    {
+      "rank": 66,
+      "name": "Senfgelb"
+    },
+    {
+      "rank": 67,
+      "name": "Sandbeige"
+    },
+    {
+      "rank": 68,
+      "name": "Schokobraun"
+    },
+    {
+      "rank": 69,
+      "name": "Rauchgrau"
+    },
+    {
+      "rank": 70,
+      "name": "Reinweiß"
+    },
+    {
+      "rank": 71,
+      "name": "Schwarz mit Goldfäden"
+    },
+    {
+      "rank": 72,
+      "name": "Weiß mit Silberfäden"
+    },
+    {
+      "rank": 73,
+      "name": "Türkis mit Kupferfäden"
+    },
+    {
+      "rank": 74,
+      "name": "Violett mit Chromfäden"
+    },
+    {
+      "rank": 75,
+      "name": "Rot mit reflektierendem Rand"
+    },
+    {
+      "rank": 76,
+      "name": "Neongelb mit schwarzem Kern"
+    },
+    {
+      "rank": 77,
+      "name": "Orange mit weißem Kern"
+    },
+    {
+      "rank": 78,
+      "name": "Blau mit silberner Naht"
+    },
+    {
+      "rank": 79,
+      "name": "Grün mit goldener Naht"
+    },
+    {
+      "rank": 80,
+      "name": "Pink mit violetter Naht"
+    },
+    {
+      "rank": 81,
+      "name": "Glow-in-the-dark-Look"
+    },
+    {
+      "rank": 82,
+      "name": "UV-reaktiver Look"
+    },
+    {
+      "rank": 83,
+      "name": "Perlglanz"
+    },
+    {
+      "rank": 84,
+      "name": "Metallic-Folie eingewebt"
+    },
+    {
+      "rank": 85,
+      "name": "Kontrastspitze in Gold"
+    },
+    {
+      "rank": 86,
+      "name": "Kontrastspitze in Chrom"
+    },
+    {
+      "rank": 87,
+      "name": "Schwarze Spitzen mit Neonrand"
+    },
+    {
+      "rank": 88,
+      "name": "Weiße Spitzen mit Farbkern"
+    },
+    {
+      "rank": 89,
+      "name": "Transparente Silikon-Schnürung"
+    },
+    {
+      "rank": 90,
+      "name": "Schnellschnür-System-Look"
+    },
+    {
+      "rank": 91,
+      "name": "Mini-Knoten-Muster"
+    },
+    {
+      "rank": 92,
+      "name": "Diagonalstreifen"
+    },
+    {
+      "rank": 93,
+      "name": "Doppelspirale"
+    },
+    {
+      "rank": 94,
+      "name": "Wellenmuster"
+    },
+    {
+      "rank": 95,
+      "name": "Racing-Streifen"
+    },
+    {
+      "rank": 96,
+      "name": "Monogramm"
+    },
+    {
+      "rank": 97,
+      "name": "Geometrische Linien"
+    },
+    {
+      "rank": 98,
+      "name": "Konfetti-Sprenkel"
+    },
+    {
+      "rank": 99,
+      "name": "Kontrastnaht"
+    },
+    {
+      "rank": 100,
+      "name": "Sohlen- & Stollenideen"
+    }
+  ],
+  "shoeSoles": [
+    {
+      "rank": 1,
+      "name": "Türkisglas-Optik"
+    },
+    {
+      "rank": 2,
+      "name": "Neonpink-metallic"
+    },
+    {
+      "rank": 3,
+      "name": "Schwarz-Gold"
+    },
+    {
+      "rank": 4,
+      "name": "Eiskristall-Optik"
+    },
+    {
+      "rank": 5,
+      "name": "Chromsilber"
+    },
+    {
+      "rank": 6,
+      "name": "Goldspiegel"
+    },
+    {
+      "rank": 7,
+      "name": "Kupfer metallic"
+    },
+    {
+      "rank": 8,
+      "name": "Violett-Chrom"
+    },
+    {
+      "rank": 9,
+      "name": "Neonlime-transparent"
+    },
+    {
+      "rank": 10,
+      "name": "Rubinrot-glänzend"
+    },
+    {
+      "rank": 11,
+      "name": "Milchig-transparent"
+    },
+    {
+      "rank": 12,
+      "name": "Rauchglas-schwarz"
+    },
+    {
+      "rank": 13,
+      "name": "Perlmuttweiß"
+    },
+    {
+      "rank": 14,
+      "name": "Holografisch"
+    },
+    {
+      "rank": 15,
+      "name": "Irideszierend"
+    },
+    {
+      "rank": 16,
+      "name": "Frostblau-transparent"
+    },
+    {
+      "rank": 17,
+      "name": "Smaragdglas"
+    },
+    {
+      "rank": 18,
+      "name": "Saphirblau-transparent"
+    },
+    {
+      "rank": 19,
+      "name": "Amber-Optik"
+    },
+    {
+      "rank": 20,
+      "name": "Roségold"
+    },
+    {
+      "rank": 21,
+      "name": "Carbon-Look"
+    },
+    {
+      "rank": 22,
+      "name": "Forged-Carbon-Look"
+    },
+    {
+      "rank": 23,
+      "name": "Mattes Graphit"
+    },
+    {
+      "rank": 24,
+      "name": "Gebürstetes Titan"
+    },
+    {
+      "rank": 25,
+      "name": "Keramikweiß"
+    },
+    {
+      "rank": 26,
+      "name": "Keramikschwarz"
+    },
+    {
+      "rank": 27,
+      "name": "Gletscherblau"
+    },
+    {
+      "rank": 28,
+      "name": "Neonorange"
+    },
+    {
+      "rank": 29,
+      "name": "Signalrot"
+    },
+    {
+      "rank": 30,
+      "name": "Flieder-metallic"
+    },
+    {
+      "rank": 31,
+      "name": "Zweifarbige Split-Sohle"
+    },
+    {
+      "rank": 32,
+      "name": "Dreifarbiger Farbverlauf"
+    },
+    {
+      "rank": 33,
+      "name": "Transparente Platte mit Farbadern"
+    },
+    {
+      "rank": 34,
+      "name": "Schwarz mit goldenen Stollen"
+    },
+    {
+      "rank": 35,
+      "name": "Weiß mit Chromstollen"
+    },
+    {
+      "rank": 36,
+      "name": "Türkis mit schwarzen Stollen"
+    },
+    {
+      "rank": 37,
+      "name": "Pink mit silbernen Stollen"
+    },
+    {
+      "rank": 38,
+      "name": "Goldene Platte mit schwarzen Stollen"
+    },
+    {
+      "rank": 39,
+      "name": "Violette Platte mit Neonstollen"
+    },
+    {
+      "rank": 40,
+      "name": "Eisblau mit weißen Stollen"
+    },
+    {
+      "rank": 41,
+      "name": "Kristallfacetten"
+    },
+    {
+      "rank": 42,
+      "name": "Wabenstruktur"
+    },
+    {
+      "rank": 43,
+      "name": "Hexagon-Stollen"
+    },
+    {
+      "rank": 44,
+      "name": "Dreieckige Traktionszonen"
+    },
+    {
+      "rank": 45,
+      "name": "Wellenförmige Traktionslinien"
+    },
+    {
+      "rank": 46,
+      "name": "Sternförmige Details"
+    },
+    {
+      "rank": 47,
+      "name": "Blitzgrafik"
+    },
+    {
+      "rank": 48,
+      "name": "Topografische Linien"
+    },
+    {
+      "rank": 49,
+      "name": "Marmoradern"
+    },
+    {
+      "rank": 50,
+      "name": "Galaxy-Sprenkel"
+    },
+    {
+      "rank": 51,
+      "name": "Flüssigmetall-Wirbel"
+    },
+    {
+      "rank": 52,
+      "name": "Lava-Risse"
+    },
+    {
+      "rank": 53,
+      "name": "Eiskratzer-Textur"
+    },
+    {
+      "rank": 54,
+      "name": "Sandstrahl-Finish"
+    },
+    {
+      "rank": 55,
+      "name": "Hochglanzlack"
+    },
+    {
+      "rank": 56,
+      "name": "Soft-Touch-Matt"
+    },
+    {
+      "rank": 57,
+      "name": "Gummierte Kontrastzonen"
+    },
+    {
+      "rank": 58,
+      "name": "Transluzente Seitenflügel"
+    },
+    {
+      "rank": 59,
+      "name": "Metallische Fersenkappe"
+    },
+    {
+      "rank": 60,
+      "name": "Farbige Mittelfußbrücke"
+    },
+    {
+      "rank": 61,
+      "name": "Kontrastfarbene Außensohle"
+    },
+    {
+      "rank": 62,
+      "name": "Ton-in-Ton-Außensohle"
+    },
+    {
+      "rank": 63,
+      "name": "Zweifarbige Stollen"
+    },
+    {
+      "rank": 64,
+      "name": "Metallic-Stollenspitzen"
+    },
+    {
+      "rank": 65,
+      "name": "Transparente Stollen"
+    },
+    {
+      "rank": 66,
+      "name": "Neonfarbene Stollen"
+    },
+    {
+      "rank": 67,
+      "name": "Keramik-Look-Stollen"
+    },
+    {
+      "rank": 68,
+      "name": "Facettierte Stollen"
+    },
+    {
+      "rank": 69,
+      "name": "Runde klassische Stollen"
+    },
+    {
+      "rank": 70,
+      "name": "Konische Stollenoptik"
+    },
+    {
+      "rank": 71,
+      "name": "Lamellen-Traktionsmuster"
+    },
+    {
+      "rank": 72,
+      "name": "Chevron-Traktion"
+    },
+    {
+      "rank": 73,
+      "name": "Radiale Traktionslinien"
+    },
+    {
+      "rank": 74,
+      "name": "Multi-Stud-Optik"
+    },
+    {
+      "rank": 75,
+      "name": "Blade-Elemente (Design)"
+    },
+    {
+      "rank": 76,
+      "name": "Stern-Noppen-Optik"
+    },
+    {
+      "rank": 77,
+      "name": "Pfeilförmige Elemente"
+    },
+    {
+      "rank": 78,
+      "name": "Kreisförmige Grip-Zonen"
+    },
+    {
+      "rank": 79,
+      "name": "Asymmetrische Stollenanordnung (Look)"
+    },
+    {
+      "rank": 80,
+      "name": "Segmentierte Flexzonen"
+    },
+    {
+      "rank": 81,
+      "name": "Schwarz mit Voltgelb"
+    },
+    {
+      "rank": 82,
+      "name": "Weiß mit Kobaltblau"
+    },
+    {
+      "rank": 83,
+      "name": "Bordeaux mit Roségold"
+    },
+    {
+      "rank": 84,
+      "name": "Petrol mit Kupfer"
+    },
+    {
+      "rank": 85,
+      "name": "Navy mit Silber"
+    },
+    {
+      "rank": 86,
+      "name": "Creme mit Bronze"
+    },
+    {
+      "rank": 87,
+      "name": "Koralle mit Graphit"
+    },
+    {
+      "rank": 88,
+      "name": "Mint mit Chrom"
+    },
+    {
+      "rank": 89,
+      "name": "Lavendel mit Weiß"
+    },
+    {
+      "rank": 90,
+      "name": "Orange mit Violett"
+    },
+    {
+      "rank": 91,
+      "name": "Neonpink mit Schwarz"
+    },
+    {
+      "rank": 92,
+      "name": "Türkis mit Gold"
+    },
+    {
+      "rank": 93,
+      "name": "Smaragd mit Weiß"
+    },
+    {
+      "rank": 94,
+      "name": "Eisblau mit Violett"
+    },
+    {
+      "rank": 95,
+      "name": "Rubin mit Silber"
+    },
+    {
+      "rank": 96,
+      "name": "Champagner mit Anthrazit"
+    },
+    {
+      "rank": 97,
+      "name": "Silber mit Neonorange"
+    },
+    {
+      "rank": 98,
+      "name": "Gold mit Karmesin"
+    },
+    {
+      "rank": 99,
+      "name": "Perlweiß mit Jade"
+    },
+    {
+      "rank": 100,
+      "name": "Graphit mit Cyan"
+    }
+  ],
+  "busColors": [
+    {
+      "rank": 1,
+      "name": "Bordeauxrot–Titangold"
+    },
+    {
+      "rank": 2,
+      "name": "Eisblau–Silber"
+    },
+    {
+      "rank": 3,
+      "name": "Neongrün–Schwarz"
+    },
+    {
+      "rank": 4,
+      "name": "Lila–Perlweiß"
+    },
+    {
+      "rank": 5,
+      "name": "Mitternachtsblau–Chrom"
+    },
+    {
+      "rank": 6,
+      "name": "Karmesinrot–Graphit"
+    },
+    {
+      "rank": 7,
+      "name": "Champagner–Dunkelbraun"
+    },
+    {
+      "rank": 8,
+      "name": "Türkis–Kupfer"
+    },
+    {
+      "rank": 9,
+      "name": "Schwarz–Roségold"
+    },
+    {
+      "rank": 10,
+      "name": "Waldgrün–Cremeweiß"
+    },
+    {
+      "rank": 11,
+      "name": "Königsblau–Weiß–Silber"
+    },
+    {
+      "rank": 12,
+      "name": "Violett–Schwarz–Chrom"
+    },
+    {
+      "rank": 13,
+      "name": "Gold–Nachtblau"
+    },
+    {
+      "rank": 14,
+      "name": "Signalorange–Anthrazit"
+    },
+    {
+      "rank": 15,
+      "name": "Smaragdgrün–Platin"
+    },
+    {
+      "rank": 16,
+      "name": "Rubinrot–Schwarz–Gold"
+    },
+    {
+      "rank": 17,
+      "name": "Perlweiß–Eisgrau"
+    },
+    {
+      "rank": 18,
+      "name": "Petrol–Bronze"
+    },
+    {
+      "rank": 19,
+      "name": "Neonpink–Dunkelviolett"
+    },
+    {
+      "rank": 20,
+      "name": "Marineblau–Kupfer"
+    },
+    {
+      "rank": 21,
+      "name": "Tannengrün–Champagner"
+    },
+    {
+      "rank": 22,
+      "name": "Koralle–Navy"
+    },
+    {
+      "rank": 23,
+      "name": "Lavendel–Graphit"
+    },
+    {
+      "rank": 24,
+      "name": "Zitronengelb–Schwarz"
+    },
+    {
+      "rank": 25,
+      "name": "Silber–Kobaltblau"
+    },
+    {
+      "rank": 26,
+      "name": "Rostrot–Creme"
+    },
+    {
+      "rank": 27,
+      "name": "Magenta–Mitternachtsblau"
+    },
+    {
+      "rank": 28,
+      "name": "Polarweiß–Türkis"
+    },
+    {
+      "rank": 29,
+      "name": "Schiefergrau–Voltgelb"
+    },
+    {
+      "rank": 30,
+      "name": "Saphirblau–Roségold"
+    },
+    {
+      "rank": 31,
+      "name": "Schwarz–Eisblau–Silber"
+    },
+    {
+      "rank": 32,
+      "name": "Bordeaux–Creme–Bronze"
+    },
+    {
+      "rank": 33,
+      "name": "Mint–Dunkelgrün"
+    },
+    {
+      "rank": 34,
+      "name": "Orange–Violett–Schwarz"
+    },
+    {
+      "rank": 35,
+      "name": "Platin–Karmesinrot"
+    },
+    {
+      "rank": 36,
+      "name": "Sandbeige–Waldgrün"
+    },
+    {
+      "rank": 37,
+      "name": "Neonblau–Weiß"
+    },
+    {
+      "rank": 38,
+      "name": "Aubergine–Gold"
+    },
+    {
+      "rank": 39,
+      "name": "Himmelblau–Anthrazit"
+    },
+    {
+      "rank": 40,
+      "name": "Kupfer–Petrol–Schwarz"
+    },
+    {
+      "rank": 41,
+      "name": "Weiß–Königsblau–Rot"
+    },
+    {
+      "rank": 42,
+      "name": "Oliv–Magenta–Graphit"
+    },
+    {
+      "rank": 43,
+      "name": "Kirschrot–Silber"
+    },
+    {
+      "rank": 44,
+      "name": "Perlmutt–Petrol"
+    },
+    {
+      "rank": 45,
+      "name": "Goldgelb–Dunkelblau"
+    },
+    {
+      "rank": 46,
+      "name": "Frostblau–Violett"
+    },
+    {
+      "rank": 47,
+      "name": "Schokolade–Champagner"
+    },
+    {
+      "rank": 48,
+      "name": "Neonkoralle–Schwarz"
+    },
+    {
+      "rank": 49,
+      "name": "Jadegrün–Elfenbein"
+    },
+    {
+      "rank": 50,
+      "name": "Chrom–Tiefrot"
+    },
+    {
+      "rank": 51,
+      "name": "Dunkelgrau–Limette"
+    },
+    {
+      "rank": 52,
+      "name": "Rauchschwarz–Kupfer"
+    },
+    {
+      "rank": 53,
+      "name": "Eisrosa–Silber"
+    },
+    {
+      "rank": 54,
+      "name": "Ultramarin–Neonorange"
+    },
+    {
+      "rank": 55,
+      "name": "Cremeweiß–Bordeaux"
+    },
+    {
+      "rank": 56,
+      "name": "Türkis–Mitternachtsblau"
+    },
+    {
+      "rank": 57,
+      "name": "Bronze–Tannengrün"
+    },
+    {
+      "rank": 58,
+      "name": "Fuchsia–Weiß–Schwarz"
+    },
+    {
+      "rank": 59,
+      "name": "Gletscherblau–Graphit"
+    },
+    {
+      "rank": 60,
+      "name": "Sonnengelb–Marineblau"
+    },
+    {
+      "rank": 61,
+      "name": "Weinrot–Roségold"
+    },
+    {
+      "rank": 62,
+      "name": "Schwarz–Smaragd–Weiß"
+    },
+    {
+      "rank": 63,
+      "name": "Silber–Neonpink"
+    },
+    {
+      "rank": 64,
+      "name": "Sand–Rostorange–Schwarz"
+    },
+    {
+      "rank": 65,
+      "name": "Violett–Türkis"
+    },
+    {
+      "rank": 66,
+      "name": "Kobaltblau–Gold"
+    },
+    {
+      "rank": 67,
+      "name": "Perlweiß–Jadegrün"
+    },
+    {
+      "rank": 68,
+      "name": "Anthrazit–Signalrot"
+    },
+    {
+      "rank": 69,
+      "name": "Neonlime–Dunkelblau"
+    },
+    {
+      "rank": 70,
+      "name": "Pfirsich–Burgunderrot"
+    },
+    {
+      "rank": 71,
+      "name": "Platin–Schwarz–Türkis"
+    },
+    {
+      "rank": 72,
+      "name": "Karmesin–Gold–Creme"
+    },
+    {
+      "rank": 73,
+      "name": "Petrol–Senfgelb"
+    },
+    {
+      "rank": 74,
+      "name": "Eisblau–Weiß–Navy"
+    },
+    {
+      "rank": 75,
+      "name": "Dunkelgrün–Kupfer"
+    },
+    {
+      "rank": 76,
+      "name": "Magenta–Silber–Schwarz"
+    },
+    {
+      "rank": 77,
+      "name": "Orange–Graphit–Weiß"
+    },
+    {
+      "rank": 78,
+      "name": "Lavendel–Perlweiß"
+    },
+    {
+      "rank": 79,
+      "name": "Saphir–Eisgrau"
+    },
+    {
+      "rank": 80,
+      "name": "Bronze–Bordeaux"
+    },
+    {
+      "rank": 81,
+      "name": "Nachtblau–Voltgelb"
+    },
+    {
+      "rank": 82,
+      "name": "Koralle–Creme–Anthrazit"
+    },
+    {
+      "rank": 83,
+      "name": "Chromsilber–Violett"
+    },
+    {
+      "rank": 84,
+      "name": "Schwarz–Champagner"
+    },
+    {
+      "rank": 85,
+      "name": "Türkis–Neonorange"
+    },
+    {
+      "rank": 86,
+      "name": "Rubinrot–Platin"
+    },
+    {
+      "rank": 87,
+      "name": "Mint–Marineblau"
+    },
+    {
+      "rank": 88,
+      "name": "Gold–Karmesin–Schwarz"
+    },
+    {
+      "rank": 89,
+      "name": "Polarblau–Roségold"
+    },
+    {
+      "rank": 90,
+      "name": "Tiefviolett–Silber"
+    },
+    {
+      "rank": 91,
+      "name": "Weiß–Smaragd–Gold"
+    },
+    {
+      "rank": 92,
+      "name": "Rostrot–Petrol–Creme"
+    },
+    {
+      "rank": 93,
+      "name": "Neonpink–Schwarz–Silber"
+    },
+    {
+      "rank": 94,
+      "name": "Eisgrau–Cyan–Navy"
+    },
+    {
+      "rank": 95,
+      "name": "Königsblau–Kupfer"
+    },
+    {
+      "rank": 96,
+      "name": "Tannengrün–Perlweiß"
+    },
+    {
+      "rank": 97,
+      "name": "Graphit–Neonorange"
+    },
+    {
+      "rank": 98,
+      "name": "Bordeaux–Türkis–Gold"
+    },
+    {
+      "rank": 99,
+      "name": "Schwarz–Chrom–Voltgelb"
+    },
+    {
+      "rank": 100,
+      "name": "Mannschaftsbus-Designs"
+    }
+  ],
+  "busDesigns": [
+    {
+      "rank": 1,
+      "name": "Futuristisches Blitzdesign"
+    },
+    {
+      "rank": 2,
+      "name": "Luxuriöses Diamantenmuster"
+    },
+    {
+      "rank": 3,
+      "name": "Schwarzes Carbon mit Chromdetails"
+    },
+    {
+      "rank": 4,
+      "name": "Streetart-Graffiti"
+    },
+    {
+      "rank": 5,
+      "name": "Fließender Farbverlauf"
+    },
+    {
+      "rank": 6,
+      "name": "Geometrische 3D-Facetten"
+    },
+    {
+      "rank": 7,
+      "name": "Galaxy mit Sternennebel"
+    },
+    {
+      "rank": 8,
+      "name": "Holografische Regenbogenfolie"
+    },
+    {
+      "rank": 9,
+      "name": "Motorsport-Rennstreifen"
+    },
+    {
+      "rank": 10,
+      "name": "Mattlack mit Glanzakzenten"
+    },
+    {
+      "rank": 11,
+      "name": "Großes Vereinswappen"
+    },
+    {
+      "rank": 12,
+      "name": "Riesiges Maskottchen"
+    },
+    {
+      "rank": 13,
+      "name": "Stadionsilhouette bei Nacht"
+    },
+    {
+      "rank": 14,
+      "name": "Fankurven-Choreografie"
+    },
+    {
+      "rank": 15,
+      "name": "Historische Vereinsmomente"
+    },
+    {
+      "rank": 16,
+      "name": "Legenden-Galerie"
+    },
+    {
+      "rank": 17,
+      "name": "Meistersterne in Gold"
+    },
+    {
+      "rank": 18,
+      "name": "Pokale als Schattenmotiv"
+    },
+    {
+      "rank": 19,
+      "name": "Vereinsgründungsjahr als XXL-Schriftzug"
+    },
+    {
+      "rank": 20,
+      "name": "Schal-Motiv als Seitenband"
+    },
+    {
+      "rank": 21,
+      "name": "Carbon-Wabenstruktur"
+    },
+    {
+      "rank": 22,
+      "name": "Gebürstetes Titan"
+    },
+    {
+      "rank": 23,
+      "name": "Flüssigmetall-Wirbel"
+    },
+    {
+      "rank": 24,
+      "name": "Marmoradern"
+    },
+    {
+      "rank": 25,
+      "name": "Eiskristall-Optik"
+    },
+    {
+      "rank": 26,
+      "name": "Lava-Risse"
+    },
+    {
+      "rank": 27,
+      "name": "Drachenhaut-Schuppen"
+    },
+    {
+      "rank": 28,
+      "name": "Schlangenhaut-Prägung"
+    },
+    {
+      "rank": 29,
+      "name": "Pixel-Camouflage"
+    },
+    {
+      "rank": 30,
+      "name": "Digitaler Glitch"
+    },
+    {
+      "rank": 31,
+      "name": "Topografische Höhenlinien"
+    },
+    {
+      "rank": 32,
+      "name": "Hexagon-Netz"
+    },
+    {
+      "rank": 33,
+      "name": "Diamant-Rauten"
+    },
+    {
+      "rank": 34,
+      "name": "Schachbrett-Verlauf"
+    },
+    {
+      "rank": 35,
+      "name": "Asymmetrische Racing-Bänder"
+    },
+    {
+      "rank": 36,
+      "name": "Diagonalblöcke"
+    },
+    {
+      "rank": 37,
+      "name": "Konfetti-Sprenkel"
+    },
+    {
+      "rank": 38,
+      "name": "Graffiti-Tags"
+    },
+    {
+      "rank": 39,
+      "name": "Comic-Pop-Art"
+    },
+    {
+      "rank": 40,
+      "name": "Sprühnebel-Effekt"
+    },
+    {
+      "rank": 41,
+      "name": "Polarlicht-Schleier"
+    },
+    {
+      "rank": 42,
+      "name": "Unterwasser-Wellen"
+    },
+    {
+      "rank": 43,
+      "name": "Dschungelblätter"
+    },
+    {
+      "rank": 44,
+      "name": "Flammenverlauf"
+    },
+    {
+      "rank": 45,
+      "name": "Blizzard-Schneesturm"
+    },
+    {
+      "rank": 46,
+      "name": "Sanddünen-Muster"
+    },
+    {
+      "rank": 47,
+      "name": "Gewitterwolken"
+    },
+    {
+      "rank": 48,
+      "name": "Sonnenkorona"
+    },
+    {
+      "rank": 49,
+      "name": "Sternbild-Konstellationen"
+    },
+    {
+      "rank": 50,
+      "name": "Neonröhren-Linien"
+    },
+    {
+      "rank": 51,
+      "name": "Luxus-Pinstripe"
+    },
+    {
+      "rank": 52,
+      "name": "Art-déco-Ornamente"
+    },
+    {
+      "rank": 53,
+      "name": "Barocke Goldornamente"
+    },
+    {
+      "rank": 54,
+      "name": "Japanische Wellen"
+    },
+    {
+      "rank": 55,
+      "name": "Keltische Knoten"
+    },
+    {
+      "rank": 56,
+      "name": "Bauhaus-Geometrie"
+    },
+    {
+      "rank": 57,
+      "name": "Monochrom-Look"
+    },
+    {
+      "rank": 58,
+      "name": "Ton-in-Ton-Prägung"
+    },
+    {
+      "rank": 59,
+      "name": "Perlmutt-Schimmer"
+    },
+    {
+      "rank": 60,
+      "name": "Satin-Glanzstreifen"
+    },
+    {
+      "rank": 61,
+      "name": "Tarnmuster in Vereinsfarben"
+    },
+    {
+      "rank": 62,
+      "name": "Urbaner Beton-Look"
+    },
+    {
+      "rank": 63,
+      "name": "Industrie-Stahlplatten"
+    },
+    {
+      "rank": 64,
+      "name": "Turbinenwirbel"
+    },
+    {
+      "rank": 65,
+      "name": "Schallwellen-Visualisierung"
+    },
+    {
+      "rank": 66,
+      "name": "Equalizer-Balken"
+    },
+    {
+      "rank": 67,
+      "name": "Lichtspuren bei Nacht"
+    },
+    {
+      "rank": 68,
+      "name": "LED-Pixel-Optik"
+    },
+    {
+      "rank": 69,
+      "name": "Leuchtende Konturlinien"
+    },
+    {
+      "rank": 70,
+      "name": "Riesiger Schal als Seitenband"
+    },
+    {
+      "rank": 71,
+      "name": "Trikotstreifen über die Karosserie"
+    },
+    {
+      "rank": 72,
+      "name": "Brustring-inspirierte Seitenlinie"
+    },
+    {
+      "rank": 73,
+      "name": "Flaggenmotiv"
+    },
+    {
+      "rank": 74,
+      "name": "Stadt-Skyline als Panorama"
+    },
+    {
+      "rank": 75,
+      "name": "Heimatregion-Karte"
+    },
+    {
+      "rank": 76,
+      "name": "Stadion-Koordinaten"
+    },
+    {
+      "rank": 77,
+      "name": "Vereinsmotto in Typografie"
+    },
+    {
+      "rank": 78,
+      "name": "Fangesänge als Schriftmuster"
+    },
+    {
+      "rank": 79,
+      "name": "Goldfolien-Akzente"
+    },
+    {
+      "rank": 80,
+      "name": "Chromspiegel-Flächen"
+    },
+    {
+      "rank": 81,
+      "name": "Kupfer-Metallic-Finish"
+    },
+    {
+      "rank": 82,
+      "name": "Irideszierende Mikroflakes"
+    },
+    {
+      "rank": 83,
+      "name": "Mattschwarz mit Neonpaspeln"
+    },
+    {
+      "rank": 84,
+      "name": "Rauchglas-Optik"
+    },
+    {
+      "rank": 85,
+      "name": "Metallic-Sprenkel"
+    },
+    {
+      "rank": 86,
+      "name": "Reflektierende Streifen"
+    },
+    {
+      "rank": 87,
+      "name": "Glow-in-the-dark-Look"
+    },
+    {
+      "rank": 88,
+      "name": "UV-reaktive Akzente"
+    },
+    {
+      "rank": 89,
+      "name": "3D-Waben mit Schatten"
+    },
+    {
+      "rank": 90,
+      "name": "Origami-Faltlinien"
+    },
+    {
+      "rank": 91,
+      "name": "Flügelmotiv"
+    },
+    {
+      "rank": 92,
+      "name": "Adlerfedern"
+    },
+    {
+      "rank": 93,
+      "name": "Löwenmähne"
+    },
+    {
+      "rank": 94,
+      "name": "Drachenillustration"
+    },
+    {
+      "rank": 95,
+      "name": "Phönix aus Flammen"
+    },
+    {
+      "rank": 96,
+      "name": "Kristallformationen"
+    },
+    {
+      "rank": 97,
+      "name": "Abstrakte Speedlines"
+    },
+    {
+      "rank": 98,
+      "name": "Rennflaggen-Muster"
+    },
+    {
+      "rank": 99,
+      "name": "Vereinsfarben als dynamische Farbflächen"
+    },
+    {
+      "rank": 100,
+      "name": "Vereine für einen Mannschaftsbus"
+    }
+  ],
+  "busClubs": [
+    {
+      "rank": 1,
+      "name": "SSC Neapel"
+    },
+    {
+      "rank": 2,
+      "name": "Atlético Madrid"
+    },
+    {
+      "rank": 3,
+      "name": "Galatasaray Istanbul"
+    },
+    {
+      "rank": 4,
+      "name": "Newcastle United"
+    },
+    {
+      "rank": 5,
+      "name": "SC Freiburg"
+    },
+    {
+      "rank": 6,
+      "name": "VfB Stuttgart"
+    },
+    {
+      "rank": 7,
+      "name": "Borussia Dortmund"
+    },
+    {
+      "rank": 8,
+      "name": "FC Bayern München"
+    },
+    {
+      "rank": 9,
+      "name": "Real Madrid"
+    },
+    {
+      "rank": 10,
+      "name": "FC Barcelona"
+    },
+    {
+      "rank": 11,
+      "name": "Manchester United"
+    },
+    {
+      "rank": 12,
+      "name": "Manchester City"
+    },
+    {
+      "rank": 13,
+      "name": "Liverpool FC"
+    },
+    {
+      "rank": 14,
+      "name": "Arsenal FC"
+    },
+    {
+      "rank": 15,
+      "name": "Chelsea FC"
+    },
+    {
+      "rank": 16,
+      "name": "Tottenham Hotspur"
+    },
+    {
+      "rank": 17,
+      "name": "Paris Saint-Germain"
+    },
+    {
+      "rank": 18,
+      "name": "Olympique Marseille"
+    },
+    {
+      "rank": 19,
+      "name": "AS Monaco"
+    },
+    {
+      "rank": 20,
+      "name": "Inter Mailand"
+    },
+    {
+      "rank": 21,
+      "name": "AC Mailand"
+    },
+    {
+      "rank": 22,
+      "name": "Juventus Turin"
+    },
+    {
+      "rank": 23,
+      "name": "AS Rom"
+    },
+    {
+      "rank": 24,
+      "name": "Lazio Rom"
+    },
+    {
+      "rank": 25,
+      "name": "Atalanta Bergamo"
+    },
+    {
+      "rank": 26,
+      "name": "Bayer 04 Leverkusen"
+    },
+    {
+      "rank": 27,
+      "name": "RB Leipzig"
+    },
+    {
+      "rank": 28,
+      "name": "Eintracht Frankfurt"
+    },
+    {
+      "rank": 29,
+      "name": "1. FC Köln"
+    },
+    {
+      "rank": 30,
+      "name": "Hamburger SV"
+    },
+    {
+      "rank": 31,
+      "name": "Werder Bremen"
+    },
+    {
+      "rank": 32,
+      "name": "Borussia Mönchengladbach"
+    },
+    {
+      "rank": 33,
+      "name": "FC Schalke 04"
+    },
+    {
+      "rank": 34,
+      "name": "1. FC Nürnberg"
+    },
+    {
+      "rank": 35,
+      "name": "Hertha BSC"
+    },
+    {
+      "rank": 36,
+      "name": "1. FC Kaiserslautern"
+    },
+    {
+      "rank": 37,
+      "name": "VfL Wolfsburg"
+    },
+    {
+      "rank": 38,
+      "name": "TSG Hoffenheim"
+    },
+    {
+      "rank": 39,
+      "name": "FC Augsburg"
+    },
+    {
+      "rank": 40,
+      "name": "1. FSV Mainz 05"
+    },
+    {
+      "rank": 41,
+      "name": "Benfica Lissabon"
+    },
+    {
+      "rank": 42,
+      "name": "Sporting Lissabon"
+    },
+    {
+      "rank": 43,
+      "name": "FC Porto"
+    },
+    {
+      "rank": 44,
+      "name": "Ajax Amsterdam"
+    },
+    {
+      "rank": 45,
+      "name": "PSV Eindhoven"
+    },
+    {
+      "rank": 46,
+      "name": "Feyenoord Rotterdam"
+    },
+    {
+      "rank": 47,
+      "name": "Celtic Glasgow"
+    },
+    {
+      "rank": 48,
+      "name": "Rangers FC"
+    },
+    {
+      "rank": 49,
+      "name": "Fenerbahçe Istanbul"
+    },
+    {
+      "rank": 50,
+      "name": "Be■ikta■ Istanbul"
+    },
+    {
+      "rank": 51,
+      "name": "Trabzonspor"
+    },
+    {
+      "rank": 52,
+      "name": "Olympiakos Piräus"
+    },
+    {
+      "rank": 53,
+      "name": "Panathinaikos Athen"
+    },
+    {
+      "rank": 54,
+      "name": "Roter Stern Belgrad"
+    },
+    {
+      "rank": 55,
+      "name": "Dinamo Zagreb"
+    },
+    {
+      "rank": 56,
+      "name": "Shakhtar Donezk"
+    },
+    {
+      "rank": 57,
+      "name": "Dynamo Kiew"
+    },
+    {
+      "rank": 58,
+      "name": "Club Brugge"
+    },
+    {
+      "rank": 59,
+      "name": "RSC Anderlecht"
+    },
+    {
+      "rank": 60,
+      "name": "Bologna FC"
+    },
+    {
+      "rank": 61,
+      "name": "ACF Fiorentina"
+    },
+    {
+      "rank": 62,
+      "name": "Torino FC"
+    },
+    {
+      "rank": 63,
+      "name": "Sampdoria"
+    },
+    {
+      "rank": 64,
+      "name": "Sevilla FC"
+    },
+    {
+      "rank": 65,
+      "name": "Real Betis"
+    },
+    {
+      "rank": 66,
+      "name": "Valencia CF"
+    },
+    {
+      "rank": 67,
+      "name": "Villarreal CF"
+    },
+    {
+      "rank": 68,
+      "name": "Athletic Bilbao"
+    },
+    {
+      "rank": 69,
+      "name": "Real Sociedad"
+    },
+    {
+      "rank": 70,
+      "name": "Girona FC"
+    },
+    {
+      "rank": 71,
+      "name": "Leeds United"
+    },
+    {
+      "rank": 72,
+      "name": "Aston Villa"
+    },
+    {
+      "rank": 73,
+      "name": "Everton FC"
+    },
+    {
+      "rank": 74,
+      "name": "West Ham United"
+    },
+    {
+      "rank": 75,
+      "name": "Nottingham Forest"
+    },
+    {
+      "rank": 76,
+      "name": "Wolverhampton Wanderers"
+    },
+    {
+      "rank": 77,
+      "name": "Brighton & Hove Albion"
+    },
+    {
+      "rank": 78,
+      "name": "Sunderland AFC"
+    },
+    {
+      "rank": 79,
+      "name": "Leicester City"
+    },
+    {
+      "rank": 80,
+      "name": "Olympique Lyon"
+    },
+    {
+      "rank": 81,
+      "name": "LOSC Lille"
+    },
+    {
+      "rank": 82,
+      "name": "AS Saint-Étienne"
+    },
+    {
+      "rank": 83,
+      "name": "Stade Rennais"
+    },
+    {
+      "rank": 84,
+      "name": "RC Lens"
+    },
+    {
+      "rank": 85,
+      "name": "FC Nantes"
+    },
+    {
+      "rank": 86,
+      "name": "Boca Juniors"
+    },
+    {
+      "rank": 87,
+      "name": "River Plate"
+    },
+    {
+      "rank": 88,
+      "name": "Flamengo"
+    },
+    {
+      "rank": 89,
+      "name": "Palmeiras"
+    },
+    {
+      "rank": 90,
+      "name": "Corinthians"
+    },
+    {
+      "rank": 91,
+      "name": "Santos FC"
+    },
+    {
+      "rank": 92,
+      "name": "São Paulo FC"
+    },
+    {
+      "rank": 93,
+      "name": "Fluminense"
+    },
+    {
+      "rank": 94,
+      "name": "Al-Hilal"
+    },
+    {
+      "rank": 95,
+      "name": "Al-Nassr"
+    },
+    {
+      "rank": 96,
+      "name": "Al-Ittihad"
+    },
+    {
+      "rank": 97,
+      "name": "LA Galaxy"
+    },
+    {
+      "rank": 98,
+      "name": "Inter Miami"
+    },
+    {
+      "rank": 99,
+      "name": "Cruz Azul"
+    },
+    {
+      "rank": 100,
+      "name": "Hauptsponsoren für einen Mannschaftsbus"
+    }
+  ],
+  "busSponsors": [
+    {
+      "rank": 1,
+      "name": "Spotify"
+    },
+    {
+      "rank": 2,
+      "name": "Red Bull"
+    },
+    {
+      "rank": 3,
+      "name": "Emirates"
+    },
+    {
+      "rank": 4,
+      "name": "PlayStation"
+    },
+    {
+      "rank": 5,
+      "name": "Adidas"
+    },
+    {
+      "rank": 6,
+      "name": "Nike"
+    },
+    {
+      "rank": 7,
+      "name": "Puma"
+    },
+    {
+      "rank": 8,
+      "name": "Coca-Cola"
+    },
+    {
+      "rank": 9,
+      "name": "Pepsi"
+    },
+    {
+      "rank": 10,
+      "name": "Samsung"
+    },
+    {
+      "rank": 11,
+      "name": "Apple"
+    },
+    {
+      "rank": 12,
+      "name": "Google"
+    },
+    {
+      "rank": 13,
+      "name": "Microsoft"
+    },
+    {
+      "rank": 14,
+      "name": "Amazon"
+    },
+    {
+      "rank": 15,
+      "name": "Netflix"
+    },
+    {
+      "rank": 16,
+      "name": "Disney+"
+    },
+    {
+      "rank": 17,
+      "name": "Lufthansa"
+    },
+    {
+      "rank": 18,
+      "name": "Turkish Airlines"
+    },
+    {
+      "rank": 19,
+      "name": "Qatar Airways"
+    },
+    {
+      "rank": 20,
+      "name": "Etihad Airways"
+    },
+    {
+      "rank": 21,
+      "name": "ITA Airways"
+    },
+    {
+      "rank": 22,
+      "name": "DHL"
+    },
+    {
+      "rank": 23,
+      "name": "FedEx"
+    },
+    {
+      "rank": 24,
+      "name": "UPS"
+    },
+    {
+      "rank": 25,
+      "name": "Deutsche Bahn"
+    },
+    {
+      "rank": 26,
+      "name": "FlixBus"
+    },
+    {
+      "rank": 27,
+      "name": "Sixt"
+    },
+    {
+      "rank": 28,
+      "name": "Europcar"
+    },
+    {
+      "rank": 29,
+      "name": "Hertz"
+    },
+    {
+      "rank": 30,
+      "name": "Porsche"
+    },
+    {
+      "rank": 31,
+      "name": "Mercedes-Benz"
+    },
+    {
+      "rank": 32,
+      "name": "BMW"
+    },
+    {
+      "rank": 33,
+      "name": "Audi"
+    },
+    {
+      "rank": 34,
+      "name": "Volkswagen"
+    },
+    {
+      "rank": 35,
+      "name": "Škoda"
+    },
+    {
+      "rank": 36,
+      "name": "Toyota"
+    },
+    {
+      "rank": 37,
+      "name": "Lexus"
+    },
+    {
+      "rank": 38,
+      "name": "Hyundai"
+    },
+    {
+      "rank": 39,
+      "name": "Kia"
+    },
+    {
+      "rank": 40,
+      "name": "EA Sports"
+    },
+    {
+      "rank": 41,
+      "name": "Xbox"
+    },
+    {
+      "rank": 42,
+      "name": "Nintendo"
+    },
+    {
+      "rank": 43,
+      "name": "Konami"
+    },
+    {
+      "rank": 44,
+      "name": "SEGA"
+    },
+    {
+      "rank": 45,
+      "name": "Twitch"
+    },
+    {
+      "rank": 46,
+      "name": "YouTube"
+    },
+    {
+      "rank": 47,
+      "name": "TikTok"
+    },
+    {
+      "rank": 48,
+      "name": "Snapchat"
+    },
+    {
+      "rank": 49,
+      "name": "Instagram"
+    },
+    {
+      "rank": 50,
+      "name": "Monster Energy"
+    },
+    {
+      "rank": 51,
+      "name": "Powerade"
+    },
+    {
+      "rank": 52,
+      "name": "Gatorade"
+    },
+    {
+      "rank": 53,
+      "name": "Coca-Cola Zero"
+    },
+    {
+      "rank": 54,
+      "name": "Fanta"
+    },
+    {
+      "rank": 55,
+      "name": "Sprite"
+    },
+    {
+      "rank": 56,
+      "name": "Pringles"
+    },
+    {
+      "rank": 57,
+      "name": "Lay's"
+    },
+    {
+      "rank": 58,
+      "name": "Lego"
+    },
+    {
+      "rank": 59,
+      "name": "Mattel"
+    },
+    {
+      "rank": 60,
+      "name": "Hot Wheels"
+    },
+    {
+      "rank": 61,
+      "name": "IKEA"
+    },
+    {
+      "rank": 62,
+      "name": "Lidl"
+    },
+    {
+      "rank": 63,
+      "name": "Aldi"
+    },
+    {
+      "rank": 64,
+      "name": "Edeka"
+    },
+    {
+      "rank": 65,
+      "name": "REWE"
+    },
+    {
+      "rank": 66,
+      "name": "Kaufland"
+    },
+    {
+      "rank": 67,
+      "name": "Visa"
+    },
+    {
+      "rank": 68,
+      "name": "Mastercard"
+    },
+    {
+      "rank": 69,
+      "name": "PayPal"
+    },
+    {
+      "rank": 70,
+      "name": "American Express"
+    },
+    {
+      "rank": 71,
+      "name": "N26"
+    },
+    {
+      "rank": 72,
+      "name": "ING"
+    },
+    {
+      "rank": 73,
+      "name": "Commerzbank"
+    },
+    {
+      "rank": 74,
+      "name": "Deutsche Bank"
+    },
+    {
+      "rank": 75,
+      "name": "Allianz"
+    },
+    {
+      "rank": 76,
+      "name": "HUK-Coburg"
+    },
+    {
+      "rank": 77,
+      "name": "Rolex"
+    },
+    {
+      "rank": 78,
+      "name": "TAG Heuer"
+    },
+    {
+      "rank": 79,
+      "name": "Casio"
+    },
+    {
+      "rank": 80,
+      "name": "Seiko"
+    },
+    {
+      "rank": 81,
+      "name": "Swatch"
+    },
+    {
+      "rank": 82,
+      "name": "Ray-Ban"
+    },
+    {
+      "rank": 83,
+      "name": "Oakley"
+    },
+    {
+      "rank": 84,
+      "name": "Bose"
+    },
+    {
+      "rank": 85,
+      "name": "Sony"
+    },
+    {
+      "rank": 86,
+      "name": "JBL"
+    },
+    {
+      "rank": 87,
+      "name": "Booking.com"
+    },
+    {
+      "rank": 88,
+      "name": "Airbnb"
+    },
+    {
+      "rank": 89,
+      "name": "Expedia"
+    },
+    {
+      "rank": 90,
+      "name": "Uber"
+    },
+    {
+      "rank": 91,
+      "name": "Bolt"
+    },
+    {
+      "rank": 92,
+      "name": "Indeed"
+    },
+    {
+      "rank": 93,
+      "name": "LinkedIn"
+    },
+    {
+      "rank": 94,
+      "name": "Adobe"
+    },
+    {
+      "rank": 95,
+      "name": "Canva"
+    },
+    {
+      "rank": 96,
+      "name": "Ionos"
+    },
+    {
+      "rank": 97,
+      "name": "Reddit"
+    },
+    {
+      "rank": 98,
+      "name": "Discord"
+    },
+    {
+      "rank": 99,
+      "name": "Dropbox"
+    },
+    {
+      "rank": 100,
+      "name": "Automarken & Untermarken"
+    }
+  ],
+  "busBrands": [
+    {
+      "rank": 1,
+      "name": "Mercedes-Benz"
+    },
+    {
+      "rank": 2,
+      "name": "Mercedes-Maybach"
+    },
+    {
+      "rank": 3,
+      "name": "Mercedes-AMG"
+    },
+    {
+      "rank": 4,
+      "name": "Setra"
+    },
+    {
+      "rank": 5,
+      "name": "MAN"
+    },
+    {
+      "rank": 6,
+      "name": "Neoplan"
+    },
+    {
+      "rank": 7,
+      "name": "Volkswagen Nutzfahrzeuge"
+    },
+    {
+      "rank": 8,
+      "name": "Volkswagen"
+    },
+    {
+      "rank": 9,
+      "name": "Audi"
+    },
+    {
+      "rank": 10,
+      "name": "Porsche"
+    },
+    {
+      "rank": 11,
+      "name": "BMW"
+    },
+    {
+      "rank": 12,
+      "name": "BMW M"
+    },
+    {
+      "rank": 13,
+      "name": "Rolls-Royce"
+    },
+    {
+      "rank": 14,
+      "name": "MINI"
+    },
+    {
+      "rank": 15,
+      "name": "Alpina"
+    },
+    {
+      "rank": 16,
+      "name": "Lamborghini"
+    },
+    {
+      "rank": 17,
+      "name": "Bentley"
+    },
+    {
+      "rank": 18,
+      "name": "Bugatti"
+    },
+    {
+      "rank": 19,
+      "name": "Škoda"
+    },
+    {
+      "rank": 20,
+      "name": "SEAT"
+    },
+    {
+      "rank": 21,
+      "name": "CUPRA"
+    },
+    {
+      "rank": 22,
+      "name": "Ford"
+    },
+    {
+      "rank": 23,
+      "name": "Ford Pro"
+    },
+    {
+      "rank": 24,
+      "name": "Lincoln"
+    },
+    {
+      "rank": 25,
+      "name": "Cadillac"
+    },
+    {
+      "rank": 26,
+      "name": "Chevrolet"
+    },
+    {
+      "rank": 27,
+      "name": "GMC"
+    },
+    {
+      "rank": 28,
+      "name": "Buick"
+    },
+    {
+      "rank": 29,
+      "name": "Chrysler"
+    },
+    {
+      "rank": 30,
+      "name": "Dodge"
+    },
+    {
+      "rank": 31,
+      "name": "Jeep"
+    },
+    {
+      "rank": 32,
+      "name": "Ram"
+    },
+    {
+      "rank": 33,
+      "name": "Tesla"
+    },
+    {
+      "rank": 34,
+      "name": "Lucid"
+    },
+    {
+      "rank": 35,
+      "name": "Rivian"
+    },
+    {
+      "rank": 36,
+      "name": "Polestar"
+    },
+    {
+      "rank": 37,
+      "name": "Volvo"
+    },
+    {
+      "rank": 38,
+      "name": "Lotus"
+    },
+    {
+      "rank": 39,
+      "name": "Jaguar"
+    },
+    {
+      "rank": 40,
+      "name": "Land Rover"
+    },
+    {
+      "rank": 41,
+      "name": "Range Rover"
+    },
+    {
+      "rank": 42,
+      "name": "Aston Martin"
+    },
+    {
+      "rank": 43,
+      "name": "McLaren"
+    },
+    {
+      "rank": 44,
+      "name": "Ferrari"
+    },
+    {
+      "rank": 45,
+      "name": "Maserati"
+    },
+    {
+      "rank": 46,
+      "name": "Alfa Romeo"
+    },
+    {
+      "rank": 47,
+      "name": "Fiat"
+    },
+    {
+      "rank": 48,
+      "name": "Abarth"
+    },
+    {
+      "rank": 49,
+      "name": "Lancia"
+    },
+    {
+      "rank": 50,
+      "name": "Renault"
+    },
+    {
+      "rank": 51,
+      "name": "Alpine"
+    },
+    {
+      "rank": 52,
+      "name": "Dacia"
+    },
+    {
+      "rank": 53,
+      "name": "Peugeot"
+    },
+    {
+      "rank": 54,
+      "name": "DS Automobiles"
+    },
+    {
+      "rank": 55,
+      "name": "Citroën"
+    },
+    {
+      "rank": 56,
+      "name": "Opel"
+    },
+    {
+      "rank": 57,
+      "name": "Vauxhall"
+    },
+    {
+      "rank": 58,
+      "name": "Iveco"
+    },
+    {
+      "rank": 59,
+      "name": "Irisbus"
+    },
+    {
+      "rank": 60,
+      "name": "Toyota"
+    },
+    {
+      "rank": 61,
+      "name": "Lexus"
+    },
+    {
+      "rank": 62,
+      "name": "Nissan"
+    },
+    {
+      "rank": 63,
+      "name": "Infiniti"
+    },
+    {
+      "rank": 64,
+      "name": "Mitsubishi"
+    },
+    {
+      "rank": 65,
+      "name": "Honda"
+    },
+    {
+      "rank": 66,
+      "name": "Acura"
+    },
+    {
+      "rank": 67,
+      "name": "Mazda"
+    },
+    {
+      "rank": 68,
+      "name": "Subaru"
+    },
+    {
+      "rank": 69,
+      "name": "Hyundai"
+    },
+    {
+      "rank": 70,
+      "name": "Genesis"
+    },
+    {
+      "rank": 71,
+      "name": "Kia"
+    },
+    {
+      "rank": 72,
+      "name": "KGM"
+    },
+    {
+      "rank": 73,
+      "name": "BYD"
+    },
+    {
+      "rank": 74,
+      "name": "Denza"
+    },
+    {
+      "rank": 75,
+      "name": "Yangwang"
+    },
+    {
+      "rank": 76,
+      "name": "Nio"
+    },
+    {
+      "rank": 77,
+      "name": "Zeekr"
+    },
+    {
+      "rank": 78,
+      "name": "XPeng"
+    },
+    {
+      "rank": 79,
+      "name": "Geely"
+    },
+    {
+      "rank": 80,
+      "name": "Lynk & Co"
+    },
+    {
+      "rank": 81,
+      "name": "Chery"
+    },
+    {
+      "rank": 82,
+      "name": "Omoda"
+    },
+    {
+      "rank": 83,
+      "name": "Jaecoo"
+    },
+    {
+      "rank": 84,
+      "name": "Great Wall Motor"
+    },
+    {
+      "rank": 85,
+      "name": "Haval"
+    },
+    {
+      "rank": 86,
+      "name": "Tank"
+    },
+    {
+      "rank": 87,
+      "name": "Hongqi"
+    },
+    {
+      "rank": 88,
+      "name": "FAW"
+    },
+    {
+      "rank": 89,
+      "name": "Yutong"
+    },
+    {
+      "rank": 90,
+      "name": "King Long"
+    },
+    {
+      "rank": 91,
+      "name": "Higer"
+    },
+    {
+      "rank": 92,
+      "name": "Zhongtong"
+    },
+    {
+      "rank": 93,
+      "name": "Van Hool"
+    },
+    {
+      "rank": 94,
+      "name": "Irizar"
+    },
+    {
+      "rank": 95,
+      "name": "Volvo Buses"
+    },
+    {
+      "rank": 96,
+      "name": "Scania"
+    },
+    {
+      "rank": 97,
+      "name": "Solaris"
+    },
+    {
+      "rank": 98,
+      "name": "Wrightbus"
+    },
+    {
+      "rank": 99,
+      "name": "Alexander Dennis"
+    },
+    {
+      "rank": 100,
+      "name": "BMC"
+    }
+  ],
+  "uglyColors": [
+    {
+      "rank": 1,
+      "name": "Senfgelb"
+    },
+    {
+      "rank": 2,
+      "name": "Schlammgrün"
+    },
+    {
+      "rank": 3,
+      "name": "Neonorange"
+    },
+    {
+      "rank": 4,
+      "name": "Neongelb"
+    },
+    {
+      "rank": 5,
+      "name": "Neonpink"
+    },
+    {
+      "rank": 6,
+      "name": "Neonlila"
+    },
+    {
+      "rank": 7,
+      "name": "Giftgrün"
+    },
+    {
+      "rank": 8,
+      "name": "Kackbraun"
+    },
+    {
+      "rank": 9,
+      "name": "Matschbraun"
+    },
+    {
+      "rank": 10,
+      "name": "Graubeige"
+    },
+    {
+      "rank": 11,
+      "name": "Staubrosa"
+    },
+    {
+      "rank": 12,
+      "name": "Schmutziges Türkis"
+    },
+    {
+      "rank": 13,
+      "name": "Verwaschenes Mint"
+    },
+    {
+      "rank": 14,
+      "name": "Fahles Olivgrün"
+    },
+    {
+      "rank": 15,
+      "name": "Rostrot"
+    },
+    {
+      "rank": 16,
+      "name": "Kupferbraun"
+    },
+    {
+      "rank": 17,
+      "name": "Trübes Petrol"
+    },
+    {
+      "rank": 18,
+      "name": "Schlammblau"
+    },
+    {
+      "rank": 19,
+      "name": "Betongrau"
+    },
+    {
+      "rank": 20,
+      "name": "Krankenhausgrün"
+    },
+    {
+      "rank": 21,
+      "name": "Pastellgelb"
+    },
+    {
+      "rank": 22,
+      "name": "Pastellorange"
+    },
+    {
+      "rank": 23,
+      "name": "Pastellbraun"
+    },
+    {
+      "rank": 24,
+      "name": "Pastellgrau"
+    },
+    {
+      "rank": 25,
+      "name": "Pastellbeige"
+    },
+    {
+      "rank": 26,
+      "name": "Neon-Cyan"
+    },
+    {
+      "rank": 27,
+      "name": "Neonkoralle"
+    },
+    {
+      "rank": 28,
+      "name": "Neonlimette"
+    },
+    {
+      "rank": 29,
+      "name": "Neonlavendel"
+    },
+    {
+      "rank": 30,
+      "name": "Signalorange"
+    },
+    {
+      "rank": 31,
+      "name": "Senf- und Schlammgrün"
+    },
+    {
+      "rank": 32,
+      "name": "Neongelb und Braun"
+    },
+    {
+      "rank": 33,
+      "name": "Pink und Olivgrün"
+    },
+    {
+      "rank": 34,
+      "name": "Orange und Violett"
+    },
+    {
+      "rank": 35,
+      "name": "Türkis und Rostrot"
+    },
+    {
+      "rank": 36,
+      "name": "Beige und Neonpink"
+    },
+    {
+      "rank": 37,
+      "name": "Braun und Hellblau"
+    },
+    {
+      "rank": 38,
+      "name": "Schlammblau und Gelb"
+    },
+    {
+      "rank": 39,
+      "name": "Grau und Giftgrün"
+    },
+    {
+      "rank": 40,
+      "name": "Oliv und Magenta"
+    },
+    {
+      "rank": 41,
+      "name": "Schmutziges Gelb"
+    },
+    {
+      "rank": 42,
+      "name": "Verbranntes Orange"
+    },
+    {
+      "rank": 43,
+      "name": "Fahles Flieder"
+    },
+    {
+      "rank": 44,
+      "name": "Graustichiges Rosa"
+    },
+    {
+      "rank": 45,
+      "name": "Vergilbtes Weiß"
+    },
+    {
+      "rank": 46,
+      "name": "Schmutziges Creme"
+    },
+    {
+      "rank": 47,
+      "name": "Fahlgrün"
+    },
+    {
+      "rank": 48,
+      "name": "Aschblau"
+    },
+    {
+      "rank": 49,
+      "name": "Taubengrau"
+    },
+    {
+      "rank": 50,
+      "name": "Graubraun"
+    },
+    {
+      "rank": 51,
+      "name": "Neonrot"
+    },
+    {
+      "rank": 52,
+      "name": "Neonbraun (Effektton)"
+    },
+    {
+      "rank": 53,
+      "name": "Schwarz und Senf"
+    },
+    {
+      "rank": 54,
+      "name": "Dunkelbraun und Pink"
+    },
+    {
+      "rank": 55,
+      "name": "Khaki und Orange"
+    },
+    {
+      "rank": 56,
+      "name": "Beige und Petrol"
+    },
+    {
+      "rank": 57,
+      "name": "Lila und Rostbraun"
+    },
+    {
+      "rank": 58,
+      "name": "Mint und Senfgelb"
+    },
+    {
+      "rank": 59,
+      "name": "Koralle und Oliv"
+    },
+    {
+      "rank": 60,
+      "name": "Grau und Senf"
+    },
+    {
+      "rank": 61,
+      "name": "Blasses Zitronengelb"
+    },
+    {
+      "rank": 62,
+      "name": "Schlammiges Khaki"
+    },
+    {
+      "rank": 63,
+      "name": "Trübes Apricot"
+    },
+    {
+      "rank": 64,
+      "name": "Staubiges Lila"
+    },
+    {
+      "rank": 65,
+      "name": "Fahles Himmelblau"
+    },
+    {
+      "rank": 66,
+      "name": "Vergrautes Türkis"
+    },
+    {
+      "rank": 67,
+      "name": "Schmutziges Limettengrün"
+    },
+    {
+      "rank": 68,
+      "name": "Dunkles Beige"
+    },
+    {
+      "rank": 69,
+      "name": "Graues Ocker"
+    },
+    {
+      "rank": 70,
+      "name": "Mattes Rostorange"
+    },
+    {
+      "rank": 71,
+      "name": "Braungrün"
+    },
+    {
+      "rank": 72,
+      "name": "Gelbgrün mit Graustich"
+    },
+    {
+      "rank": 73,
+      "name": "Rosa-Beige"
+    },
+    {
+      "rank": 74,
+      "name": "Orange-Beige"
+    },
+    {
+      "rank": 75,
+      "name": "Violettgrau"
+    },
+    {
+      "rank": 76,
+      "name": "Blaugrün-Grau"
+    },
+    {
+      "rank": 77,
+      "name": "Schwarzbraun"
+    },
+    {
+      "rank": 78,
+      "name": "Gelbocker"
+    },
+    {
+      "rank": 79,
+      "name": "Schmutziges Mauve"
+    },
+    {
+      "rank": 80,
+      "name": "Neonpastell-Mix"
+    },
+    {
+      "rank": 81,
+      "name": "Senfgelb mit Weiß"
+    },
+    {
+      "rank": 82,
+      "name": "Senfgelb mit Hellgrau"
+    },
+    {
+      "rank": 83,
+      "name": "Neongrün mit Beige"
+    },
+    {
+      "rank": 84,
+      "name": "Orange mit Schlammblau"
+    },
+    {
+      "rank": 85,
+      "name": "Pink mit Khaki"
+    },
+    {
+      "rank": 86,
+      "name": "Braun mit Türkis"
+    },
+    {
+      "rank": 87,
+      "name": "Oliv mit Flieder"
+    },
+    {
+      "rank": 88,
+      "name": "Rostrot mit Mint"
+    },
+    {
+      "rank": 89,
+      "name": "Grau mit Apricot"
+    },
+    {
+      "rank": 90,
+      "name": "Beige mit Giftgrün"
+    },
+    {
+      "rank": 91,
+      "name": "Schwarz mit Neonorange"
+    },
+    {
+      "rank": 92,
+      "name": "Weiß mit Senfgelb"
+    },
+    {
+      "rank": 93,
+      "name": "Dunkelgrün mit Rostrot"
+    },
+    {
+      "rank": 94,
+      "name": "Hellbraun mit Pink"
+    },
+    {
+      "rank": 95,
+      "name": "Schlammgrau mit Gelb"
+    },
+    {
+      "rank": 96,
+      "name": "Fahlblau mit Orange"
+    },
+    {
+      "rank": 97,
+      "name": "Pastellmix ohne Kontrast"
+    },
+    {
+      "rank": 98,
+      "name": "Drei konkurrierende Neonfarben"
+    },
+    {
+      "rank": 99,
+      "name": "Vier fast gleiche Grautöne"
+    },
+    {
+      "rank": 100,
+      "name": "Unharmonischer Regenbogen"
+    }
+  ],
+  "uglyPatterns": [
+    {
+      "rank": 1,
+      "name": "Leopardenmuster"
+    },
+    {
+      "rank": 2,
+      "name": "Zebramuster"
+    },
+    {
+      "rank": 3,
+      "name": "Schlangenhaut"
+    },
+    {
+      "rank": 4,
+      "name": "Kuhflecken"
+    },
+    {
+      "rank": 5,
+      "name": "Giraffenflecken"
+    },
+    {
+      "rank": 6,
+      "name": "Tigerstreifen"
+    },
+    {
+      "rank": 7,
+      "name": "Dalmatinerpunkte"
+    },
+    {
+      "rank": 8,
+      "name": "Tarnflecken in Neonfarben"
+    },
+    {
+      "rank": 9,
+      "name": "Pixel-Camouflage"
+    },
+    {
+      "rank": 10,
+      "name": "Digital-Camouflage"
+    },
+    {
+      "rank": 11,
+      "name": "Holzmaserung"
+    },
+    {
+      "rank": 12,
+      "name": "Marmoroptik"
+    },
+    {
+      "rank": 13,
+      "name": "Flammenmuster"
+    },
+    {
+      "rank": 14,
+      "name": "Schlangenschuppen"
+    },
+    {
+      "rank": 15,
+      "name": "Fischschuppen"
+    },
+    {
+      "rank": 16,
+      "name": "Schachbrett in Neonfarben"
+    },
+    {
+      "rank": 17,
+      "name": "Riesige Karos"
+    },
+    {
+      "rank": 18,
+      "name": "Winzige Karos"
+    },
+    {
+      "rank": 19,
+      "name": "Unregelmäßige Querstreifen"
+    },
+    {
+      "rank": 20,
+      "name": "Unregelmäßige Längsstreifen"
+    },
+    {
+      "rank": 21,
+      "name": "Zickzack in fünf Farben"
+    },
+    {
+      "rank": 22,
+      "name": "Optische Täuschung"
+    },
+    {
+      "rank": 23,
+      "name": "Wirre Wellenlinien"
+    },
+    {
+      "rank": 24,
+      "name": "Kringel-Muster"
+    },
+    {
+      "rank": 25,
+      "name": "Spiralen über die ganze Brust"
+    },
+    {
+      "rank": 26,
+      "name": "Konfetti-Print"
+    },
+    {
+      "rank": 27,
+      "name": "Graffiti-Wand"
+    },
+    {
+      "rank": 28,
+      "name": "Spritzlack-Optik"
+    },
+    {
+      "rank": 29,
+      "name": "Farbkleckse"
+    },
+    {
+      "rank": 30,
+      "name": "Wasserflecken"
+    },
+    {
+      "rank": 31,
+      "name": "Rostflecken-Optik"
+    },
+    {
+      "rank": 32,
+      "name": "Schimmel-Optik"
+    },
+    {
+      "rank": 33,
+      "name": "Beton-Textur"
+    },
+    {
+      "rank": 34,
+      "name": "Backsteinmauer-Print"
+    },
+    {
+      "rank": 35,
+      "name": "Zeitungsdruck"
+    },
+    {
+      "rank": 36,
+      "name": "Comic-Sprechblasen"
+    },
+    {
+      "rank": 37,
+      "name": "Schriftzeichen-Chaos"
+    },
+    {
+      "rank": 38,
+      "name": "Zufällige Zahlen"
+    },
+    {
+      "rank": 39,
+      "name": "Riesige Punkte"
+    },
+    {
+      "rank": 40,
+      "name": "Mikropunkte ohne Ordnung"
+    },
+    {
+      "rank": 41,
+      "name": "Pixelherzen"
+    },
+    {
+      "rank": 42,
+      "name": "Sterne in Zufallsgrößen"
+    },
+    {
+      "rank": 43,
+      "name": "Blitze kreuz und quer"
+    },
+    {
+      "rank": 44,
+      "name": "Wolkenmuster"
+    },
+    {
+      "rank": 45,
+      "name": "Regenbogen-Verlauf mit harten Kanten"
+    },
+    {
+      "rank": 46,
+      "name": "Farbverlauf in Streifen"
+    },
+    {
+      "rank": 47,
+      "name": "Farbverlauf nur auf einer Seite"
+    },
+    {
+      "rank": 48,
+      "name": "Farbverlauf mit Flecken"
+    },
+    {
+      "rank": 49,
+      "name": "Camouflage in Pastell"
+    },
+    {
+      "rank": 50,
+      "name": "Camouflage in Braun-Beige"
+    },
+    {
+      "rank": 51,
+      "name": "Schachbrett mit verzogenen Feldern"
+    },
+    {
+      "rank": 52,
+      "name": "Asymmetrische Rauten"
+    },
+    {
+      "rank": 53,
+      "name": "Rauten in zehn Größen"
+    },
+    {
+      "rank": 54,
+      "name": "Dreiecke ohne Ordnung"
+    },
+    {
+      "rank": 55,
+      "name": "Zufällige Fünfecke"
+    },
+    {
+      "rank": 56,
+      "name": "Überlappende Kreise"
+    },
+    {
+      "rank": 57,
+      "name": "Kreise mit Schatten"
+    },
+    {
+      "rank": 58,
+      "name": "Kreisringe in Neon"
+    },
+    {
+      "rank": 59,
+      "name": "Wabenmuster in drei Größen"
+    },
+    {
+      "rank": 60,
+      "name": "Wabenmuster mit Lücken"
+    },
+    {
+      "rank": 61,
+      "name": "Falsche Lederoptik"
+    },
+    {
+      "rank": 62,
+      "name": "Fell-Print"
+    },
+    {
+      "rank": 63,
+      "name": "Federn-Print"
+    },
+    {
+      "rank": 64,
+      "name": "Schuppen in Regenbogenfarben"
+    },
+    {
+      "rank": 65,
+      "name": "Dschungelblätter in Neon"
+    },
+    {
+      "rank": 66,
+      "name": "Palmenblätter überladen"
+    },
+    {
+      "rank": 67,
+      "name": "Blumenwiese in grellen Farben"
+    },
+    {
+      "rank": 68,
+      "name": "Rosenmuster"
+    },
+    {
+      "rank": 69,
+      "name": "Totenkopf-Print"
+    },
+    {
+      "rank": 70,
+      "name": "Skelett-Print"
+    },
+    {
+      "rank": 71,
+      "name": "Schmierige Pinselstriche"
+    },
+    {
+      "rank": 72,
+      "name": "Pinselstriche in alle Richtungen"
+    },
+    {
+      "rank": 73,
+      "name": "Graue Tarnstreifen"
+    },
+    {
+      "rank": 74,
+      "name": "Schlamm-Spritzer"
+    },
+    {
+      "rank": 75,
+      "name": "Schneeleopard-Print"
+    },
+    {
+      "rank": 76,
+      "name": "Krokodilhaut-Optik"
+    },
+    {
+      "rank": 77,
+      "name": "Gepunktete Schärpe"
+    },
+    {
+      "rank": 78,
+      "name": "Querstreifen in fünf Breiten"
+    },
+    {
+      "rank": 79,
+      "name": "Streifen mit wechselnden Abständen"
+    },
+    {
+      "rank": 80,
+      "name": "Doppelte Streifen, die nicht fluchten"
+    },
+    {
+      "rank": 81,
+      "name": "Pixel-Camouflage mit Riesenlogo"
+    },
+    {
+      "rank": 82,
+      "name": "Camouflage plus Leopardenmuster"
+    },
+    {
+      "rank": 83,
+      "name": "Zebra plus Schlangenhaut"
+    },
+    {
+      "rank": 84,
+      "name": "Flammen plus Tarnmuster"
+    },
+    {
+      "rank": 85,
+      "name": "Schachbrett plus Farbverlauf"
+    },
+    {
+      "rank": 86,
+      "name": "Rauten plus Polka-Dots"
+    },
+    {
+      "rank": 87,
+      "name": "Blumen plus Graffiti"
+    },
+    {
+      "rank": 88,
+      "name": "Marmor plus Holzmaserung"
+    },
+    {
+      "rank": 89,
+      "name": "Drei Muster übereinander"
+    },
+    {
+      "rank": 90,
+      "name": "Muster ohne erkennbare Wiederholung"
+    },
+    {
+      "rank": 91,
+      "name": "Überdimensionierte Brustgrafik"
+    },
+    {
+      "rank": 92,
+      "name": "All-over-Logos"
+    },
+    {
+      "rank": 93,
+      "name": "All-over-Mini-Schrift"
+    },
+    {
+      "rank": 94,
+      "name": "Zufällige Sponsor-Schatten"
+    },
+    {
+      "rank": 95,
+      "name": "Kartenlinien-Print ohne Konzept"
+    },
+    {
+      "rank": 96,
+      "name": "Topografische Linien in Neon"
+    },
+    {
+      "rank": 97,
+      "name": "Barcode-Muster"
+    },
+    {
+      "rank": 98,
+      "name": "QR-Code-Flächen"
+    },
+    {
+      "rank": 99,
+      "name": "Schaltkreis-Print"
+    },
+    {
+      "rank": 100,
+      "name": "Faux-Denim-Jeansoptik"
+    }
+  ],
+  "uglySponsors": [
+    {
+      "rank": 1,
+      "name": "Burger King"
+    },
+    {
+      "rank": 2,
+      "name": "McDonald's"
+    },
+    {
+      "rank": 3,
+      "name": "KFC"
+    },
+    {
+      "rank": 4,
+      "name": "Pizza Hut"
+    },
+    {
+      "rank": 5,
+      "name": "Domino's Pizza"
+    },
+    {
+      "rank": 6,
+      "name": "Subway"
+    },
+    {
+      "rank": 7,
+      "name": "Taco Bell"
+    },
+    {
+      "rank": 8,
+      "name": "Wendy's"
+    },
+    {
+      "rank": 9,
+      "name": "Dunkin'"
+    },
+    {
+      "rank": 10,
+      "name": "Starbucks"
+    },
+    {
+      "rank": 11,
+      "name": "Haribo"
+    },
+    {
+      "rank": 12,
+      "name": "Pringles"
+    },
+    {
+      "rank": 13,
+      "name": "Skittles"
+    },
+    {
+      "rank": 14,
+      "name": "M&M;'s"
+    },
+    {
+      "rank": 15,
+      "name": "Chupa Chups"
+    },
+    {
+      "rank": 16,
+      "name": "Nutella"
+    },
+    {
+      "rank": 17,
+      "name": "Marmite"
+    },
+    {
+      "rank": 18,
+      "name": "Spam"
+    },
+    {
+      "rank": 19,
+      "name": "Miracle Whip"
+    },
+    {
+      "rank": 20,
+      "name": "Babybel"
+    },
+    {
+      "rank": 21,
+      "name": "Temu"
+    },
+    {
+      "rank": 22,
+      "name": "Wish"
+    },
+    {
+      "rank": 23,
+      "name": "AliExpress"
+    },
+    {
+      "rank": 24,
+      "name": "Shein"
+    },
+    {
+      "rank": 25,
+      "name": "Tupperware"
+    },
+    {
+      "rank": 26,
+      "name": "Kik"
+    },
+    {
+      "rank": 27,
+      "name": "Primark"
+    },
+    {
+      "rank": 28,
+      "name": "Action"
+    },
+    {
+      "rank": 29,
+      "name": "TEDi"
+    },
+    {
+      "rank": 30,
+      "name": "Woolworth"
+    },
+    {
+      "rank": 31,
+      "name": "Ryanair"
+    },
+    {
+      "rank": 32,
+      "name": "FlixBus"
+    },
+    {
+      "rank": 33,
+      "name": "Megabus"
+    },
+    {
+      "rank": 34,
+      "name": "Eurowings"
+    },
+    {
+      "rank": 35,
+      "name": "Parkplatz-App XY"
+    },
+    {
+      "rank": 36,
+      "name": "Matratzen Concord"
+    },
+    {
+      "rank": 37,
+      "name": "Möbel Roller"
+    },
+    {
+      "rank": 38,
+      "name": "Poco"
+    },
+    {
+      "rank": 39,
+      "name": "Deichmann"
+    },
+    {
+      "rank": 40,
+      "name": "Fielmann"
+    },
+    {
+      "rank": 41,
+      "name": "Check24"
+    },
+    {
+      "rank": 42,
+      "name": "Verivox"
+    },
+    {
+      "rank": 43,
+      "name": "1&1"
+    },
+    {
+      "rank": 44,
+      "name": "Vodafone"
+    },
+    {
+      "rank": 45,
+      "name": "O2"
+    },
+    {
+      "rank": 46,
+      "name": "Congstar"
+    },
+    {
+      "rank": 47,
+      "name": "Lebara"
+    },
+    {
+      "rank": 48,
+      "name": "Lycamobile"
+    },
+    {
+      "rank": 49,
+      "name": "Jamba"
+    },
+    {
+      "rank": 50,
+      "name": "Klingelton-Abo"
+    },
+    {
+      "rank": 51,
+      "name": "Raid: Shadow Legends"
+    },
+    {
+      "rank": 52,
+      "name": "NordVPN"
+    },
+    {
+      "rank": 53,
+      "name": "ExpressVPN"
+    },
+    {
+      "rank": 54,
+      "name": "Surfshark"
+    },
+    {
+      "rank": 55,
+      "name": "Coin Master"
+    },
+    {
+      "rank": 56,
+      "name": "Candy Crush"
+    },
+    {
+      "rank": 57,
+      "name": "Royal Match"
+    },
+    {
+      "rank": 58,
+      "name": "Raid-Shadow-Spielklon"
+    },
+    {
+      "rank": 59,
+      "name": "Mobile-Gacha-Spiel"
+    },
+    {
+      "rank": 60,
+      "name": "Browsergame-Casino"
+    },
+    {
+      "rank": 61,
+      "name": "Crypto-Börse ohne Wiedererkennungswert"
+    },
+    {
+      "rank": 62,
+      "name": "NFT-Marktplatz"
+    },
+    {
+      "rank": 63,
+      "name": "Meme-Coin"
+    },
+    {
+      "rank": 64,
+      "name": "dubiose Trading-App"
+    },
+    {
+      "rank": 65,
+      "name": "Online-Casino"
+    },
+    {
+      "rank": 66,
+      "name": "Sportwetten-Anbieter"
+    },
+    {
+      "rank": 67,
+      "name": "Kreditvergleich-Portal"
+    },
+    {
+      "rank": 68,
+      "name": "Inkasso-Dienstleister"
+    },
+    {
+      "rank": 69,
+      "name": "Schlüsseldienst-Notruf"
+    },
+    {
+      "rank": 70,
+      "name": "Abnehm-Shake-Marke"
+    },
+    {
+      "rank": 71,
+      "name": "Energy-Drink-Eigenmarke"
+    },
+    {
+      "rank": 72,
+      "name": "Billig-Eistee"
+    },
+    {
+      "rank": 73,
+      "name": "Instant-Nudelmarke"
+    },
+    {
+      "rank": 74,
+      "name": "Fertigpizza-Eigenmarke"
+    },
+    {
+      "rank": 75,
+      "name": "Dosenravioli"
+    },
+    {
+      "rank": 76,
+      "name": "Fischstäbchen-Marke"
+    },
+    {
+      "rank": 77,
+      "name": "Tiefkühlkost-Discounter"
+    },
+    {
+      "rank": 78,
+      "name": "Kaugummi-Eigenmarke"
+    },
+    {
+      "rank": 79,
+      "name": "Müsliriegel-Eigenmarke"
+    },
+    {
+      "rank": 80,
+      "name": "Wurstkonserven-Marke"
+    },
+    {
+      "rank": 81,
+      "name": "Autovermietung am Flughafen"
+    },
+    {
+      "rank": 82,
+      "name": "Gebrauchtwagenportal"
+    },
+    {
+      "rank": 83,
+      "name": "Reifen-Discount"
+    },
+    {
+      "rank": 84,
+      "name": "Autowäsche-Kette"
+    },
+    {
+      "rank": 85,
+      "name": "Parkhaus-Betreiber"
+    },
+    {
+      "rank": 86,
+      "name": "Schrottplatz"
+    },
+    {
+      "rank": 87,
+      "name": "Baumarkt-Eigenmarke"
+    },
+    {
+      "rank": 88,
+      "name": "Farbroller-Hersteller"
+    },
+    {
+      "rank": 89,
+      "name": "Rohrreiniger-Marke"
+    },
+    {
+      "rank": 90,
+      "name": "Müllbeutel-Marke"
+    },
+    {
+      "rank": 91,
+      "name": "WC-Reiniger-Marke"
+    },
+    {
+      "rank": 92,
+      "name": "Katzenstreu-Marke"
+    },
+    {
+      "rank": 93,
+      "name": "Hundefutter-Eigenmarke"
+    },
+    {
+      "rank": 94,
+      "name": "Flohmarkt-App"
+    },
+    {
+      "rank": 95,
+      "name": "Kleinanzeigen-Klon"
+    },
+    {
+      "rank": 96,
+      "name": "Faxgeräte-Hersteller"
+    },
+    {
+      "rank": 97,
+      "name": "Druckerpatronen-Shop"
+    },
+    {
+      "rank": 98,
+      "name": "Handy-Reparatur-Kette"
+    },
+    {
+      "rank": 99,
+      "name": "Klingelton-Shop"
+    },
+    {
+      "rank": 100,
+      "name": "Gratis-SMS-Dienst"
+    }
+  ],
+  "uglySpecials": [
+    {
+      "rank": 1,
+      "name": "Unterschiedlich lange Ärmel"
+    },
+    {
+      "rank": 2,
+      "name": "Ein Ärmel lang, ein Ärmel kurz"
+    },
+    {
+      "rank": 3,
+      "name": "Ein Ärmel in komplett anderer Farbe"
+    },
+    {
+      "rank": 4,
+      "name": "Ein einzelner Ärmel mit Muster"
+    },
+    {
+      "rank": 5,
+      "name": "Abgeschnitten wirkende Ärmel"
+    },
+    {
+      "rank": 6,
+      "name": "Ärmel mit übergroßen Manschetten"
+    },
+    {
+      "rank": 7,
+      "name": "Kragen in einer dritten Kontrastfarbe"
+    },
+    {
+      "rank": 8,
+      "name": "Kragen in völlig anderer Form als der Rest"
+    },
+    {
+      "rank": 9,
+      "name": "Riesiger Rollkragen"
+    },
+    {
+      "rank": 10,
+      "name": "Kragen ohne erkennbare Form"
+    },
+    {
+      "rank": 11,
+      "name": "Überdimensionierter V-Ausschnitt"
+    },
+    {
+      "rank": 12,
+      "name": "Schiefer Ausschnitt"
+    },
+    {
+      "rank": 13,
+      "name": "Asymmetrischer Reißverschluss"
+    },
+    {
+      "rank": 14,
+      "name": "Reißverschluss mitten auf der Brust"
+    },
+    {
+      "rank": 15,
+      "name": "Knopfleiste mit zu vielen Knöpfen"
+    },
+    {
+      "rank": 16,
+      "name": "Ein einzelner Knopf am Hals"
+    },
+    {
+      "rank": 17,
+      "name": "Abstehender Kragen"
+    },
+    {
+      "rank": 18,
+      "name": "Doppelkragen"
+    },
+    {
+      "rank": 19,
+      "name": "Kragen mit unnötiger Schleife"
+    },
+    {
+      "rank": 20,
+      "name": "Kapuze am Trikot"
+    },
+    {
+      "rank": 21,
+      "name": "Aufgenähte Hosenträger-Optik"
+    },
+    {
+      "rank": 22,
+      "name": "Falsche Brusttasche"
+    },
+    {
+      "rank": 23,
+      "name": "Echte Brusttasche auf dem Trikot"
+    },
+    {
+      "rank": 24,
+      "name": "Schulterpolster-Optik"
+    },
+    {
+      "rank": 25,
+      "name": "Fransen an den Ärmeln"
+    },
+    {
+      "rank": 26,
+      "name": "Quasten am Saum"
+    },
+    {
+      "rank": 27,
+      "name": "Rüschen am Kragen"
+    },
+    {
+      "rank": 28,
+      "name": "Netzstoff-Einsätze an zufälligen Stellen"
+    },
+    {
+      "rank": 29,
+      "name": "Transparente Brustpartie"
+    },
+    {
+      "rank": 30,
+      "name": "Glitzer überall"
+    },
+    {
+      "rank": 31,
+      "name": "Metallic-Stoff ohne Konzept"
+    },
+    {
+      "rank": 32,
+      "name": "Spiegelnde Folienflächen"
+    },
+    {
+      "rank": 33,
+      "name": "Leuchtende Neon-Paspeln überall"
+    },
+    {
+      "rank": 34,
+      "name": "Glow-in-the-dark-Details"
+    },
+    {
+      "rank": 35,
+      "name": "Flauschige Ärmel"
+    },
+    {
+      "rank": 36,
+      "name": "Samt-Brustfläche"
+    },
+    {
+      "rank": 37,
+      "name": "Jeansstoff-Optik am Kragen"
+    },
+    {
+      "rank": 38,
+      "name": "Lederoptik an den Schultern"
+    },
+    {
+      "rank": 39,
+      "name": "Gummierte Brustgrafik"
+    },
+    {
+      "rank": 40,
+      "name": "Plastikartig glänzender Stoff"
+    },
+    {
+      "rank": 41,
+      "name": "Riesiges Wappen mittig auf der Brust"
+    },
+    {
+      "rank": 42,
+      "name": "Wappen auf dem Bauch"
+    },
+    {
+      "rank": 43,
+      "name": "Wappen auf beiden Ärmeln"
+    },
+    {
+      "rank": 44,
+      "name": "Wappen in falschen Vereinsfarben"
+    },
+    {
+      "rank": 45,
+      "name": "Wappen schief platziert"
+    },
+    {
+      "rank": 46,
+      "name": "Wappen als Wasserzeichen über die ganze Fläche"
+    },
+    {
+      "rank": 47,
+      "name": "Wappen in 3D-Puffdruck"
+    },
+    {
+      "rank": 48,
+      "name": "Wappen mit riesigem Schatten"
+    },
+    {
+      "rank": 49,
+      "name": "Wappen in einem Kreis, der nicht passt"
+    },
+    {
+      "rank": 50,
+      "name": "Wappen auf einem andersfarbigen Kasten"
+    },
+    {
+      "rank": 51,
+      "name": "Riesiger Sponsor über die ganze Brust"
+    },
+    {
+      "rank": 52,
+      "name": "Zwei Hauptsponsoren nebeneinander"
+    },
+    {
+      "rank": 53,
+      "name": "Sponsor vertikal gedruckt"
+    },
+    {
+      "rank": 54,
+      "name": "Sponsor schräg über dem Bauch"
+    },
+    {
+      "rank": 55,
+      "name": "Sponsor auf einem Ärmel in Übergröße"
+    },
+    {
+      "rank": 56,
+      "name": "Sponsor in einer unpassenden Kontrastfarbe"
+    },
+    {
+      "rank": 57,
+      "name": "Sponsor mit weißem Kasten auf dunklem Trikot"
+    },
+    {
+      "rank": 58,
+      "name": "Sponsor mit schwarzem Kasten auf hellem Trikot"
+    },
+    {
+      "rank": 59,
+      "name": "Sponsor in Comic-Schrift"
+    },
+    {
+      "rank": 60,
+      "name": "Sponsor mit unnötigem 3D-Effekt"
+    },
+    {
+      "rank": 61,
+      "name": "Nummer auf der Vorderseite riesig"
+    },
+    {
+      "rank": 62,
+      "name": "Nummer auf dem Bauch statt Rücken"
+    },
+    {
+      "rank": 63,
+      "name": "Nummer in kaum lesbarer Schrift"
+    },
+    {
+      "rank": 64,
+      "name": "Nummer mit drei Schatten"
+    },
+    {
+      "rank": 65,
+      "name": "Name in Schreibschrift"
+    },
+    {
+      "rank": 66,
+      "name": "Spielername vertikal"
+    },
+    {
+      "rank": 67,
+      "name": "Name in wechselnden Schriftgrößen"
+    },
+    {
+      "rank": 68,
+      "name": "Rückennummer mit Musterfüllung"
+    },
+    {
+      "rank": 69,
+      "name": "Nummer in Neon auf Neon"
+    },
+    {
+      "rank": 70,
+      "name": "Unterschiedliche Schriftarten für Name und Nummer"
+    },
+    {
+      "rank": 71,
+      "name": "Zu viele Herstellerlogos"
+    },
+    {
+      "rank": 72,
+      "name": "Herstellerlogo übergroß"
+    },
+    {
+      "rank": 73,
+      "name": "Logo auf der falschen Brustseite"
+    },
+    {
+      "rank": 74,
+      "name": "Drei Logos auf einer Schulter"
+    },
+    {
+      "rank": 75,
+      "name": "Logos in unterschiedlichen Farben"
+    },
+    {
+      "rank": 76,
+      "name": "Sponsor und Wappen tauschen die Seiten"
+    },
+    {
+      "rank": 77,
+      "name": "Mini-Wappen kaum sichtbar"
+    },
+    {
+      "rank": 78,
+      "name": "Wappen ohne Rand auf unruhigem Muster"
+    },
+    {
+      "rank": 79,
+      "name": "Abzeichen an zufälligen Stellen"
+    },
+    {
+      "rank": 80,
+      "name": "Zu viele Meisterschafts-Patches"
+    },
+    {
+      "rank": 81,
+      "name": "Zweiter Kragen unter dem eigentlichen Kragen"
+    },
+    {
+      "rank": 82,
+      "name": "Seitliche Schnürung"
+    },
+    {
+      "rank": 83,
+      "name": "Kordelzug am Saum"
+    },
+    {
+      "rank": 84,
+      "name": "Bauchbündchen wie bei einem Hoodie"
+    },
+    {
+      "rank": 85,
+      "name": "Elastischer Taillenbund"
+    },
+    {
+      "rank": 86,
+      "name": "Seitliche Flügel aus Stoff"
+    },
+    {
+      "rank": 87,
+      "name": "Überlange Rückseite"
+    },
+    {
+      "rank": 88,
+      "name": "Extrem kurzer Crop-Schnitt"
+    },
+    {
+      "rank": 89,
+      "name": "Schulterfreie Optik"
+    },
+    {
+      "rank": 90,
+      "name": "Einseitiger Schulter-Cut-out"
+    },
+    {
+      "rank": 91,
+      "name": "Unterschiedliche Stoffe links und rechts"
+    },
+    {
+      "rank": 92,
+      "name": "Unterschiedliche Texturen an jedem Panel"
+    },
+    {
+      "rank": 93,
+      "name": "Zufällige Mesh-Fenster"
+    },
+    {
+      "rank": 94,
+      "name": "Farblich abweichende Nähte überall"
+    },
+    {
+      "rank": 95,
+      "name": "Kontrastnähte in fünf Farben"
+    },
+    {
+      "rank": 96,
+      "name": "Überladene Paspeln"
+    },
+    {
+      "rank": 97,
+      "name": "Unnötige Schulterklappen"
+    },
+    {
+      "rank": 98,
+      "name": "Epauletten wie bei einer Uniform"
+    },
+    {
+      "rank": 99,
+      "name": "Zierknöpfe ohne Funktion"
+    },
+    {
+      "rank": 100,
+      "name": "Schärpe, die am Kragen endet"
+    }
+  ],
+  "uglyMakers": [
+    {
+      "rank": 1,
+      "name": "Hummel"
+    },
+    {
+      "rank": 2,
+      "name": "Macron"
+    },
+    {
+      "rank": 3,
+      "name": "Joma"
+    },
+    {
+      "rank": 4,
+      "name": "Erreà"
+    },
+    {
+      "rank": 5,
+      "name": "LEGEA"
+    },
+    {
+      "rank": 6,
+      "name": "Uhlsport"
+    },
+    {
+      "rank": 7,
+      "name": "Patrick"
+    },
+    {
+      "rank": 8,
+      "name": "Lotto"
+    },
+    {
+      "rank": 9,
+      "name": "Kappa"
+    },
+    {
+      "rank": 10,
+      "name": "Kelme"
+    },
+    {
+      "rank": 11,
+      "name": "Score Draw"
+    },
+    {
+      "rank": 12,
+      "name": "Castore"
+    },
+    {
+      "rank": 13,
+      "name": "Capelli Sport"
+    },
+    {
+      "rank": 14,
+      "name": "Jako"
+    },
+    {
+      "rank": 15,
+      "name": "Givova"
+    },
+    {
+      "rank": 16,
+      "name": "Acerbis"
+    },
+    {
+      "rank": 17,
+      "name": "Nike Team"
+    },
+    {
+      "rank": 18,
+      "name": "Adidas Teamwear"
+    },
+    {
+      "rank": 19,
+      "name": "Puma Teamwear"
+    },
+    {
+      "rank": 20,
+      "name": "New Balance"
+    },
+    {
+      "rank": 21,
+      "name": "Umbro"
+    },
+    {
+      "rank": 22,
+      "name": "Mizuno"
+    },
+    {
+      "rank": 23,
+      "name": "Under Armour"
+    },
+    {
+      "rank": 24,
+      "name": "Reebok"
+    },
+    {
+      "rank": 25,
+      "name": "Diadora"
+    },
+    {
+      "rank": 26,
+      "name": "Fila"
+    },
+    {
+      "rank": 27,
+      "name": "Mitre"
+    },
+    {
+      "rank": 28,
+      "name": "Sondico"
+    },
+    {
+      "rank": 29,
+      "name": "Avec"
+    },
+    {
+      "rank": 30,
+      "name": "Tackla"
+    },
+    {
+      "rank": 31,
+      "name": "Stanno"
+    },
+    {
+      "rank": 32,
+      "name": "Masita"
+    },
+    {
+      "rank": 33,
+      "name": "Robey"
+    },
+    {
+      "rank": 34,
+      "name": "Roly"
+    },
+    {
+      "rank": 35,
+      "name": "Jersey53"
+    },
+    {
+      "rank": 36,
+      "name": "R-GOL"
+    },
+    {
+      "rank": 37,
+      "name": "Craft"
+    },
+    {
+      "rank": 38,
+      "name": "Kipsta"
+    },
+    {
+      "rank": 39,
+      "name": "Decathlon Team"
+    },
+    {
+      "rank": 40,
+      "name": "T90"
+    },
+    {
+      "rank": 41,
+      "name": "Zeus Sport"
+    },
+    {
+      "rank": 42,
+      "name": "Erima"
+    },
+    {
+      "rank": 43,
+      "name": "Kempa"
+    },
+    {
+      "rank": 44,
+      "name": "Select"
+    },
+    {
+      "rank": 45,
+      "name": "Uhlsport Team"
+    },
+    {
+      "rank": 46,
+      "name": "Copa Football"
+    },
+    {
+      "rank": 47,
+      "name": "Classic Football Shirts"
+    },
+    {
+      "rank": 48,
+      "name": "Fanatics"
+    },
+    {
+      "rank": 49,
+      "name": "Tiro Sports"
+    },
+    {
+      "rank": 50,
+      "name": "O'Neills"
+    },
+    {
+      "rank": 51,
+      "name": "BLK"
+    },
+    {
+      "rank": 52,
+      "name": "ISC"
+    },
+    {
+      "rank": 53,
+      "name": "Xara"
+    },
+    {
+      "rank": 54,
+      "name": "Klupp"
+    },
+    {
+      "rank": 55,
+      "name": "Futbol Emotion"
+    },
+    {
+      "rank": 56,
+      "name": "Admiral"
+    },
+    {
+      "rank": 57,
+      "name": "Le Coq Sportif"
+    },
+    {
+      "rank": 58,
+      "name": "Kappa Kombat"
+    },
+    {
+      "rank": 59,
+      "name": "Luanvi"
+    },
+    {
+      "rank": 60,
+      "name": "Jako Team"
+    },
+    {
+      "rank": 61,
+      "name": "Joma Team"
+    },
+    {
+      "rank": 62,
+      "name": "Macron Team"
+    },
+    {
+      "rank": 63,
+      "name": "Erreà Team"
+    },
+    {
+      "rank": 64,
+      "name": "Gildan Sports"
+    },
+    {
+      "rank": 65,
+      "name": "Airo Sportswear"
+    },
+    {
+      "rank": 66,
+      "name": "Stanno Team"
+    },
+    {
+      "rank": 67,
+      "name": "Roly Sport"
+    },
+    {
+      "rank": 68,
+      "name": "Patrick Team"
+    },
+    {
+      "rank": 69,
+      "name": "Givova Team"
+    },
+    {
+      "rank": 70,
+      "name": "Acerbis Team"
+    },
+    {
+      "rank": 71,
+      "name": "Masita Team"
+    },
+    {
+      "rank": 72,
+      "name": "Robey Team"
+    },
+    {
+      "rank": 73,
+      "name": "Avec Team"
+    },
+    {
+      "rank": 74,
+      "name": "Zeus Team"
+    },
+    {
+      "rank": 75,
+      "name": "Kelme Team"
+    },
+    {
+      "rank": 76,
+      "name": "Lotto Team"
+    },
+    {
+      "rank": 77,
+      "name": "Umbro Teamwear"
+    },
+    {
+      "rank": 78,
+      "name": "Mitre Teamwear"
+    },
+    {
+      "rank": 79,
+      "name": "Sondico Teamwear"
+    },
+    {
+      "rank": 80,
+      "name": "Capelli Teamwear"
+    },
+    {
+      "rank": 81,
+      "name": "Score Sportswear"
+    },
+    {
+      "rank": 82,
+      "name": "Teamwear-Eigenmarke ohne Profil"
+    },
+    {
+      "rank": 83,
+      "name": "No-Name-Trikotdruckerei"
+    },
+    {
+      "rank": 84,
+      "name": "Billig-Importmarke A"
+    },
+    {
+      "rank": 85,
+      "name": "Billig-Importmarke B"
+    },
+    {
+      "rank": 86,
+      "name": "Billig-Importmarke C"
+    },
+    {
+      "rank": 87,
+      "name": "Billig-Importmarke D"
+    },
+    {
+      "rank": 88,
+      "name": "Billig-Importmarke E"
+    },
+    {
+      "rank": 89,
+      "name": "Billig-Importmarke F"
+    },
+    {
+      "rank": 90,
+      "name": "Billig-Importmarke G"
+    },
+    {
+      "rank": 91,
+      "name": "Billig-Importmarke H"
+    },
+    {
+      "rank": 92,
+      "name": "Billig-Importmarke I"
+    },
+    {
+      "rank": 93,
+      "name": "Billig-Importmarke J"
+    },
+    {
+      "rank": 94,
+      "name": "Billig-Importmarke K"
+    },
+    {
+      "rank": 95,
+      "name": "Billig-Importmarke L"
+    },
+    {
+      "rank": 96,
+      "name": "Billig-Importmarke M"
+    },
+    {
+      "rank": 97,
+      "name": "Billig-Importmarke N"
+    },
+    {
+      "rank": 98,
+      "name": "Billig-Importmarke O"
+    },
+    {
+      "rank": 99,
+      "name": "Billig-Importmarke P"
+    },
+    {
+      "rank": 100,
+      "name": "Billig-Importmarke Q"
+    }
+  ],
+  "uglyClubs": [
+    {
+      "rank": 1,
+      "name": "FC Ingolstadt 04"
+    },
+    {
+      "rank": 2,
+      "name": "VfB Stuttgart"
+    },
+    {
+      "rank": 3,
+      "name": "SV Sandhausen"
+    },
+    {
+      "rank": 4,
+      "name": "Türkgücü München"
+    },
+    {
+      "rank": 5,
+      "name": "KFC Uerdingen 05"
+    },
+    {
+      "rank": 6,
+      "name": "Würzburger Kickers"
+    },
+    {
+      "rank": 7,
+      "name": "FC Erzgebirge Aue"
+    },
+    {
+      "rank": 8,
+      "name": "Hallescher FC"
+    },
+    {
+      "rank": 9,
+      "name": "VfL Osnabrück"
+    },
+    {
+      "rank": 10,
+      "name": "MSV Duisburg"
+    },
+    {
+      "rank": 11,
+      "name": "1. FC Saarbrücken"
+    },
+    {
+      "rank": 12,
+      "name": "Rot-Weiss Essen"
+    },
+    {
+      "rank": 13,
+      "name": "SC Verl"
+    },
+    {
+      "rank": 14,
+      "name": "SV Wehen Wiesbaden"
+    },
+    {
+      "rank": 15,
+      "name": "FC Viktoria Köln"
+    },
+    {
+      "rank": 16,
+      "name": "TSV Havelse"
+    },
+    {
+      "rank": 17,
+      "name": "SpVgg Unterhaching"
+    },
+    {
+      "rank": 18,
+      "name": "SSV Ulm 1846"
+    },
+    {
+      "rank": 19,
+      "name": "VfR Aalen"
+    },
+    {
+      "rank": 20,
+      "name": "Stuttgarter Kickers"
+    },
+    {
+      "rank": 21,
+      "name": "Hertha BSC"
+    },
+    {
+      "rank": 22,
+      "name": "FC Schalke 04"
+    },
+    {
+      "rank": 23,
+      "name": "Hamburger SV"
+    },
+    {
+      "rank": 24,
+      "name": "1. FC Nürnberg"
+    },
+    {
+      "rank": 25,
+      "name": "Hannover 96"
+    },
+    {
+      "rank": 26,
+      "name": "Eintracht Braunschweig"
+    },
+    {
+      "rank": 27,
+      "name": "1. FC Magdeburg"
+    },
+    {
+      "rank": 28,
+      "name": "Hansa Rostock"
+    },
+    {
+      "rank": 29,
+      "name": "Dynamo Dresden"
+    },
+    {
+      "rank": 30,
+      "name": "Energie Cottbus"
+    },
+    {
+      "rank": 31,
+      "name": "Arminia Bielefeld"
+    },
+    {
+      "rank": 32,
+      "name": "Karlsruher SC"
+    },
+    {
+      "rank": 33,
+      "name": "Fortuna Düsseldorf"
+    },
+    {
+      "rank": 34,
+      "name": "1. FC Kaiserslautern"
+    },
+    {
+      "rank": 35,
+      "name": "Holstein Kiel"
+    },
+    {
+      "rank": 36,
+      "name": "VfL Bochum"
+    },
+    {
+      "rank": 37,
+      "name": "FC Augsburg"
+    },
+    {
+      "rank": 38,
+      "name": "1. FSV Mainz 05"
+    },
+    {
+      "rank": 39,
+      "name": "TSG Hoffenheim"
+    },
+    {
+      "rank": 40,
+      "name": "VfL Wolfsburg"
+    },
+    {
+      "rank": 41,
+      "name": "RB Leipzig"
+    },
+    {
+      "rank": 42,
+      "name": "Bayer 04 Leverkusen"
+    },
+    {
+      "rank": 43,
+      "name": "Borussia Mönchengladbach"
+    },
+    {
+      "rank": 44,
+      "name": "1. FC Köln"
+    },
+    {
+      "rank": 45,
+      "name": "Werder Bremen"
+    },
+    {
+      "rank": 46,
+      "name": "Eintracht Frankfurt"
+    },
+    {
+      "rank": 47,
+      "name": "Borussia Dortmund"
+    },
+    {
+      "rank": 48,
+      "name": "FC Bayern München"
+    },
+    {
+      "rank": 49,
+      "name": "TSV 1860 München"
+    },
+    {
+      "rank": 50,
+      "name": "SpVgg Greuther Fürth"
+    },
+    {
+      "rank": 51,
+      "name": "FC Hansa Lüneburg"
+    },
+    {
+      "rank": 52,
+      "name": "FSV Zwickau"
+    },
+    {
+      "rank": 53,
+      "name": "Chemnitzer FC"
+    },
+    {
+      "rank": 54,
+      "name": "BFC Dynamo"
+    },
+    {
+      "rank": 55,
+      "name": "VSG Altglienicke"
+    },
+    {
+      "rank": 56,
+      "name": "Lokomotive Leipzig"
+    },
+    {
+      "rank": 57,
+      "name": "BSG Chemie Leipzig"
+    },
+    {
+      "rank": 58,
+      "name": "Carl Zeiss Jena"
+    },
+    {
+      "rank": 59,
+      "name": "Rot-Weiß Erfurt"
+    },
+    {
+      "rank": 60,
+      "name": "1. FC Lok Stendal"
+    },
+    {
+      "rank": 61,
+      "name": "FC Astoria Walldorf"
+    },
+    {
+      "rank": 62,
+      "name": "TSG Balingen"
+    },
+    {
+      "rank": 63,
+      "name": "Bahlinger SC"
+    },
+    {
+      "rank": 64,
+      "name": "VfR Mannheim"
+    },
+    {
+      "rank": 65,
+      "name": "FC 08 Homburg"
+    },
+    {
+      "rank": 66,
+      "name": "FK Pirmasens"
+    },
+    {
+      "rank": 67,
+      "name": "Eintracht Trier"
+    },
+    {
+      "rank": 68,
+      "name": "TuS Koblenz"
+    },
+    {
+      "rank": 69,
+      "name": "Wormatia Worms"
+    },
+    {
+      "rank": 70,
+      "name": "FSV Frankfurt"
+    },
+    {
+      "rank": 71,
+      "name": "TSV Steinbach Haiger"
+    },
+    {
+      "rank": 72,
+      "name": "Kickers Offenbach"
+    },
+    {
+      "rank": 73,
+      "name": "FC Gießen"
+    },
+    {
+      "rank": 74,
+      "name": "SG Barockstadt Fulda-Lehnerz"
+    },
+    {
+      "rank": 75,
+      "name": "FC Bayern Alzenau"
+    },
+    {
+      "rank": 76,
+      "name": "SV Eintracht Hohkeppel"
+    },
+    {
+      "rank": 77,
+      "name": "Wuppertaler SV"
+    },
+    {
+      "rank": 78,
+      "name": "Bonner SC"
+    },
+    {
+      "rank": 79,
+      "name": "Fortuna Köln"
+    },
+    {
+      "rank": 80,
+      "name": "Alemannia Aachen"
+    },
+    {
+      "rank": 81,
+      "name": "1. FC Bocholt"
+    },
+    {
+      "rank": 82,
+      "name": "Rot Weiss Ahlen"
+    },
+    {
+      "rank": 83,
+      "name": "SC Wiedenbrück"
+    },
+    {
+      "rank": 84,
+      "name": "SV Lippstadt 08"
+    },
+    {
+      "rank": 85,
+      "name": "Sportfreunde Lotte"
+    },
+    {
+      "rank": 86,
+      "name": "FC Gütersloh"
+    },
+    {
+      "rank": 87,
+      "name": "SV Rödinghausen"
+    },
+    {
+      "rank": 88,
+      "name": "VfB Oldenburg"
+    },
+    {
+      "rank": 89,
+      "name": "Bremer SV"
+    },
+    {
+      "rank": 90,
+      "name": "Atlas Delmenhorst"
+    },
+    {
+      "rank": 91,
+      "name": "SSV Jeddeloh II"
+    },
+    {
+      "rank": 92,
+      "name": "BSV Rehden"
+    },
+    {
+      "rank": 93,
+      "name": "Phönix Lübeck"
+    },
+    {
+      "rank": 94,
+      "name": "Eintracht Norderstedt"
+    },
+    {
+      "rank": 95,
+      "name": "Teutonia Ottensen"
+    },
+    {
+      "rank": 96,
+      "name": "Altona 93"
+    },
+    {
+      "rank": 97,
+      "name": "FC Kilia Kiel"
+    },
+    {
+      "rank": 98,
+      "name": "Weiche Flensburg 08"
+    },
+    {
+      "rank": 99,
+      "name": "ETSV Hamburg"
+    },
+    {
+      "rank": 100,
+      "name": "TuS Dassendorf"
+    }
+  ],
+  "xmasColors": [
+    {
+      "rank": 1,
+      "name": "Tannengrün & Weihnachtsrot",
+      "detail": "Der klassische Weihnachtslook – kräftig und sofort erkennbar."
+    },
+    {
+      "rank": 2,
+      "name": "Bordeaux & Gold",
+      "detail": "Edler, warmer Festtagscharakter."
+    },
+    {
+      "rank": 3,
+      "name": "Schneeweiß & Tannengrün",
+      "detail": "Frisch wie eine verschneite Winterlandschaft."
+    },
+    {
+      "rank": 4,
+      "name": "Mitternachtsblau & Silber",
+      "detail": "Kühl, elegant und winterlich."
+    },
+    {
+      "rank": 5,
+      "name": "Rubinrot & Cremeweiß",
+      "detail": "Traditionell, aber etwas weicher als Reinweiß."
+    },
+    {
+      "rank": 6,
+      "name": "Waldgrün & Champagner",
+      "detail": "Dezent luxuriös und festlich."
+    },
+    {
+      "rank": 7,
+      "name": "Kirschrot & Eisblau",
+      "detail": "Ein spannender Kontrast aus warm und kalt."
+    },
+    {
+      "rank": 8,
+      "name": "Tannengrün & Kupfer",
+      "detail": "Natürlich und gemütlich."
+    },
+    {
+      "rank": 9,
+      "name": "Weinrot & Schneeweiß",
+      "detail": "Klassisch, klar und kräftig."
+    },
+    {
+      "rank": 10,
+      "name": "Gold & Dunkelgrün",
+      "detail": "Wie Christbaumschmuck in Trikotform."
+    },
+    {
+      "rank": 11,
+      "name": "Frostblau & Weiß",
+      "detail": "Minimalistisch und schneeklar."
+    },
+    {
+      "rank": 12,
+      "name": "Rot & Tannengrün",
+      "detail": "Der unverwechselbare Weihnachtsklassiker."
+    },
+    {
+      "rank": 13,
+      "name": "Silber & Dunkelrot",
+      "detail": "Metallisch und elegant."
+    },
+    {
+      "rank": 14,
+      "name": "Cremeweiß & Burgunderrot",
+      "detail": "Retro-Weihnachtsstimmung."
+    },
+    {
+      "rank": 15,
+      "name": "Smaragdgrün & Gold",
+      "detail": "Sehr festlich mit luxuriöser Wirkung."
+    },
+    {
+      "rank": 16,
+      "name": "Eisblau & Silber",
+      "detail": "Frostig und modern."
+    },
+    {
+      "rank": 17,
+      "name": "Kastanienbraun & Creme",
+      "detail": "Wie Lebkuchen und Zuckerguss."
+    },
+    {
+      "rank": 18,
+      "name": "Dunkelgrün & Rotgold",
+      "detail": "Warm, edel und besonders."
+    },
+    {
+      "rank": 19,
+      "name": "Schwarz & Weihnachtsgold",
+      "detail": "Eine glamouröse Abendvariante."
+    },
+    {
+      "rank": 20,
+      "name": "Nachtblau & Tannengrün",
+      "detail": "Winterlich, ohne zu bunt zu wirken."
+    },
+    {
+      "rank": 21,
+      "name": "Rubinrot & Silber",
+      "detail": "Glänzend und sportlich."
+    },
+    {
+      "rank": 22,
+      "name": "Moosgrün & Elfenbein",
+      "detail": "Natürlich und ruhig."
+    },
+    {
+      "rank": 23,
+      "name": "Karmesinrot & Gold",
+      "detail": "Ein besonders kräftiger Festtagsauftritt."
+    },
+    {
+      "rank": 24,
+      "name": "Petrol & Schneeweiß",
+      "detail": "Kühl, modern und winterlich."
+    },
+    {
+      "rank": 25,
+      "name": "Dunkelrot & Dunkelgrün",
+      "detail": "Traditionell und satt."
+    },
+    {
+      "rank": 26,
+      "name": "Eisgrau & Tannengrün",
+      "detail": "Schneefall trifft Nadelwald."
+    },
+    {
+      "rank": 27,
+      "name": "Champagner & Rubinrot",
+      "detail": "Festlich und hochwertig."
+    },
+    {
+      "rank": 28,
+      "name": "Saphirblau & Silber",
+      "detail": "Wie eine klare Winternacht."
+    },
+    {
+      "rank": 29,
+      "name": "Zimtbraun & Cremeweiß",
+      "detail": "Gemütlich und ungewöhnlich."
+    },
+    {
+      "rank": 30,
+      "name": "Tannengrün & Elfenbein",
+      "detail": "Ein harmonischer Naturlook."
+    },
+    {
+      "rank": 31,
+      "name": "Rot & Gold",
+      "detail": "Wie Geschenkband und Christbaumkugel."
+    },
+    {
+      "rank": 32,
+      "name": "Dunkelblau & Schneeweiß",
+      "detail": "Klassischer Winterkontrast."
+    },
+    {
+      "rank": 33,
+      "name": "Bordeaux & Silber",
+      "detail": "Elegant mit kühlem Glanz."
+    },
+    {
+      "rank": 34,
+      "name": "Jadegrün & Creme",
+      "detail": "Etwas leichter und moderner."
+    },
+    {
+      "rank": 35,
+      "name": "Kieferngrün & Kupfer",
+      "detail": "Rustikal und festlich."
+    },
+    {
+      "rank": 36,
+      "name": "Himbeerrot & Weiß",
+      "detail": "Frisch und auffällig."
+    },
+    {
+      "rank": 37,
+      "name": "Eisgrau & Bordeaux",
+      "detail": "Zurückhaltend, aber weihnachtlich."
+    },
+    {
+      "rank": 38,
+      "name": "Gold & Cremeweiß",
+      "detail": "Hell, warm und festlich."
+    },
+    {
+      "rank": 39,
+      "name": "Tannengrün & Schwarz",
+      "detail": "Dunkel und edel."
+    },
+    {
+      "rank": 40,
+      "name": "Rotbraun & Gold",
+      "detail": "Wie winterliche Gewürze."
+    },
+    {
+      "rank": 41,
+      "name": "Schneewittchenweiß & Rot",
+      "detail": "Klarer Weihnachtsklassiker."
+    },
+    {
+      "rank": 42,
+      "name": "Dunkelgrün & Silber",
+      "detail": "Elegant und kühl."
+    },
+    {
+      "rank": 43,
+      "name": "Kobaltblau & Eisweiß",
+      "detail": "Sportlich und frostig."
+    },
+    {
+      "rank": 44,
+      "name": "Burgunder & Roségold",
+      "detail": "Festlich mit moderner Note."
+    },
+    {
+      "rank": 45,
+      "name": "Fichtengrün & Sand",
+      "detail": "Natürlich und dezent."
+    },
+    {
+      "rank": 46,
+      "name": "Rubinrot & Tannengrün",
+      "detail": "Satter klassischer Festtagsmix."
+    },
+    {
+      "rank": 47,
+      "name": "Silber & Eisblau",
+      "detail": "Fast schon eisig – perfekt für Winterkits."
+    },
+    {
+      "rank": 48,
+      "name": "Gold & Nachtblau",
+      "detail": "Wie Sterne am Dezemberhimmel."
+    },
+    {
+      "rank": 49,
+      "name": "Creme & Tannengrün",
+      "detail": "Warm und traditionell."
+    },
+    {
+      "rank": 50,
+      "name": "Rot & Eisblau",
+      "detail": "Ein mutiger, winterlicher Gegensatz."
+    },
+    {
+      "rank": 51,
+      "name": "Dunkelrot & Champagner",
+      "detail": "Sehr edel und festlich."
+    },
+    {
+      "rank": 52,
+      "name": "Smaragd & Schneeweiß",
+      "detail": "Leuchtend und klar."
+    },
+    {
+      "rank": 53,
+      "name": "Bronze & Dunkelgrün",
+      "detail": "Wie antiker Weihnachtsschmuck."
+    },
+    {
+      "rank": 54,
+      "name": "Frostweiß & Marineblau",
+      "detail": "Klarer Winterlook."
+    },
+    {
+      "rank": 55,
+      "name": "Kirschrot & Gold",
+      "detail": "Kräftig und klassisch."
+    },
+    {
+      "rank": 56,
+      "name": "Petrol & Silber",
+      "detail": "Kühl und hochwertig."
+    },
+    {
+      "rank": 57,
+      "name": "Kieferngrün & Schneeweiß",
+      "detail": "Wie frisch verschneite Tannen."
+    },
+    {
+      "rank": 58,
+      "name": "Granatrot & Creme",
+      "detail": "Warmes Retro-Gefühl."
+    },
+    {
+      "rank": 59,
+      "name": "Schwarz & Rubinrot",
+      "detail": "Dramatisch und festlich."
+    },
+    {
+      "rank": 60,
+      "name": "Tannengrün & Mint",
+      "detail": "Winterwald mit frischer Note."
+    },
+    {
+      "rank": 61,
+      "name": "Saphirblau & Weiß",
+      "detail": "Klar und sportlich."
+    },
+    {
+      "rank": 62,
+      "name": "Kupfer & Cremeweiß",
+      "detail": "Gemütlich und edel."
+    },
+    {
+      "rank": 63,
+      "name": "Dunkelgrün & Bordeaux",
+      "detail": "Sehr traditionell und harmonisch."
+    },
+    {
+      "rank": 64,
+      "name": "Silber & Weinrot",
+      "detail": "Elegant und winterlich."
+    },
+    {
+      "rank": 65,
+      "name": "Gold & Waldgrün",
+      "detail": "Festlicher Klassiker."
+    },
+    {
+      "rank": 66,
+      "name": "Eisblau & Marine",
+      "detail": "Wie Gletscher und Nachthimmel."
+    },
+    {
+      "rank": 67,
+      "name": "Rot & Elfenbein",
+      "detail": "Retro und freundlich."
+    },
+    {
+      "rank": 68,
+      "name": "Schokolade & Gold",
+      "detail": "Wie Pralinenverpackung an Weihnachten."
+    },
+    {
+      "rank": 69,
+      "name": "Fichtengrün & Rot",
+      "detail": "Klassisch, aber etwas dunkler."
+    },
+    {
+      "rank": 70,
+      "name": "Bordeaux & Eisblau",
+      "detail": "Ungewöhnlich, trotzdem winterlich."
+    },
+    {
+      "rank": 71,
+      "name": "Perlweiß & Silber",
+      "detail": "Schnee und Glitzer in schlicht."
+    },
+    {
+      "rank": 72,
+      "name": "Tannengrün & Beige",
+      "detail": "Natürliche Weihnachtsoptik."
+    },
+    {
+      "rank": 73,
+      "name": "Rubin & Schwarz",
+      "detail": "Kräftig und modern."
+    },
+    {
+      "rank": 74,
+      "name": "Gold & Bordeaux",
+      "detail": "Luxuriös und traditionell."
+    },
+    {
+      "rank": 75,
+      "name": "Marine & Silber",
+      "detail": "Schlichtes Winterdesign."
+    },
+    {
+      "rank": 76,
+      "name": "Ziegelrot & Cremeweiß",
+      "detail": "Rustikal und warm."
+    },
+    {
+      "rank": 77,
+      "name": "Smaragd & Nachtblau",
+      "detail": "Tief und edel."
+    },
+    {
+      "rank": 78,
+      "name": "Eisgrau & Rot",
+      "detail": "Schneekalt mit rotem Akzent."
+    },
+    {
+      "rank": 79,
+      "name": "Dunkelgrün & Bronze",
+      "detail": "Wie eine alte Christbaumkugel."
+    },
+    {
+      "rank": 80,
+      "name": "Weiß & Kupfer",
+      "detail": "Hell und warm."
+    },
+    {
+      "rank": 81,
+      "name": "Karmesin & Tannengrün",
+      "detail": "Maximal weihnachtlich."
+    },
+    {
+      "rank": 82,
+      "name": "Silber & Kobaltblau",
+      "detail": "Klarer, moderner Winterlook."
+    },
+    {
+      "rank": 83,
+      "name": "Creme & Bordeaux",
+      "detail": "Dezent und klassisch."
+    },
+    {
+      "rank": 84,
+      "name": "Gold & Schwarz",
+      "detail": "Festlicher Glamour."
+    },
+    {
+      "rank": 85,
+      "name": "Jade & Weiß",
+      "detail": "Frisch und winterlich."
+    },
+    {
+      "rank": 86,
+      "name": "Rot & Dunkelblau",
+      "detail": "Weihnachtsrot mit kalter Tiefe."
+    },
+    {
+      "rank": 87,
+      "name": "Tannengrün & Grau",
+      "detail": "Minimalistisch und winterlich."
+    },
+    {
+      "rank": 88,
+      "name": "Bordeaux & Tannengrün",
+      "detail": "Dunkler Festtagsklassiker."
+    },
+    {
+      "rank": 89,
+      "name": "Champagner & Dunkelgrün",
+      "detail": "Elegant und ruhig."
+    },
+    {
+      "rank": 90,
+      "name": "Eisblau & Burgunder",
+      "detail": "Starker Warm-Kalt-Kontrast."
+    },
+    {
+      "rank": 91,
+      "name": "Weiß & Rubinrot",
+      "detail": "Sauber und traditionell."
+    },
+    {
+      "rank": 92,
+      "name": "Kupfer & Waldgrün",
+      "detail": "Natürlich und festlich."
+    },
+    {
+      "rank": 93,
+      "name": "Silber & Creme",
+      "detail": "Dezenter Glanz."
+    },
+    {
+      "rank": 94,
+      "name": "Granatrot & Gold",
+      "detail": "Wie festliche Dekoration."
+    },
+    {
+      "rank": 95,
+      "name": "Nachtblau & Schneeweiß",
+      "detail": "Sternenhimmel und Schnee."
+    },
+    {
+      "rank": 96,
+      "name": "Moosgrün & Rotgold",
+      "detail": "Waldig und edel."
+    },
+    {
+      "rank": 97,
+      "name": "Perlweiß & Smaragd",
+      "detail": "Leuchtend und hochwertig."
+    },
+    {
+      "rank": 98,
+      "name": "Zimt & Tannengrün",
+      "detail": "Gemütlicher Weihnachtsmarkt-Look."
+    },
+    {
+      "rank": 99,
+      "name": "Rot & Silber",
+      "detail": "Klassisch mit kühlem Glanz."
+    },
+    {
+      "rank": 100,
+      "name": "Dunkelgrün & Elfenbein",
+      "detail": "Zeitloser Winterklassiker."
+    }
+  ],
+  "xmasPatterns": [
+    {
+      "rank": 1,
+      "name": "Schneeflocken-Allover",
+      "detail": "Besonders passend auf dunklem Grund; wirkt festlich, ohne überladen zu sein."
+    },
+    {
+      "rank": 2,
+      "name": "Tannenbaum-Silhouetten",
+      "detail": "Ein klares Motiv, das auch aus der Tribüne gut erkennbar bleibt."
+    },
+    {
+      "rank": 3,
+      "name": "Diagonal verlaufende Geschenkband-Streifen",
+      "detail": "Bringt Bewegung ins Trikot und erinnert an Geschenkverpackungen."
+    },
+    {
+      "rank": 4,
+      "name": "Feine Lametta-Linien",
+      "detail": "Dezent glänzend umgesetzt besonders hochwertig."
+    },
+    {
+      "rank": 5,
+      "name": "Christbaumkugel-Punkte",
+      "detail": "Ein feines Repeat-Muster mit festlichem Charakter."
+    },
+    {
+      "rank": 6,
+      "name": "Lebkuchen-Karo",
+      "detail": "Verspielt und gemütlich – ideal für ein Sondertrikot."
+    },
+    {
+      "rank": 7,
+      "name": "Nordisches Strickmuster",
+      "detail": "Perfekt für ein winterliches Retro- oder Auswärtstrikot."
+    },
+    {
+      "rank": 8,
+      "name": "Eiskristall-Geometrie",
+      "detail": "Geometrisch, modern und eindeutig winterlich."
+    },
+    {
+      "rank": 9,
+      "name": "Sternenhimmel-Verlauf",
+      "detail": "Ein stimmungsvoller Look für ein besonderes Dezember-Trikot."
+    },
+    {
+      "rank": 10,
+      "name": "Zuckerstangen-Streifen",
+      "detail": "Ein ikonischer Weihnachtslook, am besten sparsam eingesetzt."
+    },
+    {
+      "rank": 11,
+      "name": "Rentiere als Ton-in-Ton-Muster",
+      "detail": "Besonders passend auf dunklem Grund; wirkt festlich, ohne überladen zu sein."
+    },
+    {
+      "rank": 12,
+      "name": "Kleine Geschenkboxen",
+      "detail": "Ein klares Motiv, das auch aus der Tribüne gut erkennbar bleibt."
+    },
+    {
+      "rank": 13,
+      "name": "Schneeverwehungs-Wellen",
+      "detail": "Bringt Bewegung ins Trikot und erinnert an Geschenkverpackungen."
+    },
+    {
+      "rank": 14,
+      "name": "Tannenzweig-Jacquard",
+      "detail": "Dezent glänzend umgesetzt besonders hochwertig."
+    },
+    {
+      "rank": 15,
+      "name": "Sternschnuppen-Linien",
+      "detail": "Ein feines Repeat-Muster mit festlichem Charakter."
+    },
+    {
+      "rank": 16,
+      "name": "Winterliche Argyle-Rauten",
+      "detail": "Verspielt und gemütlich – ideal für ein Sondertrikot."
+    },
+    {
+      "rank": 17,
+      "name": "Frostige Kristall-Splitter",
+      "detail": "Perfekt für ein winterliches Retro- oder Auswärtstrikot."
+    },
+    {
+      "rank": 18,
+      "name": "Schneekugel-Kreise",
+      "detail": "Geometrisch, modern und eindeutig winterlich."
+    },
+    {
+      "rank": 19,
+      "name": "Mistelzweig-Ornamente",
+      "detail": "Ein stimmungsvoller Look für ein besonderes Dezember-Trikot."
+    },
+    {
+      "rank": 20,
+      "name": "Kerzenflammen-Motiv",
+      "detail": "Ein ikonischer Weihnachtslook, am besten sparsam eingesetzt."
+    },
+    {
+      "rank": 21,
+      "name": "Glitzernde Punktwolken",
+      "detail": "Besonders passend auf dunklem Grund; wirkt festlich, ohne überladen zu sein."
+    },
+    {
+      "rank": 22,
+      "name": "Weihnachtsstern-Blüten",
+      "detail": "Ein klares Motiv, das auch aus der Tribüne gut erkennbar bleibt."
+    },
+    {
+      "rank": 23,
+      "name": "Rentier-Spuren",
+      "detail": "Bringt Bewegung ins Trikot und erinnert an Geschenkverpackungen."
+    },
+    {
+      "rank": 24,
+      "name": "Pullover-Zopfmuster",
+      "detail": "Dezent glänzend umgesetzt besonders hochwertig."
+    },
+    {
+      "rank": 25,
+      "name": "Eiszapfen am Saum",
+      "detail": "Ein feines Repeat-Muster mit festlichem Charakter."
+    },
+    {
+      "rank": 26,
+      "name": "Tannenwald-Silhouetten",
+      "detail": "Verspielt und gemütlich – ideal für ein Sondertrikot."
+    },
+    {
+      "rank": 27,
+      "name": "Festliche Damast-Ornamente",
+      "detail": "Perfekt für ein winterliches Retro- oder Auswärtstrikot."
+    },
+    {
+      "rank": 28,
+      "name": "Miniatur-Glocken",
+      "detail": "Geometrisch, modern und eindeutig winterlich."
+    },
+    {
+      "rank": 29,
+      "name": "Schneebedeckte Berglinien",
+      "detail": "Ein stimmungsvoller Look für ein besonderes Dezember-Trikot."
+    },
+    {
+      "rank": 30,
+      "name": "Stern-Ornament-Rosetten",
+      "detail": "Ein ikonischer Weihnachtslook, am besten sparsam eingesetzt."
+    },
+    {
+      "rank": 31,
+      "name": "Geschenkpapier-Raster",
+      "detail": "Besonders passend auf dunklem Grund; wirkt festlich, ohne überladen zu sein."
+    },
+    {
+      "rank": 32,
+      "name": "Rot-weißes Candy-Cane-Muster",
+      "detail": "Ein klares Motiv, das auch aus der Tribüne gut erkennbar bleibt."
+    },
+    {
+      "rank": 33,
+      "name": "Goldene Sternenstaub-Sprenkel",
+      "detail": "Bringt Bewegung ins Trikot und erinnert an Geschenkverpackungen."
+    },
+    {
+      "rank": 34,
+      "name": "Schneeflocken in Hexagonen",
+      "detail": "Dezent glänzend umgesetzt besonders hochwertig."
+    },
+    {
+      "rank": 35,
+      "name": "Kleine Kränze",
+      "detail": "Ein feines Repeat-Muster mit festlichem Charakter."
+    },
+    {
+      "rank": 36,
+      "name": "Klassische Fair-Isle-Bänder",
+      "detail": "Verspielt und gemütlich – ideal für ein Sondertrikot."
+    },
+    {
+      "rank": 37,
+      "name": "Tannenbaum-Chevrons",
+      "detail": "Perfekt für ein winterliches Retro- oder Auswärtstrikot."
+    },
+    {
+      "rank": 38,
+      "name": "Wellen wie Nordlichter",
+      "detail": "Geometrisch, modern und eindeutig winterlich."
+    },
+    {
+      "rank": 39,
+      "name": "Eiskristall-Facetten",
+      "detail": "Ein stimmungsvoller Look für ein besonderes Dezember-Trikot."
+    },
+    {
+      "rank": 40,
+      "name": "Karo mit feinen Goldlinien",
+      "detail": "Ein ikonischer Weihnachtslook, am besten sparsam eingesetzt."
+    },
+    {
+      "rank": 41,
+      "name": "Schneefall von Schulter zu Saum",
+      "detail": "Besonders passend auf dunklem Grund; wirkt festlich, ohne überladen zu sein."
+    },
+    {
+      "rank": 42,
+      "name": "Abstrakte Weihnachtsbaum-Linien",
+      "detail": "Ein klares Motiv, das auch aus der Tribüne gut erkennbar bleibt."
+    },
+    {
+      "rank": 43,
+      "name": "Sternen-Konstellationen",
+      "detail": "Bringt Bewegung ins Trikot und erinnert an Geschenkverpackungen."
+    },
+    {
+      "rank": 44,
+      "name": "Kleine Nussknacker-Silhouetten",
+      "detail": "Dezent glänzend umgesetzt besonders hochwertig."
+    },
+    {
+      "rank": 45,
+      "name": "Glasornament-Marmorierung",
+      "detail": "Ein feines Repeat-Muster mit festlichem Charakter."
+    },
+    {
+      "rank": 46,
+      "name": "Zimtstern-Konturen",
+      "detail": "Verspielt und gemütlich – ideal für ein Sondertrikot."
+    },
+    {
+      "rank": 47,
+      "name": "Schneemann-Piktogramme",
+      "detail": "Perfekt für ein winterliches Retro- oder Auswärtstrikot."
+    },
+    {
+      "rank": 48,
+      "name": "Mistelbeeren-Punkte",
+      "detail": "Geometrisch, modern und eindeutig winterlich."
+    },
+    {
+      "rank": 49,
+      "name": "Tannen- und Zapfen-Jacquard",
+      "detail": "Ein stimmungsvoller Look für ein besonderes Dezember-Trikot."
+    },
+    {
+      "rank": 50,
+      "name": "Gefrorene Blattadern",
+      "detail": "Ein ikonischer Weihnachtslook, am besten sparsam eingesetzt."
+    },
+    {
+      "rank": 51,
+      "name": "Diagonal verlaufende Schneespuren",
+      "detail": "Besonders passend auf dunklem Grund; wirkt festlich, ohne überladen zu sein."
+    },
+    {
+      "rank": 52,
+      "name": "Doppelte Kranz-Bordüre",
+      "detail": "Ein klares Motiv, das auch aus der Tribüne gut erkennbar bleibt."
+    },
+    {
+      "rank": 53,
+      "name": "Feine Rentiergeweih-Linien",
+      "detail": "Bringt Bewegung ins Trikot und erinnert an Geschenkverpackungen."
+    },
+    {
+      "rank": 54,
+      "name": "Polarlicht-Farbwellen",
+      "detail": "Dezent glänzend umgesetzt besonders hochwertig."
+    },
+    {
+      "rank": 55,
+      "name": "Eiszapfen-Geometrie",
+      "detail": "Ein feines Repeat-Muster mit festlichem Charakter."
+    },
+    {
+      "rank": 56,
+      "name": "Schneeflocken-Mandala",
+      "detail": "Verspielt und gemütlich – ideal für ein Sondertrikot."
+    },
+    {
+      "rank": 57,
+      "name": "Mini-Sterne im Pinstripe-Look",
+      "detail": "Perfekt für ein winterliches Retro- oder Auswärtstrikot."
+    },
+    {
+      "rank": 58,
+      "name": "Christbaumkugel-Mosaik",
+      "detail": "Geometrisch, modern und eindeutig winterlich."
+    },
+    {
+      "rank": 59,
+      "name": "Lebkuchenhaus-Konturen",
+      "detail": "Ein stimmungsvoller Look für ein besonderes Dezember-Trikot."
+    },
+    {
+      "rank": 60,
+      "name": "Winterwald-Tarnmuster",
+      "detail": "Ein ikonischer Weihnachtslook, am besten sparsam eingesetzt."
+    },
+    {
+      "rank": 61,
+      "name": "Schmale Lametta-Pinstripes",
+      "detail": "Besonders passend auf dunklem Grund; wirkt festlich, ohne überladen zu sein."
+    },
+    {
+      "rank": 62,
+      "name": "Geschenk-Schleifen als Repeat",
+      "detail": "Ein klares Motiv, das auch aus der Tribüne gut erkennbar bleibt."
+    },
+    {
+      "rank": 63,
+      "name": "Sternenstaub-Saumverlauf",
+      "detail": "Bringt Bewegung ins Trikot und erinnert an Geschenkverpackungen."
+    },
+    {
+      "rank": 64,
+      "name": "Schneekristall-Pixelmuster",
+      "detail": "Dezent glänzend umgesetzt besonders hochwertig."
+    },
+    {
+      "rank": 65,
+      "name": "Nordstern-Kompassmotive",
+      "detail": "Ein feines Repeat-Muster mit festlichem Charakter."
+    },
+    {
+      "rank": 66,
+      "name": "Tannennadel-Struktur",
+      "detail": "Verspielt und gemütlich – ideal für ein Sondertrikot."
+    },
+    {
+      "rank": 67,
+      "name": "Rauten mit Schneeflocken",
+      "detail": "Perfekt für ein winterliches Retro- oder Auswärtstrikot."
+    },
+    {
+      "rank": 68,
+      "name": "Weihnachtsmarkt-Lichterketten",
+      "detail": "Geometrisch, modern und eindeutig winterlich."
+    },
+    {
+      "rank": 69,
+      "name": "Zuckerstangen-Chevrons",
+      "detail": "Ein stimmungsvoller Look für ein besonderes Dezember-Trikot."
+    },
+    {
+      "rank": 70,
+      "name": "Klassische Tartan-Karos",
+      "detail": "Ein ikonischer Weihnachtslook, am besten sparsam eingesetzt."
+    },
+    {
+      "rank": 71,
+      "name": "Schneeflocken auf Farbblöcken",
+      "detail": "Besonders passend auf dunklem Grund; wirkt festlich, ohne überladen zu sein."
+    },
+    {
+      "rank": 72,
+      "name": "Rentier-Silhouetten als Brustband",
+      "detail": "Ein klares Motiv, das auch aus der Tribüne gut erkennbar bleibt."
+    },
+    {
+      "rank": 73,
+      "name": "Abstrakte Glocken-Konturen",
+      "detail": "Bringt Bewegung ins Trikot und erinnert an Geschenkverpackungen."
+    },
+    {
+      "rank": 74,
+      "name": "Kleine Ornamente im Raster",
+      "detail": "Dezent glänzend umgesetzt besonders hochwertig."
+    },
+    {
+      "rank": 75,
+      "name": "Frostige Marmoradern",
+      "detail": "Ein feines Repeat-Muster mit festlichem Charakter."
+    },
+    {
+      "rank": 76,
+      "name": "Tannenbaum-Negativformen",
+      "detail": "Verspielt und gemütlich – ideal für ein Sondertrikot."
+    },
+    {
+      "rank": 77,
+      "name": "Sternen-Girlanden",
+      "detail": "Perfekt für ein winterliches Retro- oder Auswärtstrikot."
+    },
+    {
+      "rank": 78,
+      "name": "Pulverschnee-Sprenkel",
+      "detail": "Geometrisch, modern und eindeutig winterlich."
+    },
+    {
+      "rank": 79,
+      "name": "Waldhorizont als Ton-in-Ton-Print",
+      "detail": "Ein stimmungsvoller Look für ein besonderes Dezember-Trikot."
+    },
+    {
+      "rank": 80,
+      "name": "Kleine Krippenstern-Motive",
+      "detail": "Ein ikonischer Weihnachtslook, am besten sparsam eingesetzt."
+    },
+    {
+      "rank": 81,
+      "name": "Geschenkband-Kreuzmuster",
+      "detail": "Besonders passend auf dunklem Grund; wirkt festlich, ohne überladen zu sein."
+    },
+    {
+      "rank": 82,
+      "name": "Eisblumen-Spitzenmuster",
+      "detail": "Ein klares Motiv, das auch aus der Tribüne gut erkennbar bleibt."
+    },
+    {
+      "rank": 83,
+      "name": "Schneekugel-Wirbel",
+      "detail": "Bringt Bewegung ins Trikot und erinnert an Geschenkverpackungen."
+    },
+    {
+      "rank": 84,
+      "name": "Mini-Zimtsterne",
+      "detail": "Dezent glänzend umgesetzt besonders hochwertig."
+    },
+    {
+      "rank": 85,
+      "name": "Diagonal gestaffelte Sterne",
+      "detail": "Ein feines Repeat-Muster mit festlichem Charakter."
+    },
+    {
+      "rank": 86,
+      "name": "Tannenzapfen-Jacquard",
+      "detail": "Verspielt und gemütlich – ideal für ein Sondertrikot."
+    },
+    {
+      "rank": 87,
+      "name": "Nordische Schneeflocken-Bordüre",
+      "detail": "Perfekt für ein winterliches Retro- oder Auswärtstrikot."
+    },
+    {
+      "rank": 88,
+      "name": "Lichterketten-Punkte",
+      "detail": "Geometrisch, modern und eindeutig winterlich."
+    },
+    {
+      "rank": 89,
+      "name": "Frost-Risslinien",
+      "detail": "Ein stimmungsvoller Look für ein besonderes Dezember-Trikot."
+    },
+    {
+      "rank": 90,
+      "name": "Ornamentale Weihnachtskugeln",
+      "detail": "Ein ikonischer Weihnachtslook, am besten sparsam eingesetzt."
+    },
+    {
+      "rank": 91,
+      "name": "Schneewirbel in Wirbelform",
+      "detail": "Besonders passend auf dunklem Grund; wirkt festlich, ohne überladen zu sein."
+    },
+    {
+      "rank": 92,
+      "name": "Sternförmige Brustrosette",
+      "detail": "Ein klares Motiv, das auch aus der Tribüne gut erkennbar bleibt."
+    },
+    {
+      "rank": 93,
+      "name": "Karo mit Tannen-Symbolen",
+      "detail": "Bringt Bewegung ins Trikot und erinnert an Geschenkverpackungen."
+    },
+    {
+      "rank": 94,
+      "name": "Schnee auf dunklem Farbverlauf",
+      "detail": "Dezent glänzend umgesetzt besonders hochwertig."
+    },
+    {
+      "rank": 95,
+      "name": "Eiskristall-Liniennetz",
+      "detail": "Ein feines Repeat-Muster mit festlichem Charakter."
+    },
+    {
+      "rank": 96,
+      "name": "Kleine Weihnachtsmützen",
+      "detail": "Verspielt und gemütlich – ideal für ein Sondertrikot."
+    },
+    {
+      "rank": 97,
+      "name": "Mistelzweig-Bordüre am Ärmel",
+      "detail": "Perfekt für ein winterliches Retro- oder Auswärtstrikot."
+    },
+    {
+      "rank": 98,
+      "name": "Tannenbaum-Pixel",
+      "detail": "Geometrisch, modern und eindeutig winterlich."
+    },
+    {
+      "rank": 99,
+      "name": "Geschenkpapier-Wellen",
+      "detail": "Ein stimmungsvoller Look für ein besonderes Dezember-Trikot."
+    },
+    {
+      "rank": 100,
+      "name": "Festliche Art-déco-Sterne",
+      "detail": "Ein ikonischer Weihnachtslook, am besten sparsam eingesetzt."
+    }
+  ],
+  "xmasSponsors": [
+    {
+      "rank": 1,
+      "name": "Coca-Cola",
+      "detail": "Der wohl bekannteste Weihnachtswerbe-Klassiker."
+    },
+    {
+      "rank": 2,
+      "name": "LEGO",
+      "detail": "Geschenkidee und kreative Winterstimmung."
+    },
+    {
+      "rank": 3,
+      "name": "Haribo",
+      "detail": "Bunte, fröhliche Weihnachtskampagne möglich."
+    },
+    {
+      "rank": 4,
+      "name": "Lindt",
+      "detail": "Schokolade passt perfekt zur Festzeit."
+    },
+    {
+      "rank": 5,
+      "name": "Milka",
+      "detail": "Lila als auffälliger Kontrast zu Weihnachtsfarben."
+    },
+    {
+      "rank": 6,
+      "name": "Kinder",
+      "detail": "Starker Bezug zu Süßigkeiten und Geschenken."
+    },
+    {
+      "rank": 7,
+      "name": "Ferrero Rocher",
+      "detail": "Goldene Optik wirkt besonders festlich."
+    },
+    {
+      "rank": 8,
+      "name": "Ritter Sport",
+      "detail": "Quadratische Schokolade mit vielen Saison-Editionen."
+    },
+    {
+      "rank": 9,
+      "name": "Merci",
+      "detail": "Ein Geschenkklassiker mit passendem Namen."
+    },
+    {
+      "rank": 10,
+      "name": "Niederegger",
+      "detail": "Marzipan und Weihnachtsmarkt-Flair."
+    },
+    {
+      "rank": 11,
+      "name": "Bahlsen",
+      "detail": "Gebäck passt zur Adventszeit."
+    },
+    {
+      "rank": 12,
+      "name": "Lambertz",
+      "detail": "Lebkuchen-Kompetenz und Weihnachtsbezug."
+    },
+    {
+      "rank": 13,
+      "name": "Dr. Oetker",
+      "detail": "Plätzchen- und Backtradition."
+    },
+    {
+      "rank": 14,
+      "name": "Coppenrath & Wiese",
+      "detail": "Kuchen und Festtagsdesserts."
+    },
+    {
+      "rank": 15,
+      "name": "Jacobs",
+      "detail": "Kaffee für gemütliche Wintertage."
+    },
+    {
+      "rank": 16,
+      "name": "Nespresso",
+      "detail": "Premium-Kaffee mit Geschenkcharakter."
+    },
+    {
+      "rank": 17,
+      "name": "Tchibo",
+      "detail": "Kaffee und saisonale Geschenkartikel."
+    },
+    {
+      "rank": 18,
+      "name": "EDEKA",
+      "detail": "Weihnachtseinkauf und starke Präsenz."
+    },
+    {
+      "rank": 19,
+      "name": "REWE",
+      "detail": "Passt zu Festtagsessen und Adventseinkauf."
+    },
+    {
+      "rank": 20,
+      "name": "ALDI",
+      "detail": "Weihnachtsangebote und breite Bekanntheit."
+    },
+    {
+      "rank": 21,
+      "name": "Lidl",
+      "detail": "Starke saisonale Kampagnen und Eigenmarken."
+    },
+    {
+      "rank": 22,
+      "name": "Kaufland",
+      "detail": "Großer Weihnachts-Wocheneinkauf."
+    },
+    {
+      "rank": 23,
+      "name": "IKEA",
+      "detail": "Deko, Lichter und gemütliche Winterwelten."
+    },
+    {
+      "rank": 24,
+      "name": "OBI",
+      "detail": "Lichterketten und DIY-Weihnachtsdeko."
+    },
+    {
+      "rank": 25,
+      "name": "HORNBACH",
+      "detail": "Große DIY-Projekte für die Festtage."
+    },
+    {
+      "rank": 26,
+      "name": "Dehner",
+      "detail": "Weihnachtssterne und winterliche Pflanzen."
+    },
+    {
+      "rank": 27,
+      "name": "Thalia",
+      "detail": "Bücher als klassisches Weihnachtsgeschenk."
+    },
+    {
+      "rank": 28,
+      "name": "Hugendubel",
+      "detail": "Bücher und Geschenkideen."
+    },
+    {
+      "rank": 29,
+      "name": "Müller",
+      "detail": "Spielwaren, Düfte und Geschenkartikel."
+    },
+    {
+      "rank": 30,
+      "name": "MediaMarkt",
+      "detail": "Elektronik als beliebtes Weihnachtsgeschenk."
+    },
+    {
+      "rank": 31,
+      "name": "Saturn",
+      "detail": "Technik und Unterhaltung für die Feiertage."
+    },
+    {
+      "rank": 32,
+      "name": "Nintendo",
+      "detail": "Spielekonsolen und Familienunterhaltung."
+    },
+    {
+      "rank": 33,
+      "name": "PlayStation",
+      "detail": "Gaming als Geschenkklassiker."
+    },
+    {
+      "rank": 34,
+      "name": "Xbox",
+      "detail": "Gaming und gemeinsame Winterabende."
+    },
+    {
+      "rank": 35,
+      "name": "Steam",
+      "detail": "Digitale Spiele-Geschenkkarten."
+    },
+    {
+      "rank": 36,
+      "name": "Disney+",
+      "detail": "Weihnachtsfilme und Familienunterhaltung."
+    },
+    {
+      "rank": 37,
+      "name": "Netflix",
+      "detail": "Film- und Serienabende in der Weihnachtszeit."
+    },
+    {
+      "rank": 38,
+      "name": "Spotify",
+      "detail": "Musik für die Festtage."
+    },
+    {
+      "rank": 39,
+      "name": "Deutsche Bahn",
+      "detail": "Heimfahrten zu Familie und Freunden."
+    },
+    {
+      "rank": 40,
+      "name": "Lufthansa",
+      "detail": "Weihnachtsreisen und Heimkehr."
+    },
+    {
+      "rank": 41,
+      "name": "Eurowings",
+      "detail": "Reisen zu den Feiertagen."
+    },
+    {
+      "rank": 42,
+      "name": "FlixBus",
+      "detail": "Günstig nach Hause über Weihnachten."
+    },
+    {
+      "rank": 43,
+      "name": "DHL",
+      "detail": "Pakete und Geschenke rechtzeitig zustellen."
+    },
+    {
+      "rank": 44,
+      "name": "Hermes",
+      "detail": "Weihnachtspakete und Lieferungen."
+    },
+    {
+      "rank": 45,
+      "name": "DPD",
+      "detail": "Passt zur Hochsaison des Paketversands."
+    },
+    {
+      "rank": 46,
+      "name": "Postbank",
+      "detail": "Geschenke, Sparen und Jahreswechsel."
+    },
+    {
+      "rank": 47,
+      "name": "Sparkasse",
+      "detail": "Regional verwurzelt und traditionsnah."
+    },
+    {
+      "rank": 48,
+      "name": "Volksbanken Raiffeisenbanken",
+      "detail": "Gemeinschaft und regionale Nähe."
+    },
+    {
+      "rank": 49,
+      "name": "ING",
+      "detail": "Moderner, klarer Finanzpartner."
+    },
+    {
+      "rank": 50,
+      "name": "Allianz",
+      "detail": "Große Marke mit seriösem Auftritt."
+    },
+    {
+      "rank": 51,
+      "name": "ERGO",
+      "detail": "Versicherungsschutz rund um die Feiertage."
+    },
+    {
+      "rank": 52,
+      "name": "Adventskalender.de",
+      "detail": "Direkter Weihnachtsbezug."
+    },
+    {
+      "rank": 53,
+      "name": "dm",
+      "detail": "Drogerie, Düfte und Geschenksets."
+    },
+    {
+      "rank": 54,
+      "name": "Rossmann",
+      "detail": "Kosmetik und Geschenkideen."
+    },
+    {
+      "rank": 55,
+      "name": "Douglas",
+      "detail": "Parfum und Beauty-Geschenke."
+    },
+    {
+      "rank": 56,
+      "name": "Rituals",
+      "detail": "Winterliche Wohlfühl- und Geschenksets."
+    },
+    {
+      "rank": 57,
+      "name": "The Body Shop",
+      "detail": "Pflegeprodukte als kleine Geschenke."
+    },
+    {
+      "rank": 58,
+      "name": "Nivea",
+      "detail": "Vertraute Marke mit Winterpflege-Bezug."
+    },
+    {
+      "rank": 59,
+      "name": "Fisherman's Friend",
+      "detail": "Winterlich-frischer Markenauftritt."
+    },
+    {
+      "rank": 60,
+      "name": "Manner",
+      "detail": "Waffeln und österreichische Weihnachtsstimmung."
+    },
+    {
+      "rank": 61,
+      "name": "Lebkuchen-Schmidt",
+      "detail": "Sehr direkter Weihnachtsbezug."
+    },
+    {
+      "rank": 62,
+      "name": "Aachener Printen",
+      "detail": "Traditionelles Weihnachtsgebäck."
+    },
+    {
+      "rank": 63,
+      "name": "Wicklein",
+      "detail": "Nürnberger Lebkuchen-Tradition."
+    },
+    {
+      "rank": 64,
+      "name": "Dallmayr",
+      "detail": "Feinkost und festliche Genussmomente."
+    },
+    {
+      "rank": 65,
+      "name": "Käfer",
+      "detail": "Premium-Feinkost für Weihnachten."
+    },
+    {
+      "rank": 66,
+      "name": "Ehrmann",
+      "detail": "Desserts für den Festtagstisch."
+    },
+    {
+      "rank": 67,
+      "name": "Mövenpick",
+      "detail": "Eis und Dessert für besondere Anlässe."
+    },
+    {
+      "rank": 68,
+      "name": "Langnese",
+      "detail": "Süßes und Eis – überraschender Sponsor."
+    },
+    {
+      "rank": 69,
+      "name": "McDonald's",
+      "detail": "Saisonaktionen und hohe Bekanntheit."
+    },
+    {
+      "rank": 70,
+      "name": "Burger King",
+      "detail": "Markanter, auffälliger Markenauftritt."
+    },
+    {
+      "rank": 71,
+      "name": "KFC",
+      "detail": "Festtagsmenüs und starke Markenfarben."
+    },
+    {
+      "rank": 72,
+      "name": "Pizza Hut",
+      "detail": "Gemeinsames Essen in der Ferienzeit."
+    },
+    {
+      "rank": 73,
+      "name": "Domino's",
+      "detail": "Einfache Verpflegung an langen Spieleabenden."
+    },
+    {
+      "rank": 74,
+      "name": "Starbucks",
+      "detail": "Wintergetränke und Adventsgefühl."
+    },
+    {
+      "rank": 75,
+      "name": "Costa Coffee",
+      "detail": "Kaffee und saisonale Winterprodukte."
+    },
+    {
+      "rank": 76,
+      "name": "Red Bull",
+      "detail": "Energie für die Feiertags-Spieltage."
+    },
+    {
+      "rank": 77,
+      "name": "Monster Energy",
+      "detail": "Auffällige Optik für ein mutiges Sondertrikot."
+    },
+    {
+      "rank": 78,
+      "name": "Fanta",
+      "detail": "Farbenfrohe, fröhliche Weihnachtskampagne."
+    },
+    {
+      "rank": 79,
+      "name": "Sprite",
+      "detail": "Kühle, frische Winterassoziation."
+    },
+    {
+      "rank": 80,
+      "name": "Schweppes",
+      "detail": "Eleganter, erwachsener Markenauftritt."
+    },
+    {
+      "rank": 81,
+      "name": "Gerolsteiner",
+      "detail": "Neutraler, sauberer Trikotsponsor."
+    },
+    {
+      "rank": 82,
+      "name": "Volvic",
+      "detail": "Klarer Winter- und Naturbezug."
+    },
+    {
+      "rank": 83,
+      "name": "Veltins",
+      "detail": "Bekannte deutsche Marke; festlicher Auftritt möglich."
+    },
+    {
+      "rank": 84,
+      "name": "Bitburger",
+      "detail": "Traditionsmarke mit deutscher Fußballnähe."
+    },
+    {
+      "rank": 85,
+      "name": "Paulaner",
+      "detail": "Bayerische Tradition und winterliche Motive."
+    },
+    {
+      "rank": 86,
+      "name": "Radeberger",
+      "detail": "Klassischer Markenauftritt."
+    },
+    {
+      "rank": 87,
+      "name": "Warsteiner",
+      "detail": "Bekannte Marke mit goldener Farbwelt."
+    },
+    {
+      "rank": 88,
+      "name": "AIDA",
+      "detail": "Festtagsreisen und Winterurlaub."
+    },
+    {
+      "rank": 89,
+      "name": "TUI",
+      "detail": "Weihnachtsurlaub und Fernreisen."
+    },
+    {
+      "rank": 90,
+      "name": "Center Parcs",
+      "detail": "Winterferien und Familienzeit."
+    },
+    {
+      "rank": 91,
+      "name": "Playmobil",
+      "detail": "Spielzeug und fantasievolle Weihnachtswelt."
+    },
+    {
+      "rank": 92,
+      "name": "Ravensburger",
+      "detail": "Spiele und Puzzles für Familienzeit."
+    },
+    {
+      "rank": 93,
+      "name": "Schleich",
+      "detail": "Figuren und Geschenkideen."
+    },
+    {
+      "rank": 94,
+      "name": "Steiff",
+      "detail": "Kuschelige, traditionelle Weihnachtsgeschenke."
+    },
+    {
+      "rank": 95,
+      "name": "Faber-Castell",
+      "detail": "Kreativität und Basteln in der Adventszeit."
+    },
+    {
+      "rank": 96,
+      "name": "Pelikan",
+      "detail": "Schule, Kreativität und Geschenksets."
+    },
+    {
+      "rank": 97,
+      "name": "Faber",
+      "detail": "Schreibwaren und kreative Festtage."
+    },
+    {
+      "rank": 98,
+      "name": "Bosch",
+      "detail": "Werkzeuge und Haushaltsgeräte als Geschenke."
+    },
+    {
+      "rank": 99,
+      "name": "Miele",
+      "detail": "Premium-Haushaltsgeräte und Festtagsküche."
+    },
+    {
+      "rank": 100,
+      "name": "Samsung",
+      "detail": "Technikgeschenke und starke Markenbekanntheit."
+    }
+  ],
+  "xmasClubs": [
+    {
+      "rank": 1,
+      "name": "SC Freiburg",
+      "detail": "Der Weihnachtsmann im Breisgau: sympathisch, familiär und mit starken Rot-Weiß-Akzenten."
+    },
+    {
+      "rank": 2,
+      "name": "FC Bayern München",
+      "detail": "Rot, Weiß und viel Tradition – ein klassischer Festtagslook."
+    },
+    {
+      "rank": 3,
+      "name": "1. FC Nürnberg",
+      "detail": "Rot und Weiß passen hervorragend in die Adventszeit."
+    },
+    {
+      "rank": 4,
+      "name": "1. FC Kaiserslautern",
+      "detail": "Rote Teufel mit winterlich-traditionellem Charakter."
+    },
+    {
+      "rank": 5,
+      "name": "1. FC Köln",
+      "detail": "Rot-Weiß und ein Geißbock mit Weihnachtsmarkt-Potenzial."
+    },
+    {
+      "rank": 6,
+      "name": "Borussia Mönchengladbach",
+      "detail": "Grün-Weiß ist fast schon eine Weihnachtsfarb-Kombination."
+    },
+    {
+      "rank": 7,
+      "name": "Werder Bremen",
+      "detail": "Grün und Weiß liefern einen sehr klaren Winterlook."
+    },
+    {
+      "rank": 8,
+      "name": "Celtic FC",
+      "detail": "Grün-weiß gestreift wie ein festlicher Klassiker."
+    },
+    {
+      "rank": 9,
+      "name": "Liverpool FC",
+      "detail": "Rot als starke Weihnachtsfarbe und große Tradition."
+    },
+    {
+      "rank": 10,
+      "name": "Manchester United",
+      "detail": "Rot, Weiß und eine markante Vereinsidentität."
+    },
+    {
+      "rank": 11,
+      "name": "Arsenal FC",
+      "detail": "Rot-Weiß mit klassischem Londoner Stil."
+    },
+    {
+      "rank": 12,
+      "name": "Ajax Amsterdam",
+      "detail": "Rot-Weiß und klare, elegante Trikotoptik."
+    },
+    {
+      "rank": 13,
+      "name": "Benfica Lissabon",
+      "detail": "Rot und Weiß – festlich und ikonisch."
+    },
+    {
+      "rank": 14,
+      "name": "AC Mailand",
+      "detail": "Rot-Schwarz wirkt wie ein dramatisches Weihnachtsabend-Trikot."
+    },
+    {
+      "rank": 15,
+      "name": "AS Rom",
+      "detail": "Dunkelrot und Gold passen perfekt zum Fest."
+    },
+    {
+      "rank": 16,
+      "name": "FC Porto",
+      "detail": "Blau-Weiß wie Eis und Schnee."
+    },
+    {
+      "rank": 17,
+      "name": "Real Madrid",
+      "detail": "Weiß und Gold – luxuriöser Winterlook."
+    },
+    {
+      "rank": 18,
+      "name": "FC Barcelona",
+      "detail": "Blau und Granatrot mit festlichem Potenzial."
+    },
+    {
+      "rank": 19,
+      "name": "Juventus Turin",
+      "detail": "Schwarz-Weiß als eleganter Kontrast zum Weihnachtsrot."
+    },
+    {
+      "rank": 20,
+      "name": "Inter Mailand",
+      "detail": "Nerazzurri-Blau mit winterlicher Tiefe."
+    },
+    {
+      "rank": 21,
+      "name": "Borussia Dortmund",
+      "detail": "Gelb und Schwarz erinnern an warme Lichter im Winter."
+    },
+    {
+      "rank": 22,
+      "name": "Eintracht Frankfurt",
+      "detail": "Rot-Schwarz-Weiß mit markantem Auftritt."
+    },
+    {
+      "rank": 23,
+      "name": "Hamburger SV",
+      "detail": "Blau-Weiß-Schwarz wie eine klare Winternacht."
+    },
+    {
+      "rank": 24,
+      "name": "Schalke 04",
+      "detail": "Königsblau und Weiß – eisig und traditionsreich."
+    },
+    {
+      "rank": 25,
+      "name": "Hertha BSC",
+      "detail": "Blau-Weiß mit winterlicher Berliner Note."
+    },
+    {
+      "rank": 26,
+      "name": "VfL Wolfsburg",
+      "detail": "Grün-Weiß – sehr passend für ein Weihnachts-Sondertrikot."
+    },
+    {
+      "rank": 27,
+      "name": "FC Augsburg",
+      "detail": "Rot-Grün-Weiß bietet viele Festtagsmöglichkeiten."
+    },
+    {
+      "rank": 28,
+      "name": "1. FSV Mainz 05",
+      "detail": "Rot-Weiß und ein sympathischer Adventslook."
+    },
+    {
+      "rank": 29,
+      "name": "1. FC Heidenheim",
+      "detail": "Rot-Blau als ungewöhnliche, aber kräftige Winterpalette."
+    },
+    {
+      "rank": 30,
+      "name": "TSG Hoffenheim",
+      "detail": "Blau-Weiß wirkt wie Frost und Schnee."
+    },
+    {
+      "rank": 31,
+      "name": "Paris Saint-Germain",
+      "detail": "Navy, Rot und Weiß mit elegantem Winterstil."
+    },
+    {
+      "rank": 32,
+      "name": "Olympique Marseille",
+      "detail": "Himmelblau und Weiß wie eine frostige Küste."
+    },
+    {
+      "rank": 33,
+      "name": "Olympique Lyon",
+      "detail": "Rot-Blau-Weiß mit festlicher Farbvielfalt."
+    },
+    {
+      "rank": 34,
+      "name": "AS Monaco",
+      "detail": "Rot-Weiß und ein Hauch Fürstentum-Glamour."
+    },
+    {
+      "rank": 35,
+      "name": "Bayer 04 Leverkusen",
+      "detail": "Rot-Schwarz mit kraftvoller Festtagsoptik."
+    },
+    {
+      "rank": 36,
+      "name": "VfB Stuttgart",
+      "detail": "Ein roter Brustring ist nett – für Weihnachtsstimmung reicht das allein aber nicht."
+    },
+    {
+      "rank": 37,
+      "name": "RB Leipzig",
+      "detail": "Rot-Weiß mit modernem, auffälligem Stil."
+    },
+    {
+      "rank": 38,
+      "name": "FC St. Pauli",
+      "detail": "Braun-Weiß erinnert an Kakao und winterliche Gemütlichkeit."
+    },
+    {
+      "rank": 39,
+      "name": "Hannover 96",
+      "detail": "Rot-Schwarz-Weiß mit klassischer Note."
+    },
+    {
+      "rank": 40,
+      "name": "Fortuna Düsseldorf",
+      "detail": "Rot-Weiß und rheinische Weihnachtsmarkt-Stimmung."
+    },
+    {
+      "rank": 41,
+      "name": "Karlsruher SC",
+      "detail": "Blau-Weiß als frostige Kombination."
+    },
+    {
+      "rank": 42,
+      "name": "VfL Bochum",
+      "detail": "Blau-Weiß mit winterlichem Ruhrpott-Charakter."
+    },
+    {
+      "rank": 43,
+      "name": "Dynamo Dresden",
+      "detail": "Gelb-Schwarz wie Lichter im dunklen Winter."
+    },
+    {
+      "rank": 44,
+      "name": "Hansa Rostock",
+      "detail": "Blau-Weiß wie Ostsee-Winter."
+    },
+    {
+      "rank": 45,
+      "name": "1. FC Magdeburg",
+      "detail": "Blau-Weiß mit klarem Winterlook."
+    },
+    {
+      "rank": 46,
+      "name": "Energie Cottbus",
+      "detail": "Rot-Weiß und ein Hauch Adventstradition."
+    },
+    {
+      "rank": 47,
+      "name": "TSV 1860 München",
+      "detail": "Himmelblau und Weiß wie Schnee unter klarem Himmel."
+    },
+    {
+      "rank": 48,
+      "name": "SpVgg Greuther Fürth",
+      "detail": "Grün-Weiß ist weihnachtlich wie kaum eine andere Palette."
+    },
+    {
+      "rank": 49,
+      "name": "FC Schalke 04",
+      "detail": "Königsblau sorgt für eine frostige Festtagsoptik."
+    },
+    {
+      "rank": 50,
+      "name": "Real Betis",
+      "detail": "Grün-Weiß passt direkt zur Weihnachtszeit."
+    },
+    {
+      "rank": 51,
+      "name": "Atlético Madrid",
+      "detail": "Rot-Weiß gestreift wie Zuckerstangen."
+    },
+    {
+      "rank": 52,
+      "name": "Sevilla FC",
+      "detail": "Rot-Weiß mit andalusischer Festtagswärme."
+    },
+    {
+      "rank": 53,
+      "name": "Valencia CF",
+      "detail": "Weiß und Orange als heller Winterkontrast."
+    },
+    {
+      "rank": 54,
+      "name": "Athletic Club Bilbao",
+      "detail": "Rot-Weiß mit traditionsreicher Optik."
+    },
+    {
+      "rank": 55,
+      "name": "Real Sociedad",
+      "detail": "Blau-Weiß wie Schnee und Eis."
+    },
+    {
+      "rank": 56,
+      "name": "Villarreal CF",
+      "detail": "Gelb als strahlender Lichtakzent im Winter."
+    },
+    {
+      "rank": 57,
+      "name": "Girona FC",
+      "detail": "Rot-Weiß mit moderner, klarer Wirkung."
+    },
+    {
+      "rank": 58,
+      "name": "Sporting CP",
+      "detail": "Grün-Weiß gestreift und sehr festlich."
+    },
+    {
+      "rank": 59,
+      "name": "FC Schalke 04 II",
+      "detail": "Blau-Weiß bleibt auch in der zweiten Mannschaft winterlich."
+    },
+    {
+      "rank": 60,
+      "name": "Feyenoord Rotterdam",
+      "detail": "Rot-Weiß-Schwarz mit kräftigem Festtagscharakter."
+    },
+    {
+      "rank": 61,
+      "name": "PSV Eindhoven",
+      "detail": "Rot-Weiß und niederländische Fußballtradition."
+    },
+    {
+      "rank": 62,
+      "name": "AZ Alkmaar",
+      "detail": "Rot-Weiß mit klarem Weihnachtsbezug."
+    },
+    {
+      "rank": 63,
+      "name": "Club Brugge",
+      "detail": "Blau-Schwarz wie eine Winternacht."
+    },
+    {
+      "rank": 64,
+      "name": "RSC Anderlecht",
+      "detail": "Violett-Weiß – eine elegante, ungewöhnliche Festtagsidee."
+    },
+    {
+      "rank": 65,
+      "name": "Rangers FC",
+      "detail": "Blau-Weiß-Rot mit klassischem Winterlook."
+    },
+    {
+      "rank": 66,
+      "name": "Aberdeen FC",
+      "detail": "Rot-Weiß mit schottischer Winterstimmung."
+    },
+    {
+      "rank": 67,
+      "name": "Newcastle United",
+      "detail": "Schwarz-Weiß wie Schnee und dunkle Winterabende."
+    },
+    {
+      "rank": 68,
+      "name": "Tottenham Hotspur",
+      "detail": "Navy und Weiß – clean und frostig."
+    },
+    {
+      "rank": 69,
+      "name": "Chelsea FC",
+      "detail": "Blau und Weiß als kühler Festtagslook."
+    },
+    {
+      "rank": 70,
+      "name": "Manchester City",
+      "detail": "Himmelblau und Weiß wie eine Eislandschaft."
+    },
+    {
+      "rank": 71,
+      "name": "Everton FC",
+      "detail": "Königsblau und Weiß mit Tradition."
+    },
+    {
+      "rank": 72,
+      "name": "Aston Villa",
+      "detail": "Bordeaux und Himmelblau – edel und winterlich."
+    },
+    {
+      "rank": 73,
+      "name": "West Ham United",
+      "detail": "Bordeaux und Hellblau passen hervorragend zum Fest."
+    },
+    {
+      "rank": 74,
+      "name": "Nottingham Forest",
+      "detail": "Rot und Weiß mit klassischem Charakter."
+    },
+    {
+      "rank": 75,
+      "name": "Leeds United",
+      "detail": "Weiß und Gelb als heller Winterlook."
+    },
+    {
+      "rank": 76,
+      "name": "Wolverhampton Wanderers",
+      "detail": "Gold und Schwarz wie festliche Dekoration."
+    },
+    {
+      "rank": 77,
+      "name": "Sunderland AFC",
+      "detail": "Rot-Weiß gestreift – klassisch weihnachtlich."
+    },
+    {
+      "rank": 78,
+      "name": "Bologna FC",
+      "detail": "Rot-Blau als warme, traditionelle Kombination."
+    },
+    {
+      "rank": 79,
+      "name": "SSC Neapel",
+      "detail": "Himmelblau und Weiß – winterlich und mediterran."
+    },
+    {
+      "rank": 80,
+      "name": "Lazio Rom",
+      "detail": "Himmelblau und Weiß mit frostigem Charakter."
+    },
+    {
+      "rank": 81,
+      "name": "Atalanta Bergamo",
+      "detail": "Blau-Schwarz als dunkle Winterpalette."
+    },
+    {
+      "rank": 82,
+      "name": "AC Florenz",
+      "detail": "Violett und Weiß – ungewöhnlich festlich."
+    },
+    {
+      "rank": 83,
+      "name": "Torino FC",
+      "detail": "Granatrot und Weiß wirken warm und edel."
+    },
+    {
+      "rank": 84,
+      "name": "Sampdoria Genua",
+      "detail": "Blau, Weiß und Rot als festliche Farbvielfalt."
+    },
+    {
+      "rank": 85,
+      "name": "Parma Calcio",
+      "detail": "Gelb-Blau-Weiß mit winterlicher Frische."
+    },
+    {
+      "rank": 86,
+      "name": "Borussia Dortmund II",
+      "detail": "Gelb-Schwarz bringt Licht in die dunkle Jahreszeit."
+    },
+    {
+      "rank": 87,
+      "name": "Red Bull Salzburg",
+      "detail": "Rot-Weiß mit klarer Festtagswirkung."
+    },
+    {
+      "rank": 88,
+      "name": "Rapid Wien",
+      "detail": "Grün-Weiß – ein Weihnachtsklassiker."
+    },
+    {
+      "rank": 89,
+      "name": "Austria Wien",
+      "detail": "Violett-Weiß als elegante Alternative."
+    },
+    {
+      "rank": 90,
+      "name": "Sturm Graz",
+      "detail": "Schwarz-Weiß mit klarer Winteroptik."
+    },
+    {
+      "rank": 91,
+      "name": "Young Boys Bern",
+      "detail": "Gelb-Schwarz erinnert an warme Lichter."
+    },
+    {
+      "rank": 92,
+      "name": "FC Basel",
+      "detail": "Rot-Blau als kräftiger Festtagskontrast."
+    },
+    {
+      "rank": 93,
+      "name": "FC Zürich",
+      "detail": "Blau-Weiß mit winterlicher Klarheit."
+    },
+    {
+      "rank": 94,
+      "name": "Galatasaray",
+      "detail": "Rot-Gelb wie festliche Lichter und Goldschmuck."
+    },
+    {
+      "rank": 95,
+      "name": "Fenerbahçe",
+      "detail": "Navy und Gelb – strahlend und winterlich."
+    },
+    {
+      "rank": 96,
+      "name": "Be■ikta■",
+      "detail": "Schwarz-Weiß als eleganter Winterklassiker."
+    },
+    {
+      "rank": 97,
+      "name": "Olympiakos Piräus",
+      "detail": "Rot-Weiß mit mediterranem Weihnachtsflair."
+    },
+    {
+      "rank": 98,
+      "name": "Panathinaikos",
+      "detail": "Grün-Weiß und sehr passend zur Weihnachtszeit."
+    },
+    {
+      "rank": 99,
+      "name": "River Plate",
+      "detail": "Rot-Weiß mit ikonischem Diagonalband."
+    },
+    {
+      "rank": 100,
+      "name": "Boca Juniors",
+      "detail": "Blau-Gold wie festlicher Christbaumschmuck."
+    }
+  ],
+  "xmasMakers": [
+    {
+      "rank": 1,
+      "name": "adidas",
+      "detail": "Drei Streifen, starke Fußballtradition und gute Möglichkeiten für festliche Sonderdetails."
+    },
+    {
+      "rank": 2,
+      "name": "Nike",
+      "detail": "Moderne Silhouetten und klare Weihnachtsfarbwelten."
+    },
+    {
+      "rank": 3,
+      "name": "Puma",
+      "detail": "Sportliche Designs mit markanten Kontrasten."
+    },
+    {
+      "rank": 4,
+      "name": "Jako",
+      "detail": "Deutscher Teamsport-Klassiker, ideal für Vereins-Sondertrikots."
+    },
+    {
+      "rank": 5,
+      "name": "Uhlsport",
+      "detail": "Traditioneller Fußballausstatter mit funktionalem Stil."
+    },
+    {
+      "rank": 6,
+      "name": "Hummel",
+      "detail": "Chevrons lassen sich wie Geschenkband oder Schneespuren gestalten."
+    },
+    {
+      "rank": 7,
+      "name": "New Balance",
+      "detail": "Schlichte Premium-Optik für elegante Winterkits."
+    },
+    {
+      "rank": 8,
+      "name": "Kappa",
+      "detail": "Retro-Silhouetten passen zu nostalgischen Weihnachtstrikots."
+    },
+    {
+      "rank": 9,
+      "name": "Macron",
+      "detail": "Viele individuelle Teamwear-Möglichkeiten."
+    },
+    {
+      "rank": 10,
+      "name": "Erreà",
+      "detail": "Gute Basis für farbenfrohe Sonderdesigns."
+    },
+    {
+      "rank": 11,
+      "name": "Castore",
+      "detail": "Schlanker, moderner Look."
+    },
+    {
+      "rank": 12,
+      "name": "Umbro",
+      "detail": "Klassische Fußballästhetik und Retro-Potenzial."
+    },
+    {
+      "rank": 13,
+      "name": "Mizuno",
+      "detail": "Hochwertiger, reduzierter Stil."
+    },
+    {
+      "rank": 14,
+      "name": "Under Armour",
+      "detail": "Technischer Look für ein modernes Wintertrikot."
+    },
+    {
+      "rank": 15,
+      "name": "LEGEA",
+      "detail": "Italienischer Teamwear-Stil."
+    },
+    {
+      "rank": 16,
+      "name": "Kelme",
+      "detail": "Auffällige Muster und klassische Fußballoptik."
+    },
+    {
+      "rank": 17,
+      "name": "Lotto",
+      "detail": "Sportliche Retro-Designs."
+    },
+    {
+      "rank": 18,
+      "name": "Diadora",
+      "detail": "Italienische Sporttradition."
+    },
+    {
+      "rank": 19,
+      "name": "Kappa Kombat",
+      "detail": "Eng anliegende Retro-Ästhetik."
+    },
+    {
+      "rank": 20,
+      "name": "Reebok",
+      "detail": "Nostalgischer Stil mit Wiedererkennungswert."
+    },
+    {
+      "rank": 21,
+      "name": "Patrick",
+      "detail": "Traditionsmarke mit klassischer Fußball-DNA."
+    },
+    {
+      "rank": 22,
+      "name": "Joma",
+      "detail": "Viele Vereins- und Teamwear-Optionen."
+    },
+    {
+      "rank": 23,
+      "name": "Saller",
+      "detail": "Praktische Teamwear für Amateurvereine."
+    },
+    {
+      "rank": 24,
+      "name": "Nike ACG",
+      "detail": "Outdoor-inspirierte Winteroptik."
+    },
+    {
+      "rank": 25,
+      "name": "adidas Originals",
+      "detail": "Retro-Details und Lifestyle-Charakter."
+    },
+    {
+      "rank": 26,
+      "name": "adidas Performance",
+      "detail": "Klassisch-sportliche Weihnachtskits."
+    },
+    {
+      "rank": 27,
+      "name": "Puma King",
+      "detail": "Traditioneller Look für ein edles Sondertrikot."
+    },
+    {
+      "rank": 28,
+      "name": "Puma Teamwear",
+      "detail": "Gute Basis für individuelle Vereinsdesigns."
+    },
+    {
+      "rank": 29,
+      "name": "Nike Total 90",
+      "detail": "Nostalgischer Fußballlook für Weihnachten."
+    },
+    {
+      "rank": 30,
+      "name": "Nike AERO-FIT",
+      "detail": "Technischer, moderner Trikotstil."
+    },
+    {
+      "rank": 31,
+      "name": "Umbro Pro Training",
+      "detail": "Klassischer Teamwear-Auftritt."
+    },
+    {
+      "rank": 32,
+      "name": "Hummel Authentic",
+      "detail": "Chevrons und klare Flächen."
+    },
+    {
+      "rank": 33,
+      "name": "Macron Hero",
+      "detail": "Individuelle Designs für Clubs."
+    },
+    {
+      "rank": 34,
+      "name": "Macron Performance",
+      "detail": "Sportliche, moderne Linienführung."
+    },
+    {
+      "rank": 35,
+      "name": "Jako Premium",
+      "detail": "Schlichte Teamwear für klare Farbkonzepte."
+    },
+    {
+      "rank": 36,
+      "name": "Jako Classico",
+      "detail": "Zeitlose Vereinsoptik."
+    },
+    {
+      "rank": 37,
+      "name": "Erima",
+      "detail": "Deutscher Teamsport-Klassiker."
+    },
+    {
+      "rank": 38,
+      "name": "Kempa",
+      "detail": "Handball-DNA, aber starke Teamwear-Optik."
+    },
+    {
+      "rank": 39,
+      "name": "Uhlsport Teamsport",
+      "detail": "Robuste, klassische Vereinsausstattung."
+    },
+    {
+      "rank": 40,
+      "name": "Meyba",
+      "detail": "Spanischer Retro-Charme."
+    },
+    {
+      "rank": 41,
+      "name": "Copa Football",
+      "detail": "Vintage-inspirierte Fußballästhetik."
+    },
+    {
+      "rank": 42,
+      "name": "Score Draw",
+      "detail": "Retro-Replikas und nostalgische Looks."
+    },
+    {
+      "rank": 43,
+      "name": "Mitre",
+      "detail": "Britische Fußballtradition."
+    },
+    {
+      "rank": 44,
+      "name": "Acerbis",
+      "detail": "Sportlicher italienischer Stil."
+    },
+    {
+      "rank": 45,
+      "name": "Kappa Banda",
+      "detail": "Markante Seitenstreifen als Geschenkband-Idee."
+    },
+    {
+      "rank": 46,
+      "name": "Diadora Heritage",
+      "detail": "Retro und Lifestyle in einem."
+    },
+    {
+      "rank": 47,
+      "name": "Le Coq Sportif",
+      "detail": "Französische Eleganz für festliche Designs."
+    },
+    {
+      "rank": 48,
+      "name": "Fila",
+      "detail": "Retro-Optik mit markanter Farbfläche."
+    },
+    {
+      "rank": 49,
+      "name": "Champion",
+      "detail": "Sportlicher Lifestyle-Stil."
+    },
+    {
+      "rank": 50,
+      "name": "Starter",
+      "detail": "Amerikanisch inspirierter Retro-Look."
+    },
+    {
+      "rank": 51,
+      "name": "Reusch",
+      "detail": "Torwart- und Teamsport-Kompetenz."
+    },
+    {
+      "rank": 52,
+      "name": "Uhlsport Goalkeeper",
+      "detail": "Ideal für ein winterliches Torwart-Sondertrikot."
+    },
+    {
+      "rank": 53,
+      "name": "Stanno",
+      "detail": "Teamwear mit klarer, praktischer Optik."
+    },
+    {
+      "rank": 54,
+      "name": "Craft",
+      "detail": "Technischer skandinavischer Stil."
+    },
+    {
+      "rank": 55,
+      "name": "Select",
+      "detail": "Schlichte Sportausstattung."
+    },
+    {
+      "rank": 56,
+      "name": "hummel Hive",
+      "detail": "Individuelle Designs mit nordischer Note."
+    },
+    {
+      "rank": 57,
+      "name": "Tiro",
+      "detail": "Fußballteamwear mit klassischer Linienführung."
+    },
+    {
+      "rank": 58,
+      "name": "Joma Teamwear",
+      "detail": "Breite Auswahl an Vereinsdesigns."
+    },
+    {
+      "rank": 59,
+      "name": "Macron Custom",
+      "detail": "Individuelle Muster und Vereinsdetails."
+    },
+    {
+      "rank": 60,
+      "name": "PENALTY",
+      "detail": "Südamerikanische Fußballtradition."
+    },
+    {
+      "rank": 61,
+      "name": "Topper",
+      "detail": "Klassischer südamerikanischer Teamsport-Look."
+    },
+    {
+      "rank": 62,
+      "name": "KELME",
+      "detail": "Markante Designs mit Retro-Charakter."
+    },
+    {
+      "rank": 63,
+      "name": "Sondico",
+      "detail": "Einfacher, traditioneller Fußballstil."
+    },
+    {
+      "rank": 64,
+      "name": "Prostar",
+      "detail": "Britische Teamwear-Tradition."
+    },
+    {
+      "rank": 65,
+      "name": "Avec Sport",
+      "detail": "Teamwear für ambitionierte Vereine."
+    },
+    {
+      "rank": 66,
+      "name": "Roly",
+      "detail": "Viele Farbvarianten und Basics."
+    },
+    {
+      "rank": 67,
+      "name": "Givova",
+      "detail": "Italienische Teamwear mit kräftigen Farben."
+    },
+    {
+      "rank": 68,
+      "name": "Zeus Sport",
+      "detail": "Vereinsausstattung mit breiter Farbpalette."
+    },
+    {
+      "rank": 69,
+      "name": "Erreà Republic",
+      "detail": "Lifestyle-orientierte Sportoptik."
+    },
+    {
+      "rank": 70,
+      "name": "JAKO International",
+      "detail": "Vereinsnah und vielseitig."
+    },
+    {
+      "rank": 71,
+      "name": "Pirma",
+      "detail": "Lateinamerikanische Fußballästhetik."
+    },
+    {
+      "rank": 72,
+      "name": "Charly",
+      "detail": "Markante mexikanische Sportdesigns."
+    },
+    {
+      "rank": 73,
+      "name": "Warrior",
+      "detail": "Auffälliger, kraftvoller Fußballstil."
+    },
+    {
+      "rank": 74,
+      "name": "Kappa Kontroll",
+      "detail": "Lifestyle- und Retro-Charakter."
+    },
+    {
+      "rank": 75,
+      "name": "hummel Core",
+      "detail": "Klare, funktionale Teamwear."
+    },
+    {
+      "rank": 76,
+      "name": "Nike Football",
+      "detail": "Moderne Performance-Optik."
+    },
+    {
+      "rank": 77,
+      "name": "adidas Teamwear",
+      "detail": "Vereinsklassiker mit vielen Optionen."
+    },
+    {
+      "rank": 78,
+      "name": "Puma Football",
+      "detail": "Dynamische Linien und starke Farben."
+    },
+    {
+      "rank": 79,
+      "name": "Umbro Pro",
+      "detail": "Traditioneller britischer Stil."
+    },
+    {
+      "rank": 80,
+      "name": "Macron Teamwear",
+      "detail": "Gut für maßgeschneiderte Weihnachtsmotive."
+    },
+    {
+      "rank": 81,
+      "name": "Joma Sport",
+      "detail": "Breite Vereinsausstattung."
+    },
+    {
+      "rank": 82,
+      "name": "Lotto Sport",
+      "detail": "Retro- und Performance-Mix."
+    },
+    {
+      "rank": 83,
+      "name": "Mizuno Football",
+      "detail": "Reduzierte, hochwertige Optik."
+    },
+    {
+      "rank": 84,
+      "name": "New Balance Teamwear",
+      "detail": "Schlicht und modern."
+    },
+    {
+      "rank": 85,
+      "name": "Kappa Sport",
+      "detail": "Markante italienische Designs."
+    },
+    {
+      "rank": 86,
+      "name": "Hummel Sport",
+      "detail": "Nordische Muster und Chevrons."
+    },
+    {
+      "rank": 87,
+      "name": "Erima Teamsport",
+      "detail": "Klassische deutsche Vereinsausstattung."
+    },
+    {
+      "rank": 88,
+      "name": "Uhlsport Sport",
+      "detail": "Traditioneller Teamsport-Auftritt."
+    },
+    {
+      "rank": 89,
+      "name": "Kelme Sport",
+      "detail": "Auffällige Muster und klare Farben."
+    },
+    {
+      "rank": 90,
+      "name": "Patrick Sport",
+      "detail": "Klassische Fußballoptik."
+    },
+    {
+      "rank": 91,
+      "name": "Legea Teamwear",
+      "detail": "Vielseitige Teamwear."
+    },
+    {
+      "rank": 92,
+      "name": "Acerbis Sport",
+      "detail": "Italienischer Performance-Look."
+    },
+    {
+      "rank": 93,
+      "name": "Givova Sport",
+      "detail": "Kräftige Farben und Teamwear-Basics."
+    },
+    {
+      "rank": 94,
+      "name": "Stanno Sport",
+      "detail": "Funktionale Vereinsausstattung."
+    },
+    {
+      "rank": 95,
+      "name": "Craft Teamwear",
+      "detail": "Skandinavisch-technischer Stil."
+    },
+    {
+      "rank": 96,
+      "name": "Select Teamwear",
+      "detail": "Schlichte, klare Designs."
+    },
+    {
+      "rank": 97,
+      "name": "Mitre Teamwear",
+      "detail": "Traditionsbewusster Fußballlook."
+    },
+    {
+      "rank": 98,
+      "name": "Copa Teamwear",
+      "detail": "Retro-Sondertrikots mit Sammlercharakter."
+    },
+    {
+      "rank": 99,
+      "name": "Le Coq Sportif Sport",
+      "detail": "Elegante französische Details."
+    },
+    {
+      "rank": 100,
+      "name": "Diadora Sport",
+      "detail": "Klassischer italienischer Fußballstil."
+    }
+  ],
+  "xmasSpecials": [
+    {
+      "rank": 1,
+      "name": "Weihnachtsmann-Kragen",
+      "detail": "Roter Kragen mit weißer Kante und kontrastierender Innenseite."
+    },
+    {
+      "rank": 2,
+      "name": "Rentiergeweih-Schultern",
+      "detail": "Feine Geweihlinien laufen von den Schultern zur Brust."
+    },
+    {
+      "rank": 3,
+      "name": "Adventskalender-Rücken",
+      "detail": "24 kleine Fenster rahmen die Rückennummer ein."
+    },
+    {
+      "rank": 4,
+      "name": "Goldene Christbaumkugel",
+      "detail": "Eine stilisierte Kugel als festliches Brustmotiv."
+    },
+    {
+      "rank": 5,
+      "name": "Schneeflocken-Bündchen",
+      "detail": "Schneeflockenband an beiden Ärmelabschlüssen."
+    },
+    {
+      "rank": 6,
+      "name": "Zuckerstangen-Kragenkante",
+      "detail": "Rot-weiße Spiralen umranden den Kragen."
+    },
+    {
+      "rank": 7,
+      "name": "Tannenbaum-Brustring",
+      "detail": "Ein Tannenbaum-Streifen ersetzt den klassischen Brustring."
+    },
+    {
+      "rank": 8,
+      "name": "Geschenkband-Seiteneinsatz",
+      "detail": "Seitliche Streifen sehen aus wie Geschenkband."
+    },
+    {
+      "rank": 9,
+      "name": "Schneekugel-Wappenrahmen",
+      "detail": "Das Vereinswappen sitzt in einer Schneekugel-Grafik."
+    },
+    {
+      "rank": 10,
+      "name": "Weihnachtsstern im Nacken",
+      "detail": "Ein kleiner Stern als Detail unter dem Kragen."
+    },
+    {
+      "rank": 11,
+      "name": "Goldene Rückennummer",
+      "detail": "Name und Nummer in festlichem Metallic-Gold."
+    },
+    {
+      "rank": 12,
+      "name": "Frost-Effekt auf der Nummer",
+      "detail": "Eiskristall-Textur auf den Rückenziffern."
+    },
+    {
+      "rank": 13,
+      "name": "Lebkuchen-Wappen",
+      "detail": "Ein Lebkuchenstern bildet die alternative Wappenform."
+    },
+    {
+      "rank": 14,
+      "name": "Mistelzweig am Saum",
+      "detail": "Ein kleiner Mistelzweig-Print am unteren Rand."
+    },
+    {
+      "rank": 15,
+      "name": "Lichterketten-Schultern",
+      "detail": "Winzige Lichtpunkte ziehen sich über die Schultern."
+    },
+    {
+      "rank": 16,
+      "name": "Schneefall-Verlauf",
+      "detail": "Schneeflocken werden vom Kragen zum Saum dichter."
+    },
+    {
+      "rank": 17,
+      "name": "Tannenbaum-Nackenlabel",
+      "detail": "Ein Tannenbaum ersetzt das übliche Nackenlabel."
+    },
+    {
+      "rank": 18,
+      "name": "Rentier-Saumkante",
+      "detail": "Eine Reihe kleiner Rentiere bildet eine Bordüre."
+    },
+    {
+      "rank": 19,
+      "name": "Glocken-Ärmelmotiv",
+      "detail": "Kleine Glocken-Icons als dezente Ärmelgrafik."
+    },
+    {
+      "rank": 20,
+      "name": "Sternenstaub-Ärmel",
+      "detail": "Feine Punkte erinnern an glitzernden Schnee."
+    },
+    {
+      "rank": 21,
+      "name": "Weihnachtsmarkt-Koordinaten",
+      "detail": "Koordinaten eines Weihnachtsmarkts innen am Saum."
+    },
+    {
+      "rank": 22,
+      "name": "Stadt-Weihnachtsmotiv",
+      "detail": "Eine festlich beleuchtete Skyline im Nacken."
+    },
+    {
+      "rank": 23,
+      "name": "Heimat-Schneeflocke",
+      "detail": "Eine eigens entworfene Schneeflocke mit lokalem Bezug."
+    },
+    {
+      "rank": 24,
+      "name": "Festtagsdatum im Kragen",
+      "detail": "Das Datum des letzten Heimspiels vor Weihnachten innen im Kragen."
+    },
+    {
+      "rank": 25,
+      "name": "Weihnachtsgruß im Saum",
+      "detail": "Ein kurzer Festtagsgruß ist innen eingedruckt."
+    },
+    {
+      "rank": 26,
+      "name": "Advents-Sonderpatch",
+      "detail": "Ein kleiner Advents-Patch auf dem Ärmel."
+    },
+    {
+      "rank": 27,
+      "name": "Nikolaus-Patch",
+      "detail": "Ein Nikolaus-Patch kennzeichnet die Dezember-Edition."
+    },
+    {
+      "rank": 28,
+      "name": "Winterspiel-Patch",
+      "detail": "Ein Patch erinnert an das Weihnachtsspiel."
+    },
+    {
+      "rank": 29,
+      "name": "Goldene Titelsterne",
+      "detail": "Vorhandene Meistersterne werden goldfarben hervorgehoben."
+    },
+    {
+      "rank": 30,
+      "name": "Schneerand-Wappen",
+      "detail": "Das Vereinswappen erhält einen feinen Schneerand."
+    },
+    {
+      "rank": 31,
+      "name": "Umgedrehte Ärmelbündchen",
+      "detail": "Die Innenseite der Bündchen zeigt die zweite Trikotfarbe."
+    },
+    {
+      "rank": 32,
+      "name": "Zweifarbiger Kragen",
+      "detail": "Kragen innen und außen in unterschiedlichen Farben."
+    },
+    {
+      "rank": 33,
+      "name": "Asymmetrischer Festtagsärmel",
+      "detail": "Ein Ärmel gemustert, der andere schlicht."
+    },
+    {
+      "rank": 34,
+      "name": "Unterschiedliche Manschetten",
+      "detail": "Die Ärmelenden sind bewusst verschieden gestaltet."
+    },
+    {
+      "rank": 35,
+      "name": "Versteckte Schneeflocke",
+      "detail": "Eine Schneeflocke ist im Muster versteckt."
+    },
+    {
+      "rank": 36,
+      "name": "Versteckte Vereinsinitialen",
+      "detail": "Clubinitialen sind unauffällig im Muster integriert."
+    },
+    {
+      "rank": 37,
+      "name": "Sternen-Rückennummer",
+      "detail": "Kleine Sterne füllen die Ziffern aus."
+    },
+    {
+      "rank": 38,
+      "name": "Festliche Namensschrift",
+      "detail": "Spielernamen in eigens gestalteter Weihnachts-Typografie."
+    },
+    {
+      "rank": 39,
+      "name": "Spezielle Kapitänsbinde",
+      "detail": "Passende Binde mit Stern- und Schneemotiv."
+    },
+    {
+      "rank": 40,
+      "name": "Nordlicht-Torwarttrikot",
+      "detail": "Zweifarbiger Polarlicht-Verlauf für den Keeper."
+    },
+    {
+      "rank": 41,
+      "name": "Schneeflocken-Torwartnummer",
+      "detail": "Keeper-Nummern mit Eiskristall-Details."
+    },
+    {
+      "rank": 42,
+      "name": "Tannenbaum-Torwartmuster",
+      "detail": "Ein geometrischer Tannenwald als Keeper-Print."
+    },
+    {
+      "rank": 43,
+      "name": "Goldener Torwartkragen",
+      "detail": "Ein goldener Kragen setzt einen festlichen Akzent."
+    },
+    {
+      "rank": 44,
+      "name": "Mini-Geschenk auf der Brust",
+      "detail": "Ein kleines Geschenk-Icon gegenüber dem Wappen."
+    },
+    {
+      "rank": 45,
+      "name": "Schleifenmotiv am Rücken",
+      "detail": "Eine abstrakte Schleife rahmt die Rückennummer."
+    },
+    {
+      "rank": 46,
+      "name": "Geschenkpapier-Ärmel",
+      "detail": "Ein feines Geschenkpapier-Raster auf den Ärmeln."
+    },
+    {
+      "rank": 47,
+      "name": "Schneeflocken-Schulterstreifen",
+      "detail": "Schulterstreifen aus kleinen Schneekristallen."
+    },
+    {
+      "rank": 48,
+      "name": "Lametta-Seitennähte",
+      "detail": "Schmale glänzende Linien entlang der Seitennähte."
+    },
+    {
+      "rank": 49,
+      "name": "Christbaumkugel-Knöpfe",
+      "detail": "Polokragen-Knöpfe erinnern an Christbaumkugeln."
+    },
+    {
+      "rank": 50,
+      "name": "Lebkuchen-Krageninnenseite",
+      "detail": "Die Krageninnenseite zeigt ein Lebkuchenmuster."
+    },
+    {
+      "rank": 51,
+      "name": "Zimtstern-Nackenprint",
+      "detail": "Ein kleiner Zimtstern sitzt mittig im Nacken."
+    },
+    {
+      "rank": 52,
+      "name": "Winterwald-Saum",
+      "detail": "Am unteren Rand verläuft eine Tannenwald-Silhouette."
+    },
+    {
+      "rank": 53,
+      "name": "Schneekristall-Brusttextur",
+      "detail": "Dezente, eingewebte Kristallstruktur im Stoff."
+    },
+    {
+      "rank": 54,
+      "name": "Samt-Optik im Wappen",
+      "detail": "Das Wappen erhält eine samtig wirkende Oberfläche."
+    },
+    {
+      "rank": 55,
+      "name": "Metallic-Kragenkante",
+      "detail": "Eine feine Metallic-Linie fasst den Kragen ein."
+    },
+    {
+      "rank": 56,
+      "name": "Perlglanz-Details",
+      "detail": "Einige Musterteile schimmern wie frischer Schnee."
+    },
+    {
+      "rank": 57,
+      "name": "Reflektierende Schneeflocken",
+      "detail": "Kleine reflektierende Flocken setzen Akzente."
+    },
+    {
+      "rank": 58,
+      "name": "Ton-in-Ton-Tannen",
+      "detail": "Tannen sind nur bei bestimmtem Lichteinfall sichtbar."
+    },
+    {
+      "rank": 59,
+      "name": "Wendebündchen",
+      "detail": "Die Ärmelbündchen zeigen innen und außen verschiedene Farben."
+    },
+    {
+      "rank": 60,
+      "name": "Christmas-Edition-Etikett",
+      "detail": "Ein gewebtes Etikett kennzeichnet die Sonderedition."
+    },
+    {
+      "rank": 61,
+      "name": "Nummerierte Sammleredition",
+      "detail": "Jedes Trikot erhält eine individuelle Editionsnummer."
+    },
+    {
+      "rank": 62,
+      "name": "Jahreszahl im Nacken",
+      "detail": "Das Jahr der Weihnachtsedition steht unter dem Kragen."
+    },
+    {
+      "rank": 63,
+      "name": "Gründungsjahr-Ornament",
+      "detail": "Das Vereinsgründungsjahr wird in ein Ornament integriert."
+    },
+    {
+      "rank": 64,
+      "name": "Fanclub-Weihnachtsstern",
+      "detail": "Ein Sternmotiv greift ein Symbol der Fanszene auf."
+    },
+    {
+      "rank": 65,
+      "name": "Stadion-Dachlinie",
+      "detail": "Die Stadion-Silhouette erscheint als feine Nacken-Grafik."
+    },
+    {
+      "rank": 66,
+      "name": "Stadion-Koordinaten",
+      "detail": "Die Koordinaten des Heimstadions stehen innen am Saum."
+    },
+    {
+      "rank": 67,
+      "name": "Heimkurven-Spruch",
+      "detail": "Ein kurzer Fan-Spruch wird innen eingedruckt."
+    },
+    {
+      "rank": 68,
+      "name": "Wappen-Schneeflocken",
+      "detail": "Elemente des Vereinswappens werden zu Schneeflocken."
+    },
+    {
+      "rank": 69,
+      "name": "Wappen als Christbaumspitze",
+      "detail": "Das Wappen bildet die Spitze einer Tannenbaum-Grafik."
+    },
+    {
+      "rank": 70,
+      "name": "Sternförmiger Brustbereich",
+      "detail": "Zwei Farbflächen bilden abstrakt einen großen Stern."
+    },
+    {
+      "rank": 71,
+      "name": "Diagonales Geschenkband",
+      "detail": "Ein breites Band läuft diagonal über die Vorderseite."
+    },
+    {
+      "rank": 72,
+      "name": "Doppelte Festtagsstreifen",
+      "detail": "Zwei feine Linien rahmen den Oberkörper."
+    },
+    {
+      "rank": 73,
+      "name": "Schneekristall-Seitenpanel",
+      "detail": "Kristallmuster nur auf den Seitenflächen."
+    },
+    {
+      "rank": 74,
+      "name": "Tannenwald-Rückenpanel",
+      "detail": "Ein Ton-in-Ton-Waldmotiv auf dem Rücken."
+    },
+    {
+      "rank": 75,
+      "name": "Nordlicht-Kragen",
+      "detail": "Die Krageninnenseite zeigt ein stilisiertes Nordlicht."
+    },
+    {
+      "rank": 76,
+      "name": "Polarstern auf der Brust",
+      "detail": "Ein einzelner Polarstern als zentrales Detail."
+    },
+    {
+      "rank": 77,
+      "name": "Sternbild der Vereinsstadt",
+      "detail": "Sterne verbinden sich zu einer abstrahierten Stadtsilhouette."
+    },
+    {
+      "rank": 78,
+      "name": "Schneeflocken-Nummernschatten",
+      "detail": "Ein Kristall-Schatten liegt hinter den Rückennummern."
+    },
+    {
+      "rank": 79,
+      "name": "Weihnachtsstern-Ärmelpatch",
+      "detail": "Ein Sternblüten-Patch auf einem Ärmel."
+    },
+    {
+      "rank": 80,
+      "name": "Tannenzweig-Brustlinie",
+      "detail": "Ein stilisierter Tannenzweig ersetzt eine Brustlinie."
+    },
+    {
+      "rank": 81,
+      "name": "Rentier-Spuren am Saum",
+      "detail": "Kleine Hufspuren laufen rund um den Saum."
+    },
+    {
+      "rank": 82,
+      "name": "Schneemann-Mini-Icon",
+      "detail": "Ein kleines Schneemann-Symbol nahe dem Etikett."
+    },
+    {
+      "rank": 83,
+      "name": "Nussknacker-Detail",
+      "detail": "Eine minimalistische Nussknacker-Silhouette im Nacken."
+    },
+    {
+      "rank": 84,
+      "name": "Krippenstern-Detail",
+      "detail": "Ein einzelner Stern als traditionelles Weihnachtsmotiv."
+    },
+    {
+      "rank": 85,
+      "name": "Kerzenlicht-Farbverlauf",
+      "detail": "Ein warmer, zweifarbiger Verlauf wie Kerzenlicht."
+    },
+    {
+      "rank": 86,
+      "name": "Eiszapfen-Kragenkante",
+      "detail": "Die Kragenkante erhält eine gezackte Eiszapfenform."
+    },
+    {
+      "rank": 87,
+      "name": "Schneewellen am Ärmel",
+      "detail": "Wellenlinien erinnern an verwehten Schnee."
+    },
+    {
+      "rank": 88,
+      "name": "Tartan-Weihnachtsdetail",
+      "detail": "Ein kleines Karofeld als Akzent am Ärmel oder Saum."
+    },
+    {
+      "rank": 89,
+      "name": "Fair-Isle-Bündchen",
+      "detail": "Ein nordisches Strickmotiv schmückt die Ärmelenden."
+    },
+    {
+      "rank": 90,
+      "name": "Pullover-Strickoptik",
+      "detail": "Ein zweifarbiges Strickmuster als Druck oder Jacquard."
+    },
+    {
+      "rank": 91,
+      "name": "Geschenkanhänger-Label",
+      "detail": "Das Innenlabel ist wie ein Geschenkanhänger gestaltet."
+    },
+    {
+      "rank": 92,
+      "name": "Schleifen-Logo-Detail",
+      "detail": "Eine kleine Schleife als zusätzliches Symbol neben dem Wappen."
+    },
+    {
+      "rank": 93,
+      "name": "Festliche Ärmelnummer",
+      "detail": "Eine kleine Nummer oder Jahreszahl auf dem Ärmel."
+    },
+    {
+      "rank": 94,
+      "name": "Stern am Rückenkragen",
+      "detail": "Ein Sternmotiv sitzt direkt unter dem hinteren Kragen."
+    },
+    {
+      "rank": 95,
+      "name": "Schneeweiße Seitennaht",
+      "detail": "Eine helle Naht setzt einen klaren Winterakzent."
+    },
+    {
+      "rank": 96,
+      "name": "Goldene Saumlinie",
+      "detail": "Eine feine Goldlinie fasst den unteren Saum ein."
+    },
+    {
+      "rank": 97,
+      "name": "Sternen-Nackenband",
+      "detail": "Das Nackenband zeigt ein wiederholtes Sternmotiv."
+    },
+    {
+      "rank": 98,
+      "name": "Zwei-Farben-Konfetti",
+      "detail": "Kleine Sterne und Punkte wie festliches Konfetti."
+    },
+    {
+      "rank": 99,
+      "name": "Frostige Taschen-Illusion",
+      "detail": "Eine aufgedruckte Kontur wirkt wie eine kleine Wintertasche."
+    },
+    {
+      "rank": 100,
+      "name": "WEIHNACHTLICHE TRIKOT-SPECIALS                                                               4"
+    }
   ]
 }

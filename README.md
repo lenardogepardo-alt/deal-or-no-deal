@@ -1,6 +1,17 @@
-# Deal Or No Deal – Football Kit Showdown
+# Deal Or No Deal – Football Edition
 
-Eine responsive 1-vs-1-Web-App. Der Classic-Modus ist spielbar; weitere Modi sind auf der Startseite als Coming soon vorbereitet.
+Eine responsive 1-vs-1-Web-App mit mehreren Fußball-Design-Duellen. Alle Spielmodi verwenden geheime Koffer, abwechselnde Spielerzüge, kopierbare Bild-Prompts und eine gegenseitige Bewertung.
+
+## Enthaltene Spielmodi
+
+- **Classic:** 5 Runden (Farben, Muster, Verein, Sponsor, Ausstatter); vor dem Start wählbar: 4 oder 5 gemeinsame Koffer pro Runde; 1 No Deal pro Spieler.
+- **Wappen Mode:** 5 Runden (Form, Farben, Muster, Symbol, Stadt), danach eigener Vereinsname je Spieler; 4 gemeinsame Koffer und 1 No Deal pro Spieler.
+- **Ugly Kit Showdown:** 6 Runden mit Anti-Trikot-Ideen (Farben, Muster, Verein, Sponsor, Ausstatter, Special); 4 gemeinsame Koffer und 2 No Deals pro Spieler.
+- **Christmas Edition:** 6 Runden (Farben, Muster, Sponsor, Verein, Ausstatter, Christmas Special); 4 gemeinsame Koffer und 2 No Deals pro Spieler. Home Screen und Spielansicht erhalten ein festliches Design.
+- **Football Boot Showdown:** 5 Runden (Farben, Muster, Ausrüster, Schnürsenkel, Sohlen & Stollen).
+- **Mannschaftsbus Showdown:** 5 Runden (Farben, Design, Verein, Hauptsponsor, Automarke).
+
+Ranking Mode, Sudden Death, Draft Mode und Chaos Mode bleiben als Coming Soon sichtbar.
 
 ## Lokal testen
 
@@ -14,10 +25,9 @@ Dann `http://localhost:8000` öffnen.
 
 ## GitHub Pages veröffentlichen
 
-1. Ein neues GitHub-Repository anlegen, z. B. `deal-or-no-deal`.
-2. Den Inhalt dieses Ordners in das Repository hochladen (index.html muss im Hauptverzeichnis liegen).
-3. Unter **Settings → Pages** als Quelle `Deploy from a branch` und den Branch `main` / Ordner `/ (root)` auswählen.
-4. Speichern. GitHub zeigt danach die öffentliche Website-Adresse an.
+1. Den Inhalt dieses Ordners in das Repository hochladen (index.html muss im Hauptverzeichnis liegen).
+2. Unter **Settings → Pages** als Quelle `Deploy from a branch` und den Branch `main` / Ordner `/ (root)` auswählen.
+3. Speichern. GitHub zeigt danach die öffentliche Website-Adresse an.
 
 ## Gemeinsame Bestenliste über Supabase aktivieren
 
@@ -30,19 +40,8 @@ Für eine gemeinsame Bestenliste über alle Besucher/Geräte:
 3. In `config.js` `SUPABASE_URL` und `SUPABASE_ANON_KEY` eintragen. Nur den öffentlichen anon/publishable key verwenden, niemals `service_role`.
 4. Alle Dateien erneut zu GitHub hochladen.
 
-Die Tabelle ist öffentlich lesbar und erlaubt Einträge. Es gibt keine öffentlichen Änderungs- oder Löschrechte. Da es keine Anmeldung gibt, können Besucher allerdings unter frei gewählten Nicknames Einträge hinzufügen. Den Link deshalb nur im gewünschten Freundeskreis teilen und keine persönlichen Daten als Nicknames verwenden.
-
-## Spielregeln im Classic-Modus
-
-- 5 Runden: Farben, Muster, Verein, Sponsor, Ausstatter.
-- 4 Koffer pro Runde; 4 unterschiedliche Einträge werden zufällig aus der jeweiligen Kategorie gezogen. Farben, Muster, Vereine und Sponsoren haben je 100 Einträge; die Ausstatterliste enthält zunächst 18 Marken.
-- Alle Einträge innerhalb ihrer Kategorie haben die gleiche Ziehungswahrscheinlichkeit.
-- Beide Spieler teilen sich die vier Koffer und spielen nacheinander.
-- Pro Spieler ist ein No Deal für das gesamte Match verfügbar. Nach No Deal muss ein zweiter Koffer geöffnet und behalten werden.
-- Der Startspieler wechselt zwischen den Runden.
-- Am Ende bewertet jeder das Trikot des anderen von 1 bis 10. Bei gleicher Bewertung gibt es ein Unentschieden.
-- Zu jedem Trikot wird ein kopierbarer Bild-Prompt erstellt.
+Die Tabelle ist öffentlich lesbar und erlaubt Einträge. Da es keine Anmeldung gibt, können Besucher unter frei gewählten Nicknames Einträge hinzufügen. Keine persönlichen Daten als Nicknames verwenden.
 
 ## Daten
 
-`data/catalog.json` enthält die vier vom Nutzer bereitgestellten 100er-Listen und eine vorgeschlagene Liste mit 18 Ausstattern. Die Rangpositionen werden im Classic-Modus nicht für die Ziehung verwendet.
+`data/catalog.json` enthält die ursprünglichen Listen für Classic und Wappen Mode sowie die 500er-Ideensammlungen für Ugly Kit, Christmas Edition, Football Boot Showdown und Mannschaftsbus Showdown. Die PDF-Ideen werden pro Runde zufällig als Kofferauswahl verwendet; innerhalb einer Kategorie haben die Einträge dieselbe Ziehungswahrscheinlichkeit.
