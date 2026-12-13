@@ -402,7 +402,7 @@ body.christmas-active .primary-action{background:linear-gradient(110deg,#9c292d,
 .auction-status{margin:18px auto;text-align:center;font-size:18px}
 .team-budget-row{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;color:var(--muted)}
 .team-budget-row b{color:var(--green);margin-left:5px}
-.team-cases .case{min-height:140px}
+.team-cases .case{min-height:140px}.team-cases .case.case-taken{opacity:.42;border-style:dashed;background:linear-gradient(155deg,#202a22,#111813)}.team-cases .case.case-taken .case-caption{color:#8b9a8d}
 @media(max-width:760px){.team-offers{grid-template-columns:repeat(2,minmax(0,1fr))}.team-offer{min-height:135px}.team-two-columns{grid-template-columns:1fr}.team-position-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Player Picks mit Trios */
