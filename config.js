@@ -1,7 +1,5 @@
-/* Optional: Supabase für eine gemeinsame, geräteübergreifende Bestenliste.
-   Projekt-URL und anon/public key im Supabase-Dashboard eintragen.
-   Niemals einen service_role key in diese Datei schreiben. */
+/* Supabase-Konfiguration: nur öffentliche Publishable/anon Keys verwenden. */
 window.DND_CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: ""
+  SUPABASE_URL: "https://npgevtusjxgpzypiudkc.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_f1h_jJ47hRuEUiPOA5LIjw_w6R-4WSu"
 };
