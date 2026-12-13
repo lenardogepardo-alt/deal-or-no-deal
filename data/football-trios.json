@@ -1,0 +1,1511 @@
+{
+  "source": "fussball_trios_ranking_300.pdf",
+  "categories": {
+    "defensive": [
+      {
+        "rank": 1,
+        "name": "Buffon – Bonucci – Chiellini",
+        "points": 100
+      },
+      {
+        "rank": 2,
+        "name": "Neuer – Boateng – Hummels",
+        "points": 99
+      },
+      {
+        "rank": 3,
+        "name": "Casillas – Ramos – Pepe",
+        "points": 98
+      },
+      {
+        "rank": 4,
+        "name": "Van der Sar – Ferdinand – Vidic",
+        "points": 97
+      },
+      {
+        "rank": 5,
+        "name": "Cech – Terry – Carvalho",
+        "points": 96
+      },
+      {
+        "rank": 6,
+        "name": "Alisson – Van Dijk – Matip",
+        "points": 95
+      },
+      {
+        "rank": 7,
+        "name": "Oblak – Godin – Gimenez",
+        "points": 94
+      },
+      {
+        "rank": 8,
+        "name": "Courtois – Varane – Ramos",
+        "points": 93
+      },
+      {
+        "rank": 9,
+        "name": "Dida – Nesta – Maldini",
+        "points": 92
+      },
+      {
+        "rank": 10,
+        "name": "Julio Cesar – Lucio – Samuel",
+        "points": 91
+      },
+      {
+        "rank": 11,
+        "name": "Valdes – Puyol – Pique",
+        "points": 90
+      },
+      {
+        "rank": 12,
+        "name": "Ter Stegen – Pique – Mascherano",
+        "points": 89
+      },
+      {
+        "rank": 13,
+        "name": "Ederson – Dias – Stones",
+        "points": 88
+      },
+      {
+        "rank": 14,
+        "name": "Lloris – Vertonghen – Alderweireld",
+        "points": 87
+      },
+      {
+        "rank": 15,
+        "name": "Kahn – Lucio – Lizarazu",
+        "points": 86
+      },
+      {
+        "rank": 16,
+        "name": "Lehmann – Campbell – Toure",
+        "points": 85
+      },
+      {
+        "rank": 17,
+        "name": "Schmeichel – Stam – Johnsen",
+        "points": 84
+      },
+      {
+        "rank": 18,
+        "name": "Seaman – Adams – Keown",
+        "points": 83
+      },
+      {
+        "rank": 19,
+        "name": "Barthez – Desailly – Blanc",
+        "points": 82
+      },
+      {
+        "rank": 20,
+        "name": "Zoff – Scirea – Gentile",
+        "points": 81
+      },
+      {
+        "rank": 21,
+        "name": "Buffon – Cannavaro – Thuram",
+        "points": 80
+      },
+      {
+        "rank": 22,
+        "name": "Donnarumma – Bonucci – Romagnoli",
+        "points": 79
+      },
+      {
+        "rank": 23,
+        "name": "Handanovic – Skriniar – De Vrij",
+        "points": 78
+      },
+      {
+        "rank": 24,
+        "name": "Maignan – Tomori – Kalulu",
+        "points": 77
+      },
+      {
+        "rank": 25,
+        "name": "Sommer – Akanji – Schar",
+        "points": 76
+      },
+      {
+        "rank": 26,
+        "name": "Kobel – Hummels – Schlotterbeck",
+        "points": 75
+      },
+      {
+        "rank": 27,
+        "name": "Neuer – Lahm – Alaba",
+        "points": 74
+      },
+      {
+        "rank": 28,
+        "name": "Neuer – Boateng – Alaba",
+        "points": 73
+      },
+      {
+        "rank": 29,
+        "name": "Kahn – Lucio – Demichelis",
+        "points": 72
+      },
+      {
+        "rank": 30,
+        "name": "Casillas – Hierro – Helguera",
+        "points": 71
+      },
+      {
+        "rank": 31,
+        "name": "Casillas – Ramos – Varane",
+        "points": 70
+      },
+      {
+        "rank": 32,
+        "name": "Courtois – Militao – Alaba",
+        "points": 69
+      },
+      {
+        "rank": 33,
+        "name": "Navas – Ramos – Pepe",
+        "points": 68
+      },
+      {
+        "rank": 34,
+        "name": "Bravo – Kompany – Otamendi",
+        "points": 67
+      },
+      {
+        "rank": 35,
+        "name": "Ederson – Kompany – Laporte",
+        "points": 66
+      },
+      {
+        "rank": 36,
+        "name": "Hart – Kompany – Zabaleta",
+        "points": 65
+      },
+      {
+        "rank": 37,
+        "name": "De Gea – Ferdinand – Vidic",
+        "points": 64
+      },
+      {
+        "rank": 38,
+        "name": "Van der Sar – Evra – Ferdinand",
+        "points": 63
+      },
+      {
+        "rank": 39,
+        "name": "Alisson – Robertson – Van Dijk",
+        "points": 62
+      },
+      {
+        "rank": 40,
+        "name": "Alisson – Konate – Van Dijk",
+        "points": 61
+      },
+      {
+        "rank": 41,
+        "name": "Reina – Carragher – Agger",
+        "points": 60
+      },
+      {
+        "rank": 42,
+        "name": "Dudek – Hyypia – Carragher",
+        "points": 59
+      },
+      {
+        "rank": 43,
+        "name": "Cech – Ivanovic – Terry",
+        "points": 58
+      },
+      {
+        "rank": 44,
+        "name": "Cech – Azpilicueta – Cahill",
+        "points": 57
+      },
+      {
+        "rank": 45,
+        "name": "Courtois – Godin – Miranda",
+        "points": 56
+      },
+      {
+        "rank": 46,
+        "name": "Oblak – Savic – Godin",
+        "points": 55
+      },
+      {
+        "rank": 47,
+        "name": "Ter Stegen – Araujo – Kounde",
+        "points": 54
+      },
+      {
+        "rank": 48,
+        "name": "Valdes – Abidal – Puyol",
+        "points": 53
+      },
+      {
+        "rank": 49,
+        "name": "Bravo – Pique – Mascherano",
+        "points": 52
+      },
+      {
+        "rank": 50,
+        "name": "Casillas – Marcelo – Ramos",
+        "points": 51
+      },
+      {
+        "rank": 51,
+        "name": "Buffon – Barzagli – Bonucci",
+        "points": 50
+      },
+      {
+        "rank": 52,
+        "name": "Buffon – Chiellini – Barzagli",
+        "points": 49
+      },
+      {
+        "rank": 53,
+        "name": "Dida – Cafu – Nesta",
+        "points": 48
+      },
+      {
+        "rank": 54,
+        "name": "Julio Cesar – Maicon – Lucio",
+        "points": 47
+      },
+      {
+        "rank": 55,
+        "name": "Toldo – Cordoba – Materazzi",
+        "points": 46
+      },
+      {
+        "rank": 56,
+        "name": "Van der Sar – Vidic – Evra",
+        "points": 45
+      },
+      {
+        "rank": 57,
+        "name": "Schmeichel – Bruce – Pallister",
+        "points": 44
+      },
+      {
+        "rank": 58,
+        "name": "Seaman – Dixon – Adams",
+        "points": 43
+      },
+      {
+        "rank": 59,
+        "name": "Friedel – Hyypia – Carragher",
+        "points": 42
+      },
+      {
+        "rank": 60,
+        "name": "Lloris – Romero – Van de Ven",
+        "points": 41
+      },
+      {
+        "rank": 61,
+        "name": "Ederson – Akanji – Dias",
+        "points": 40
+      },
+      {
+        "rank": 62,
+        "name": "Raya – Saliba – Gabriel",
+        "points": 39
+      },
+      {
+        "rank": 63,
+        "name": "Martinez – Romero – Otamendi",
+        "points": 38
+      },
+      {
+        "rank": 64,
+        "name": "Emiliano Martinez – Lisandro Martinez – Romero",
+        "points": 37
+      },
+      {
+        "rank": 65,
+        "name": "Courtois – Rudiger – Militao",
+        "points": 36
+      },
+      {
+        "rank": 66,
+        "name": "Neuer – Boateng – Lahm",
+        "points": 35
+      },
+      {
+        "rank": 67,
+        "name": "Neuer – Hummels – Lahm",
+        "points": 34
+      },
+      {
+        "rank": 68,
+        "name": "Kahn – Linke – Kuffour",
+        "points": 33
+      },
+      {
+        "rank": 69,
+        "name": "Weidenfeller – Hummels – Subotic",
+        "points": 32
+      },
+      {
+        "rank": 70,
+        "name": "Sommer – Ginter – Elvedi",
+        "points": 31
+      },
+      {
+        "rank": 71,
+        "name": "Kobel – Akanji – Hummels",
+        "points": 30
+      },
+      {
+        "rank": 72,
+        "name": "Ter Stegen – Pique – Puyol",
+        "points": 29
+      },
+      {
+        "rank": 73,
+        "name": "Casillas – Puyol – Pique",
+        "points": 28
+      },
+      {
+        "rank": 74,
+        "name": "Navas – Ramos – Varane",
+        "points": 27
+      },
+      {
+        "rank": 75,
+        "name": "Keylor Navas – Marquinhos – Thiago Silva",
+        "points": 26
+      },
+      {
+        "rank": 76,
+        "name": "Donnarumma – Marquinhos – Kimpembe",
+        "points": 25
+      },
+      {
+        "rank": 77,
+        "name": "Buffon – Thiago Silva – Alex",
+        "points": 24
+      },
+      {
+        "rank": 78,
+        "name": "Alisson – Thiago Silva – David Luiz",
+        "points": 23
+      },
+      {
+        "rank": 79,
+        "name": "Cech – Terry – Ivanovic",
+        "points": 22
+      },
+      {
+        "rank": 80,
+        "name": "Van der Sar – Stam – Silvestre",
+        "points": 21
+      },
+      {
+        "rank": 81,
+        "name": "Given – Terry – Carvalho",
+        "points": 20
+      },
+      {
+        "rank": 82,
+        "name": "Howard – Jagielka – Distin",
+        "points": 19
+      },
+      {
+        "rank": 83,
+        "name": "Lloris – Vertonghen – King",
+        "points": 18
+      },
+      {
+        "rank": 84,
+        "name": "Schmeichel – Van Dijk – Lovren",
+        "points": 17
+      },
+      {
+        "rank": 85,
+        "name": "Ederson – Dias – Akanji",
+        "points": 16
+      },
+      {
+        "rank": 86,
+        "name": "Neuer – Upamecano – De Ligt",
+        "points": 15
+      },
+      {
+        "rank": 87,
+        "name": "Sommer – De Ligt – Bonucci",
+        "points": 14
+      },
+      {
+        "rank": 88,
+        "name": "Handanovic – Miranda – Skriniar",
+        "points": 13
+      },
+      {
+        "rank": 89,
+        "name": "Dida – Maldini – Nesta",
+        "points": 12
+      },
+      {
+        "rank": 90,
+        "name": "Peruzzi – Cannavaro – Ferrara",
+        "points": 11
+      },
+      {
+        "rank": 91,
+        "name": "Toldo – Nesta – Maldini",
+        "points": 10
+      },
+      {
+        "rank": 92,
+        "name": "Casillas – Pepe – Carvalho",
+        "points": 9
+      },
+      {
+        "rank": 93,
+        "name": "Oblak – Godin – Miranda",
+        "points": 8
+      },
+      {
+        "rank": 94,
+        "name": "Courtois – Terry – Cahill",
+        "points": 7
+      },
+      {
+        "rank": 95,
+        "name": "Alisson – Van Dijk – Gomez",
+        "points": 6
+      },
+      {
+        "rank": 96,
+        "name": "Neuer – Alaba – Boateng (Bayern)",
+        "points": 5
+      },
+      {
+        "rank": 97,
+        "name": "Kahn – Sagnol – Lucio (Bayern)",
+        "points": 4
+      },
+      {
+        "rank": 98,
+        "name": "Casillas – Roberto Carlos – Hierro (Real Madrid)",
+        "points": 3
+      },
+      {
+        "rank": 99,
+        "name": "Van der Sar – Ferdinand – Brown (Manchester United)",
+        "points": 2
+      },
+      {
+        "rank": 100,
+        "name": "Alisson – Alexander-Arnold – Van Dijk (Liverpool)",
+        "points": 1
+      }
+    ],
+    "midfield": [
+      {
+        "rank": 1,
+        "name": "Modric – Kroos – Casemiro",
+        "points": 100
+      },
+      {
+        "rank": 2,
+        "name": "Xavi – Iniesta – Busquets",
+        "points": 99
+      },
+      {
+        "rank": 3,
+        "name": "Pirlo – Gattuso – Seedorf",
+        "points": 98
+      },
+      {
+        "rank": 4,
+        "name": "Scholes – Keane – Beckham",
+        "points": 97
+      },
+      {
+        "rank": 5,
+        "name": "Gerrard – Alonso – Mascherano",
+        "points": 96
+      },
+      {
+        "rank": 6,
+        "name": "De Bruyne – Silva – Fernandinho",
+        "points": 95
+      },
+      {
+        "rank": 7,
+        "name": "Busquets – Xavi – Iniesta",
+        "points": 94
+      },
+      {
+        "rank": 8,
+        "name": "Zidane – Makelele – Vieira",
+        "points": 93
+      },
+      {
+        "rank": 9,
+        "name": "Kaka – Pirlo – Gattuso",
+        "points": 92
+      },
+      {
+        "rank": 10,
+        "name": "Lampard – Essien – Ballack",
+        "points": 91
+      },
+      {
+        "rank": 11,
+        "name": "Fabregas – Xavi – Iniesta",
+        "points": 90
+      },
+      {
+        "rank": 12,
+        "name": "Modric – Kroos – Valverde",
+        "points": 89
+      },
+      {
+        "rank": 13,
+        "name": "Kroos – Casemiro – Modric",
+        "points": 88
+      },
+      {
+        "rank": 14,
+        "name": "Yaya Toure – David Silva – Fernandinho",
+        "points": 87
+      },
+      {
+        "rank": 15,
+        "name": "Rodri – De Bruyne – Gundogan",
+        "points": 86
+      },
+      {
+        "rank": 16,
+        "name": "Rodri – Bernardo Silva – De Bruyne",
+        "points": 85
+      },
+      {
+        "rank": 17,
+        "name": "Kante – Jorginho – Kovacic",
+        "points": 84
+      },
+      {
+        "rank": 18,
+        "name": "Kante – Fabregas – Matic",
+        "points": 83
+      },
+      {
+        "rank": 19,
+        "name": "Makelele – Lampard – Essien",
+        "points": 82
+      },
+      {
+        "rank": 20,
+        "name": "Vieira – Gilberto Silva – Pires",
+        "points": 81
+      },
+      {
+        "rank": 21,
+        "name": "Petit – Vieira – Ljungberg",
+        "points": 80
+      },
+      {
+        "rank": 22,
+        "name": "Keane – Scholes – Giggs",
+        "points": 79
+      },
+      {
+        "rank": 23,
+        "name": "Carrick – Scholes – Fletcher",
+        "points": 78
+      },
+      {
+        "rank": 24,
+        "name": "Scholes – Giggs – Beckham",
+        "points": 77
+      },
+      {
+        "rank": 25,
+        "name": "Gerrard – Alonso – Sissoko",
+        "points": 76
+      },
+      {
+        "rank": 26,
+        "name": "Alonso – Mascherano – Gerrard",
+        "points": 75
+      },
+      {
+        "rank": 27,
+        "name": "Fabinho – Henderson – Wijnaldum",
+        "points": 74
+      },
+      {
+        "rank": 28,
+        "name": "Fabinho – Thiago – Henderson",
+        "points": 73
+      },
+      {
+        "rank": 29,
+        "name": "Henderson – Milner – Wijnaldum",
+        "points": 72
+      },
+      {
+        "rank": 30,
+        "name": "Xabi Alonso – Schweinsteiger – Kroos",
+        "points": 71
+      },
+      {
+        "rank": 31,
+        "name": "Schweinsteiger – Lahm – Kroos",
+        "points": 70
+      },
+      {
+        "rank": 32,
+        "name": "Kimmich – Goretzka – Thiago",
+        "points": 69
+      },
+      {
+        "rank": 33,
+        "name": "Kimmich – Goretzka – Müller",
+        "points": 68
+      },
+      {
+        "rank": 34,
+        "name": "Kroos – Modric – Isco",
+        "points": 67
+      },
+      {
+        "rank": 35,
+        "name": "Casemiro – Valverde – Modric",
+        "points": 66
+      },
+      {
+        "rank": 36,
+        "name": "Kroos – Modric – James Rodriguez",
+        "points": 65
+      },
+      {
+        "rank": 37,
+        "name": "Zidane – Makelele – Beckham",
+        "points": 64
+      },
+      {
+        "rank": 38,
+        "name": "Seedorf – Pirlo – Gattuso",
+        "points": 63
+      },
+      {
+        "rank": 39,
+        "name": "Pirlo – Vidal – Marchisio",
+        "points": 62
+      },
+      {
+        "rank": 40,
+        "name": "Pirlo – Pogba – Vidal",
+        "points": 61
+      },
+      {
+        "rank": 41,
+        "name": "Marchisio – Vidal – Pogba",
+        "points": 60
+      },
+      {
+        "rank": 42,
+        "name": "Busquets – Rakitic – Iniesta",
+        "points": 59
+      },
+      {
+        "rank": 43,
+        "name": "Busquets – Xavi – Rakitic",
+        "points": 58
+      },
+      {
+        "rank": 44,
+        "name": "Xavi – Iniesta – Fabregas",
+        "points": 57
+      },
+      {
+        "rank": 45,
+        "name": "Yaya Toure – Xavi – Iniesta",
+        "points": 56
+      },
+      {
+        "rank": 46,
+        "name": "Rakitic – Modric – Kovacic",
+        "points": 55
+      },
+      {
+        "rank": 47,
+        "name": "Modric – Rakitic – Brozovic",
+        "points": 54
+      },
+      {
+        "rank": 48,
+        "name": "Brozovic – Barella – Calhanoglu",
+        "points": 53
+      },
+      {
+        "rank": 49,
+        "name": "Barella – Brozovic – Mkhitaryan",
+        "points": 52
+      },
+      {
+        "rank": 50,
+        "name": "Kante – Pogba – Matuidi",
+        "points": 51
+      },
+      {
+        "rank": 51,
+        "name": "Pogba – Marchisio – Vidal",
+        "points": 50
+      },
+      {
+        "rank": 52,
+        "name": "Verratti – Matuidi – Rabiot",
+        "points": 49
+      },
+      {
+        "rank": 53,
+        "name": "Verratti – Motta – Matuidi",
+        "points": 48
+      },
+      {
+        "rank": 54,
+        "name": "Thiago Motta – Verratti – Matuidi",
+        "points": 47
+      },
+      {
+        "rank": 55,
+        "name": "Marquinhos – Verratti – Vitinha",
+        "points": 46
+      },
+      {
+        "rank": 56,
+        "name": "Vitinha – Ruiz – Verratti",
+        "points": 45
+      },
+      {
+        "rank": 57,
+        "name": "Xabi Alonso – Khedira – Ozil",
+        "points": 44
+      },
+      {
+        "rank": 58,
+        "name": "Ozil – Ramsey – Arteta",
+        "points": 43
+      },
+      {
+        "rank": 59,
+        "name": "Fabregas – Lampard – Makelele",
+        "points": 42
+      },
+      {
+        "rank": 60,
+        "name": "Lampard – Ballack – Essien",
+        "points": 41
+      },
+      {
+        "rank": 61,
+        "name": "Scholes – Carrick – Fletcher",
+        "points": 40
+      },
+      {
+        "rank": 62,
+        "name": "Keane – Scholes – Butt",
+        "points": 39
+      },
+      {
+        "rank": 63,
+        "name": "Gerrard – Lampard – Beckham",
+        "points": 38
+      },
+      {
+        "rank": 64,
+        "name": "Gerrard – Alonso – Lucas",
+        "points": 37
+      },
+      {
+        "rank": 65,
+        "name": "De Bruyne – Gundogan – Silva",
+        "points": 36
+      },
+      {
+        "rank": 66,
+        "name": "Silva – Toure – Nasri",
+        "points": 35
+      },
+      {
+        "rank": 67,
+        "name": "Fernandinho – Silva – Nasri",
+        "points": 34
+      },
+      {
+        "rank": 68,
+        "name": "Rodri – Gundogan – Bernardo Silva",
+        "points": 33
+      },
+      {
+        "rank": 69,
+        "name": "Kante – Jorginho – Mount",
+        "points": 32
+      },
+      {
+        "rank": 70,
+        "name": "Kovacic – Jorginho – Kante",
+        "points": 31
+      },
+      {
+        "rank": 71,
+        "name": "Fabregas – Matic – Kante",
+        "points": 30
+      },
+      {
+        "rank": 72,
+        "name": "Xhaka – Odegaard – Partey",
+        "points": 29
+      },
+      {
+        "rank": 73,
+        "name": "Odegaard – Rice – Partey",
+        "points": 28
+      },
+      {
+        "rank": 74,
+        "name": "Rice – Odegaard – Havertz",
+        "points": 27
+      },
+      {
+        "rank": 75,
+        "name": "Saka – Odegaard – Rice",
+        "points": 26
+      },
+      {
+        "rank": 76,
+        "name": "Bellingham – Kroos – Valverde",
+        "points": 25
+      },
+      {
+        "rank": 77,
+        "name": "Bellingham – Modric – Camavinga",
+        "points": 24
+      },
+      {
+        "rank": 78,
+        "name": "Camavinga – Tchouameni – Valverde",
+        "points": 23
+      },
+      {
+        "rank": 79,
+        "name": "Tchouameni – Kroos – Modric",
+        "points": 22
+      },
+      {
+        "rank": 80,
+        "name": "De Jong – Pedri – Gavi",
+        "points": 21
+      },
+      {
+        "rank": 81,
+        "name": "Pedri – Busquets – De Jong",
+        "points": 20
+      },
+      {
+        "rank": 82,
+        "name": "Iniesta – Busquets – Rakitic",
+        "points": 19
+      },
+      {
+        "rank": 83,
+        "name": "Thiago – Xavi – Iniesta",
+        "points": 18
+      },
+      {
+        "rank": 84,
+        "name": "David Silva – Yaya Toure – Nasri",
+        "points": 17
+      },
+      {
+        "rank": 85,
+        "name": "Schweinsteiger – Martinez – Kroos",
+        "points": 16
+      },
+      {
+        "rank": 86,
+        "name": "Lahm – Schweinsteiger – Thiago",
+        "points": 15
+      },
+      {
+        "rank": 87,
+        "name": "Ballack – Ze Roberto – Frings",
+        "points": 14
+      },
+      {
+        "rank": 88,
+        "name": "Diego – Frings – Borowski",
+        "points": 13
+      },
+      {
+        "rank": 89,
+        "name": "Gundogan – Kagawa – Sahin",
+        "points": 12
+      },
+      {
+        "rank": 90,
+        "name": "Reus – Gundogan – Bender",
+        "points": 11
+      },
+      {
+        "rank": 91,
+        "name": "Kimmich – Thiago – Goretzka",
+        "points": 10
+      },
+      {
+        "rank": 92,
+        "name": "Goretzka – Müller – Kimmich",
+        "points": 9
+      },
+      {
+        "rank": 93,
+        "name": "Kroos – Khedira – Ozil",
+        "points": 8
+      },
+      {
+        "rank": 94,
+        "name": "Pjanic – Marchisio – Vidal",
+        "points": 7
+      },
+      {
+        "rank": 95,
+        "name": "De Rossi – Nainggolan – Strootman",
+        "points": 6
+      },
+      {
+        "rank": 96,
+        "name": "Totti – De Rossi – Perrotta",
+        "points": 5
+      },
+      {
+        "rank": 97,
+        "name": "Pirlo – Gattuso – Ambrosini",
+        "points": 4
+      },
+      {
+        "rank": 98,
+        "name": "Essien – Lampard – Makelele",
+        "points": 3
+      },
+      {
+        "rank": 99,
+        "name": "Modric – Kovacic – Rakitic (Kroatien)",
+        "points": 2
+      },
+      {
+        "rank": 100,
+        "name": "Xavi – Busquets – Fabregas (Spanien)",
+        "points": 1
+      }
+    ],
+    "offensive": [
+      {
+        "rank": 1,
+        "name": "Mané – Firmino – Salah",
+        "points": 100
+      },
+      {
+        "rank": 2,
+        "name": "Messi – Suarez – Neymar",
+        "points": 99
+      },
+      {
+        "rank": 3,
+        "name": "Ronaldo – Benzema – Bale",
+        "points": 98
+      },
+      {
+        "rank": 4,
+        "name": "Henry – Bergkamp – Ljungberg",
+        "points": 97
+      },
+      {
+        "rank": 5,
+        "name": "Rooney – Ronaldo – Tevez",
+        "points": 96
+      },
+      {
+        "rank": 6,
+        "name": "Eto'o – Messi – Henry",
+        "points": 95
+      },
+      {
+        "rank": 7,
+        "name": "Ribery – Robben – Mandzukic",
+        "points": 94
+      },
+      {
+        "rank": 8,
+        "name": "Robben – Lewandowski – Ribery",
+        "points": 93
+      },
+      {
+        "rank": 9,
+        "name": "Salah – Firmino – Mané",
+        "points": 92
+      },
+      {
+        "rank": 10,
+        "name": "Son – Kane – Kulusevski",
+        "points": 91
+      },
+      {
+        "rank": 11,
+        "name": "Son – Kane – Eriksen",
+        "points": 90
+      },
+      {
+        "rank": 12,
+        "name": "Salah – Mané – Jota",
+        "points": 89
+      },
+      {
+        "rank": 13,
+        "name": "Salah – Diaz – Nunez",
+        "points": 88
+      },
+      {
+        "rank": 14,
+        "name": "Mbappe – Messi – Neymar",
+        "points": 87
+      },
+      {
+        "rank": 15,
+        "name": "Mbappe – Cavani – Neymar",
+        "points": 86
+      },
+      {
+        "rank": 16,
+        "name": "Mbappe – Griezmann – Dembele",
+        "points": 85
+      },
+      {
+        "rank": 17,
+        "name": "Benzema – Vinicius Jr – Rodrygo",
+        "points": 84
+      },
+      {
+        "rank": 18,
+        "name": "Vinicius Jr – Benzema – Valverde",
+        "points": 83
+      },
+      {
+        "rank": 19,
+        "name": "Bale – Benzema – Ronaldo",
+        "points": 82
+      },
+      {
+        "rank": 20,
+        "name": "Ronaldo – Rooney – Giggs",
+        "points": 81
+      },
+      {
+        "rank": 21,
+        "name": "Rooney – Tevez – Ronaldo",
+        "points": 80
+      },
+      {
+        "rank": 22,
+        "name": "Drogba – Anelka – Malouda",
+        "points": 79
+      },
+      {
+        "rank": 23,
+        "name": "Hazard – Drogba – Willian",
+        "points": 78
+      },
+      {
+        "rank": 24,
+        "name": "Hazard – Costa – Pedro",
+        "points": 77
+      },
+      {
+        "rank": 25,
+        "name": "Costa – Griezmann – Turan",
+        "points": 76
+      },
+      {
+        "rank": 26,
+        "name": "Griezmann – Suarez – Messi",
+        "points": 75
+      },
+      {
+        "rank": 27,
+        "name": "Villa – Messi – Pedro",
+        "points": 74
+      },
+      {
+        "rank": 28,
+        "name": "Messi – Eto'o – Henry",
+        "points": 73
+      },
+      {
+        "rank": 29,
+        "name": "Messi – Suarez – Pedro",
+        "points": 72
+      },
+      {
+        "rank": 30,
+        "name": "Neymar – Suarez – Messi",
+        "points": 71
+      },
+      {
+        "rank": 31,
+        "name": "Ronaldinho – Eto'o – Giuly",
+        "points": 70
+      },
+      {
+        "rank": 32,
+        "name": "Kaka – Shevchenko – Inzaghi",
+        "points": 69
+      },
+      {
+        "rank": 33,
+        "name": "Shevchenko – Crespo – Kaka",
+        "points": 68
+      },
+      {
+        "rank": 34,
+        "name": "Del Piero – Trezeguet – Nedved",
+        "points": 67
+      },
+      {
+        "rank": 35,
+        "name": "Vialli – Mancini – Platt",
+        "points": 66
+      },
+      {
+        "rank": 36,
+        "name": "Tevez – Rooney – Berbatov",
+        "points": 65
+      },
+      {
+        "rank": 37,
+        "name": "Van Persie – Rooney – Welbeck",
+        "points": 64
+      },
+      {
+        "rank": 38,
+        "name": "Van Persie – Henry – Fabregas",
+        "points": 63
+      },
+      {
+        "rank": 39,
+        "name": "Bergkamp – Henry – Pires",
+        "points": 62
+      },
+      {
+        "rank": 40,
+        "name": "Henry – Pires – Ljungberg",
+        "points": 61
+      },
+      {
+        "rank": 41,
+        "name": "Sanchez – Giroud – Ozil",
+        "points": 60
+      },
+      {
+        "rank": 42,
+        "name": "Ozil – Sanchez – Walcott",
+        "points": 59
+      },
+      {
+        "rank": 43,
+        "name": "Aguero – Sterling – De Bruyne",
+        "points": 58
+      },
+      {
+        "rank": 44,
+        "name": "Aguero – Silva – Sterling",
+        "points": 57
+      },
+      {
+        "rank": 45,
+        "name": "Haaland – Foden – De Bruyne",
+        "points": 56
+      },
+      {
+        "rank": 46,
+        "name": "Haaland – Alvarez – Foden",
+        "points": 55
+      },
+      {
+        "rank": 47,
+        "name": "Sane – Lewandowski – Gnabry",
+        "points": 54
+      },
+      {
+        "rank": 48,
+        "name": "Coman – Lewandowski – Gnabry",
+        "points": 53
+      },
+      {
+        "rank": 49,
+        "name": "Ribery – Gomez – Robben",
+        "points": 52
+      },
+      {
+        "rank": 50,
+        "name": "Muller – Lewandowski – Robben",
+        "points": 51
+      },
+      {
+        "rank": 51,
+        "name": "Lewandowski – Gnabry – Muller",
+        "points": 50
+      },
+      {
+        "rank": 52,
+        "name": "Lewandowski – Mané – Sane",
+        "points": 49
+      },
+      {
+        "rank": 53,
+        "name": "Reus – Lewandowski – Gotze",
+        "points": 48
+      },
+      {
+        "rank": 54,
+        "name": "Reus – Aubameyang – Dembele",
+        "points": 47
+      },
+      {
+        "rank": 55,
+        "name": "Sancho – Haaland – Reus",
+        "points": 46
+      },
+      {
+        "rank": 56,
+        "name": "Haaland – Foden – Mahrez",
+        "points": 45
+      },
+      {
+        "rank": 57,
+        "name": "Sterling – Jesus – Sane",
+        "points": 44
+      },
+      {
+        "rank": 58,
+        "name": "Firmino – Salah – Coutinho",
+        "points": 43
+      },
+      {
+        "rank": 59,
+        "name": "Suarez – Sturridge – Sterling",
+        "points": 42
+      },
+      {
+        "rank": 60,
+        "name": "Torres – Gerrard – Kuyt",
+        "points": 41
+      },
+      {
+        "rank": 61,
+        "name": "Torres – Villa – Silva",
+        "points": 40
+      },
+      {
+        "rank": 62,
+        "name": "Rooney – Ronaldo – Saha",
+        "points": 39
+      },
+      {
+        "rank": 63,
+        "name": "Ronaldo – Benzema – Higuain",
+        "points": 38
+      },
+      {
+        "rank": 64,
+        "name": "Benzema – Ronaldo – Di Maria",
+        "points": 37
+      },
+      {
+        "rank": 65,
+        "name": "Ronaldo – Bale – Benzema",
+        "points": 36
+      },
+      {
+        "rank": 66,
+        "name": "Neymar – Cavani – Di Maria",
+        "points": 35
+      },
+      {
+        "rank": 67,
+        "name": "Ibrahimovic – Cavani – Lavezzi",
+        "points": 34
+      },
+      {
+        "rank": 68,
+        "name": "Ibrahimovic – Messi – Villa",
+        "points": 33
+      },
+      {
+        "rank": 69,
+        "name": "Ibrahimovic – Robinho – Pato",
+        "points": 32
+      },
+      {
+        "rank": 70,
+        "name": "Eto'o – Milito – Sneijder",
+        "points": 31
+      },
+      {
+        "rank": 71,
+        "name": "Milito – Eto'o – Pandev",
+        "points": 30
+      },
+      {
+        "rank": 72,
+        "name": "Lautaro – Lukaku – Barella",
+        "points": 29
+      },
+      {
+        "rank": 73,
+        "name": "Lautaro – Thuram – Calhanoglu",
+        "points": 28
+      },
+      {
+        "rank": 74,
+        "name": "Dybala – Higuain – Mandzukic",
+        "points": 27
+      },
+      {
+        "rank": 75,
+        "name": "Dybala – Ronaldo – Mandzukic",
+        "points": 26
+      },
+      {
+        "rank": 76,
+        "name": "Vlahovic – Chiesa – Dybala",
+        "points": 25
+      },
+      {
+        "rank": 77,
+        "name": "Totti – Batistuta – Montella",
+        "points": 24
+      },
+      {
+        "rank": 78,
+        "name": "Totti – Salah – Dzeko",
+        "points": 23
+      },
+      {
+        "rank": 79,
+        "name": "Kane – Son – Richarlison",
+        "points": 22
+      },
+      {
+        "rank": 80,
+        "name": "Kane – Son – Dele Alli",
+        "points": 21
+      },
+      {
+        "rank": 81,
+        "name": "Son – Kane – Bale",
+        "points": 20
+      },
+      {
+        "rank": 82,
+        "name": "Cantona – Cole – Yorke",
+        "points": 19
+      },
+      {
+        "rank": 83,
+        "name": "Cole – Yorke – Solskjaer",
+        "points": 18
+      },
+      {
+        "rank": 84,
+        "name": "Shearer – Sutton – Le Tissier",
+        "points": 17
+      },
+      {
+        "rank": 85,
+        "name": "Shearer – Bellamy – Robert",
+        "points": 16
+      },
+      {
+        "rank": 86,
+        "name": "Zola – Hasselbaink – Gudjohnsen",
+        "points": 15
+      },
+      {
+        "rank": 87,
+        "name": "Henry – Anelka – Pires",
+        "points": 14
+      },
+      {
+        "rank": 88,
+        "name": "Rivaldo – Ronaldo – Ronaldinho",
+        "points": 13
+      },
+      {
+        "rank": 89,
+        "name": "Romario – Bebeto – Ronaldo",
+        "points": 12
+      },
+      {
+        "rank": 90,
+        "name": "Messi – Villa – Pedro",
+        "points": 11
+      },
+      {
+        "rank": 91,
+        "name": "Griezmann – Mbappe – Giroud",
+        "points": 10
+      },
+      {
+        "rank": 92,
+        "name": "Mbappe – Benzema – Griezmann",
+        "points": 9
+      },
+      {
+        "rank": 93,
+        "name": "Salah – Jota – Firmino",
+        "points": 8
+      },
+      {
+        "rank": 94,
+        "name": "Rashford – Martial – Greenwood",
+        "points": 7
+      },
+      {
+        "rank": 95,
+        "name": "Saka – Martinelli – Jesus",
+        "points": 6
+      },
+      {
+        "rank": 96,
+        "name": "Saka – Odegaard – Martinelli",
+        "points": 5
+      },
+      {
+        "rank": 97,
+        "name": "Ronaldo – Rivaldo – Ronaldinho (Brasilien)",
+        "points": 4
+      },
+      {
+        "rank": 98,
+        "name": "Messi – Aguero – Di Maria (Argentinien)",
+        "points": 3
+      },
+      {
+        "rank": 99,
+        "name": "Neymar – Firmino – Gabriel Jesus (Brasilien)",
+        "points": 2
+      },
+      {
+        "rank": 100,
+        "name": "Mane – Salah – Shaqiri (Liverpool)",
+        "points": 1
+      }
+    ]
+  }
+}

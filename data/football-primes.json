@@ -1,0 +1,2414 @@
+{
+  "source": "400_Fussballer_Prime_Rankings.pdf",
+  "note": "Klar erkennbare Zeichencodierungsfehler bei eindeutigen Spielernamen wurden korrigiert.",
+  "categories": {
+    "goalkeepers": [
+      {
+        "rank": 1,
+        "name": "Manuel Neuer",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 2,
+        "name": "Gianluigi Buffon",
+        "prime": "2006",
+        "provisional": false
+      },
+      {
+        "rank": 3,
+        "name": "Iker Casillas",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 4,
+        "name": "Lev Yashin",
+        "prime": "1963",
+        "provisional": false
+      },
+      {
+        "rank": 5,
+        "name": "Peter Schmeichel",
+        "prime": "1992",
+        "provisional": false
+      },
+      {
+        "rank": 6,
+        "name": "Oliver Kahn",
+        "prime": "2002",
+        "provisional": false
+      },
+      {
+        "rank": 7,
+        "name": "Thibaut Courtois",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 8,
+        "name": "Alisson Becker",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 9,
+        "name": "Jan Oblak",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 10,
+        "name": "Edwin van der Sar",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 11,
+        "name": "Dino Zoff",
+        "prime": "1982",
+        "provisional": false
+      },
+      {
+        "rank": 12,
+        "name": "Gordon Banks",
+        "prime": "1966",
+        "provisional": false
+      },
+      {
+        "rank": 13,
+        "name": "Petr Čech",
+        "prime": "2005",
+        "provisional": false
+      },
+      {
+        "rank": 14,
+        "name": "Keylor Navas",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 15,
+        "name": "Marc-André ter Stegen",
+        "prime": "2015",
+        "provisional": false
+      },
+      {
+        "rank": 16,
+        "name": "David de Gea",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 17,
+        "name": "Édouard Mendy",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 18,
+        "name": "Júlio César",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 19,
+        "name": "Rogério Ceni",
+        "prime": "2005",
+        "provisional": false
+      },
+      {
+        "rank": 20,
+        "name": "José Luis Chilavert",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 21,
+        "name": "Sepp Maier",
+        "prime": "1974",
+        "provisional": false
+      },
+      {
+        "rank": 22,
+        "name": "Peter Shilton",
+        "prime": "1986",
+        "provisional": false
+      },
+      {
+        "rank": 23,
+        "name": "Rinat Dassajew",
+        "prime": "1988",
+        "provisional": false
+      },
+      {
+        "rank": 24,
+        "name": "Walter Zenga",
+        "prime": "1990",
+        "provisional": false
+      },
+      {
+        "rank": 25,
+        "name": "Claudio Taffarel",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 26,
+        "name": "Fabien Barthez",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 27,
+        "name": "Jens Lehmann",
+        "prime": "2006",
+        "provisional": false
+      },
+      {
+        "rank": 28,
+        "name": "Victor Valdés",
+        "prime": "2011",
+        "provisional": false
+      },
+      {
+        "rank": 29,
+        "name": "Samir Handanović",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 30,
+        "name": "Hugo Lloris",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 31,
+        "name": "Emiliano Martínez",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 32,
+        "name": "Mike Maignan",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 33,
+        "name": "Yann Sommer",
+        "prime": "2023",
+        "provisional": false
+      },
+      {
+        "rank": 34,
+        "name": "André Onana",
+        "prime": "2023",
+        "provisional": false
+      },
+      {
+        "rank": 35,
+        "name": "Wojciech Szczęsny",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 36,
+        "name": "Gianluigi Donnarumma",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 37,
+        "name": "David Raya",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 38,
+        "name": "Jordan Pickford",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 39,
+        "name": "Bernd Leno",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 40,
+        "name": "Roman Weidenfeller",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 41,
+        "name": "Brad Friedel",
+        "prime": "2002",
+        "provisional": false
+      },
+      {
+        "rank": 42,
+        "name": "Tim Howard",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 43,
+        "name": "Shay Given",
+        "prime": "2002",
+        "provisional": false
+      },
+      {
+        "rank": 44,
+        "name": "Pepe Reina",
+        "prime": "2008",
+        "provisional": false
+      },
+      {
+        "rank": 45,
+        "name": "Joe Hart",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 46,
+        "name": "David Seaman",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 47,
+        "name": "Neville Southall",
+        "prime": "1986",
+        "provisional": false
+      },
+      {
+        "rank": 48,
+        "name": "Ray Clemence",
+        "prime": "1978",
+        "provisional": false
+      },
+      {
+        "rank": 49,
+        "name": "Bruce Grobbelaar",
+        "prime": "1984",
+        "provisional": false
+      },
+      {
+        "rank": 50,
+        "name": "Pat Jennings",
+        "prime": "1973",
+        "provisional": false
+      },
+      {
+        "rank": 51,
+        "name": "Andoni Zubizarreta",
+        "prime": "1992",
+        "provisional": false
+      },
+      {
+        "rank": 52,
+        "name": "Santiago Cañizares",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 53,
+        "name": "Ricardo Zamora",
+        "prime": "1934",
+        "provisional": false
+      },
+      {
+        "rank": 54,
+        "name": "Amadeo Carrizo",
+        "prime": "1964",
+        "provisional": false
+      },
+      {
+        "rank": 55,
+        "name": "Ubaldo Fillol",
+        "prime": "1978",
+        "provisional": false
+      },
+      {
+        "rank": 56,
+        "name": "Nery Pumpido",
+        "prime": "1986",
+        "provisional": false
+      },
+      {
+        "rank": 57,
+        "name": "Óscar Córdoba",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 58,
+        "name": "René Higuita",
+        "prime": "1990",
+        "provisional": false
+      },
+      {
+        "rank": 59,
+        "name": "Dida",
+        "prime": "2003",
+        "provisional": false
+      },
+      {
+        "rank": 60,
+        "name": "Júlio Sérgio",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 61,
+        "name": "Taffarel",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 62,
+        "name": "Alisson",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 63,
+        "name": "Cláudio Bravo",
+        "prime": "2015",
+        "provisional": false
+      },
+      {
+        "rank": 64,
+        "name": "Fernando Muslera",
+        "prime": "2011",
+        "provisional": false
+      },
+      {
+        "rank": 65,
+        "name": "Guillermo Ochoa",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 66,
+        "name": "Shaka Hislop",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 67,
+        "name": "Andreas Köpke",
+        "prime": "1996",
+        "provisional": false
+      },
+      {
+        "rank": 68,
+        "name": "Bodo Illgner",
+        "prime": "1990",
+        "provisional": false
+      },
+      {
+        "rank": 69,
+        "name": "Harald Schumacher",
+        "prime": "1982",
+        "provisional": false
+      },
+      {
+        "rank": 70,
+        "name": "Hans van Breukelen",
+        "prime": "1988",
+        "provisional": false
+      },
+      {
+        "rank": 71,
+        "name": "Jan van Beveren",
+        "prime": "1974",
+        "provisional": false
+      },
+      {
+        "rank": 72,
+        "name": "Maarten Stekelenburg",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 73,
+        "name": "Michel Preud'homme",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 74,
+        "name": "Jean-Marie Pfaff",
+        "prime": "1986",
+        "provisional": false
+      },
+      {
+        "rank": 75,
+        "name": "Michel Vorm",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 76,
+        "name": "José Ángel Iribar",
+        "prime": "1969",
+        "provisional": false
+      },
+      {
+        "rank": 77,
+        "name": "Gianluca Pagliuca",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 78,
+        "name": "Angelo Peruzzi",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 79,
+        "name": "Sebastiano Rossi",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 80,
+        "name": "Julio Cesar",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 81,
+        "name": "Rui Patrício",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 82,
+        "name": "Vítor Baía",
+        "prime": "2004",
+        "provisional": false
+      },
+      {
+        "rank": 83,
+        "name": "Benoît Costil",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 84,
+        "name": "Steve Mandanda",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 85,
+        "name": "Salvatore Sirigu",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 86,
+        "name": "Kevin Trapp",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 87,
+        "name": "Roman Bürki",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 88,
+        "name": "Gregor Kobel",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 89,
+        "name": "Unai Simón",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 90,
+        "name": "Guglielmo Vicario",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 91,
+        "name": "Sergio Romero",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 92,
+        "name": "Jorge Campos",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 93,
+        "name": "Hans-Jörg Butt",
+        "prime": "2002",
+        "provisional": false
+      },
+      {
+        "rank": 94,
+        "name": "Brad Guzan",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 95,
+        "name": "David James",
+        "prime": "1996",
+        "provisional": false
+      },
+      {
+        "rank": 96,
+        "name": "Mark Schwarzer",
+        "prime": "2006",
+        "provisional": false
+      },
+      {
+        "rank": 97,
+        "name": "Sergio Goycochea",
+        "prime": "1990",
+        "provisional": false
+      },
+      {
+        "rank": 98,
+        "name": "José Manuel Reina",
+        "prime": "2006",
+        "provisional": false
+      },
+      {
+        "rank": 99,
+        "name": "Claudio Bravo",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 100,
+        "name": "Kasper Schmeichel",
+        "prime": "2016",
+        "provisional": false
+      }
+    ],
+    "defenders": [
+      {
+        "rank": 1,
+        "name": "Paolo Maldini",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 2,
+        "name": "Franz Beckenbauer",
+        "prime": "1974",
+        "provisional": false
+      },
+      {
+        "rank": 3,
+        "name": "Sergio Ramos",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 4,
+        "name": "Virgil van Dijk",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 5,
+        "name": "Alessandro Nesta",
+        "prime": "2003",
+        "provisional": false
+      },
+      {
+        "rank": 6,
+        "name": "Fabio Cannavaro",
+        "prime": "2006",
+        "provisional": false
+      },
+      {
+        "rank": 7,
+        "name": "Cafu",
+        "prime": "2002",
+        "provisional": false
+      },
+      {
+        "rank": 8,
+        "name": "Roberto Carlos",
+        "prime": "2002",
+        "provisional": false
+      },
+      {
+        "rank": 9,
+        "name": "Philipp Lahm",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 10,
+        "name": "Dani Alves",
+        "prime": "2011",
+        "provisional": false
+      },
+      {
+        "rank": 11,
+        "name": "Franco Baresi",
+        "prime": "1989",
+        "provisional": false
+      },
+      {
+        "rank": 12,
+        "name": "Bobby Moore",
+        "prime": "1966",
+        "provisional": false
+      },
+      {
+        "rank": 13,
+        "name": "Carles Puyol",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 14,
+        "name": "John Terry",
+        "prime": "2005",
+        "provisional": false
+      },
+      {
+        "rank": 15,
+        "name": "Rio Ferdinand",
+        "prime": "2008",
+        "provisional": false
+      },
+      {
+        "rank": 16,
+        "name": "Nemanja Vidić",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 17,
+        "name": "Thiago Silva",
+        "prime": "2015",
+        "provisional": false
+      },
+      {
+        "rank": 18,
+        "name": "Gerard Piqué",
+        "prime": "2011",
+        "provisional": false
+      },
+      {
+        "rank": 19,
+        "name": "Raphaël Varane",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 20,
+        "name": "Giorgio Chiellini",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 21,
+        "name": "Leonardo Bonucci",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 22,
+        "name": "Andrea Barzagli",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 23,
+        "name": "Javier Zanetti",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 24,
+        "name": "Lilian Thuram",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 25,
+        "name": "Marcel Desailly",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 26,
+        "name": "Laurent Blanc",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 27,
+        "name": "Jaap Stam",
+        "prime": "1999",
+        "provisional": false
+      },
+      {
+        "rank": 28,
+        "name": "Ronald Koeman",
+        "prime": "1988",
+        "provisional": false
+      },
+      {
+        "rank": 29,
+        "name": "Ruud Krol",
+        "prime": "1978",
+        "provisional": false
+      },
+      {
+        "rank": 30,
+        "name": "Daniel Passarella",
+        "prime": "1978",
+        "provisional": false
+      },
+      {
+        "rank": 31,
+        "name": "Gaetano Scirea",
+        "prime": "1982",
+        "provisional": false
+      },
+      {
+        "rank": 32,
+        "name": "Claudio Gentile",
+        "prime": "1982",
+        "provisional": false
+      },
+      {
+        "rank": 33,
+        "name": "Giuseppe Bergomi",
+        "prime": "1990",
+        "provisional": false
+      },
+      {
+        "rank": 34,
+        "name": "Walter Samuel",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 35,
+        "name": "Lucio",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 36,
+        "name": "Maicon",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 37,
+        "name": "Ashley Cole",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 38,
+        "name": "Patrice Evra",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 39,
+        "name": "Bixente Lizarazu",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 40,
+        "name": "David Alaba",
+        "prime": "2020",
+        "provisional": false
+      },
+      {
+        "rank": 41,
+        "name": "Marcelo",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 42,
+        "name": "Dani Carvajal",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 43,
+        "name": "Trent Alexander-Arnold",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 44,
+        "name": "Andrew Robertson",
+        "prime": "2020",
+        "provisional": false
+      },
+      {
+        "rank": 45,
+        "name": "Kyle Walker",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 46,
+        "name": "Rúben Dias",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 47,
+        "name": "Joško Gvardiol",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 48,
+        "name": "William Saliba",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 49,
+        "name": "Antonio Rüdiger",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 50,
+        "name": "Achraf Hakimi",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 51,
+        "name": "Raphaël Guerreiro",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 52,
+        "name": "Jordi Alba",
+        "prime": "2015",
+        "provisional": false
+      },
+      {
+        "rank": 53,
+        "name": "Juanfran",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 54,
+        "name": "Diego Godín",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 55,
+        "name": "Miranda",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 56,
+        "name": "Pepe",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 57,
+        "name": "José Fonte",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 58,
+        "name": "Kompany",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 59,
+        "name": "Vincent Kompany",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 60,
+        "name": "Aymeric Laporte",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 61,
+        "name": "Mats Hummels",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 62,
+        "name": "Jerome Boateng",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 63,
+        "name": "Per Mertesacker",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 64,
+        "name": "Bastian Schweinsteiger",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 65,
+        "name": "Jürgen Kohler",
+        "prime": "1996",
+        "provisional": false
+      },
+      {
+        "rank": 66,
+        "name": "Matthias Sammer",
+        "prime": "1996",
+        "provisional": false
+      },
+      {
+        "rank": 67,
+        "name": "Andreas Brehme",
+        "prime": "1990",
+        "provisional": false
+      },
+      {
+        "rank": 68,
+        "name": "Paul Breitner",
+        "prime": "1974",
+        "provisional": false
+      },
+      {
+        "rank": 69,
+        "name": "Hans-Georg Schwarzenbeck",
+        "prime": "1974",
+        "provisional": false
+      },
+      {
+        "rank": 70,
+        "name": "Karl-Heinz Förster",
+        "prime": "1982",
+        "provisional": false
+      },
+      {
+        "rank": 71,
+        "name": "Ronaldinho",
+        "prime": "2005",
+        "provisional": false
+      },
+      {
+        "rank": 72,
+        "name": "Fernando Hierro",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 73,
+        "name": "Manuel Amoros",
+        "prime": "1984",
+        "provisional": false
+      },
+      {
+        "rank": 74,
+        "name": "Eric Abidal",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 75,
+        "name": "Lilìan Thuram",
+        "prime": "2000",
+        "provisional": false
+      },
+      {
+        "rank": 76,
+        "name": "Willy Sagnol",
+        "prime": "2006",
+        "provisional": false
+      },
+      {
+        "rank": 77,
+        "name": "Presnel Kimpembe",
+        "prime": "2020",
+        "provisional": false
+      },
+      {
+        "rank": 78,
+        "name": "Marquinhos",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 79,
+        "name": "Éder Militão",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 80,
+        "name": "Éverton Ribeiro",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 81,
+        "name": "Juan Cuadrado",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 82,
+        "name": "Ricardo Carvalho",
+        "prime": "2005",
+        "provisional": false
+      },
+      {
+        "rank": 83,
+        "name": "Gary Neville",
+        "prime": "1999",
+        "provisional": false
+      },
+      {
+        "rank": 84,
+        "name": "Denis Irwin",
+        "prime": "1999",
+        "provisional": false
+      },
+      {
+        "rank": 85,
+        "name": "Tony Adams",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 86,
+        "name": "Sol Campbell",
+        "prime": "2002",
+        "provisional": false
+      },
+      {
+        "rank": 87,
+        "name": "Gary Pallister",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 88,
+        "name": "Stuart Pearce",
+        "prime": "1991",
+        "provisional": false
+      },
+      {
+        "rank": 89,
+        "name": "João Cancelo",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 90,
+        "name": "Reece James",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 91,
+        "name": "Ben Chilwell",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 92,
+        "name": "Theo Hernández",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 93,
+        "name": "Alphonso Davies",
+        "prime": "2020",
+        "provisional": false
+      },
+      {
+        "rank": 94,
+        "name": "Ronald Araújo",
+        "prime": "2023",
+        "provisional": false
+      },
+      {
+        "rank": 95,
+        "name": "Frimpong",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 96,
+        "name": "Mauro Tassotti",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 97,
+        "name": "Alessandro Costacurta",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 98,
+        "name": "Steve Bruce",
+        "prime": "1993",
+        "provisional": false
+      },
+      {
+        "rank": 99,
+        "name": "Marcel Schmelzer",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 100,
+        "name": "Stefan de Vrij",
+        "prime": "2018",
+        "provisional": false
+      }
+    ],
+    "midfielders": [
+      {
+        "rank": 1,
+        "name": "Zinedine Zidane",
+        "prime": "2000",
+        "provisional": false
+      },
+      {
+        "rank": 2,
+        "name": "Xavi",
+        "prime": "2011",
+        "provisional": false
+      },
+      {
+        "rank": 3,
+        "name": "Andrés Iniesta",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 4,
+        "name": "Luka Modrić",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 5,
+        "name": "Lothar Matthäus",
+        "prime": "1990",
+        "provisional": false
+      },
+      {
+        "rank": 6,
+        "name": "Diego Maradona",
+        "prime": "1986",
+        "provisional": false
+      },
+      {
+        "rank": 7,
+        "name": "Johan Cruyff",
+        "prime": "1974",
+        "provisional": false
+      },
+      {
+        "rank": 8,
+        "name": "Michel Platini",
+        "prime": "1984",
+        "provisional": false
+      },
+      {
+        "rank": 9,
+        "name": "Andrea Pirlo",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 10,
+        "name": "Kevin De Bruyne",
+        "prime": "2020",
+        "provisional": false
+      },
+      {
+        "rank": 11,
+        "name": "Toni Kroos",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 12,
+        "name": "Sergio Busquets",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 13,
+        "name": "Frank Lampard",
+        "prime": "2005",
+        "provisional": false
+      },
+      {
+        "rank": 14,
+        "name": "Steven Gerrard",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 15,
+        "name": "Patrick Vieira",
+        "prime": "2002",
+        "provisional": false
+      },
+      {
+        "rank": 16,
+        "name": "Roy Keane",
+        "prime": "1999",
+        "provisional": false
+      },
+      {
+        "rank": 17,
+        "name": "Claude Makélélé",
+        "prime": "2004",
+        "provisional": false
+      },
+      {
+        "rank": 18,
+        "name": "Clarence Seedorf",
+        "prime": "2007",
+        "provisional": false
+      },
+      {
+        "rank": 19,
+        "name": "Kaká",
+        "prime": "2007",
+        "provisional": false
+      },
+      {
+        "rank": 20,
+        "name": "Ronaldinho",
+        "prime": "2005",
+        "provisional": false
+      },
+      {
+        "rank": 21,
+        "name": "Zico",
+        "prime": "1981",
+        "provisional": false
+      },
+      {
+        "rank": 22,
+        "name": "Sócrates",
+        "prime": "1982",
+        "provisional": false
+      },
+      {
+        "rank": 23,
+        "name": "Rivaldo",
+        "prime": "1999",
+        "provisional": false
+      },
+      {
+        "rank": 24,
+        "name": "Rui Costa",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 25,
+        "name": "Deco",
+        "prime": "2004",
+        "provisional": false
+      },
+      {
+        "rank": 26,
+        "name": "Paul Scholes",
+        "prime": "2003",
+        "provisional": false
+      },
+      {
+        "rank": 27,
+        "name": "David Beckham",
+        "prime": "1999",
+        "provisional": false
+      },
+      {
+        "rank": 28,
+        "name": "Ryan Giggs",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 29,
+        "name": "Cesc Fàbregas",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 30,
+        "name": "Yaya Touré",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 31,
+        "name": "Xabi Alonso",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 32,
+        "name": "Bastian Schweinsteiger",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 33,
+        "name": "Mesut Özil",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 34,
+        "name": "Thomas Müller",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 35,
+        "name": "Tomas Rosický",
+        "prime": "2006",
+        "provisional": false
+      },
+      {
+        "rank": 36,
+        "name": "Michael Ballack",
+        "prime": "2002",
+        "provisional": false
+      },
+      {
+        "rank": 37,
+        "name": "Jens Jeremies",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 38,
+        "name": "Michael Essien",
+        "prime": "2007",
+        "provisional": false
+      },
+      {
+        "rank": 39,
+        "name": "Michael Laudrup",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 40,
+        "name": "Ruud Gullit",
+        "prime": "1988",
+        "provisional": false
+      },
+      {
+        "rank": 41,
+        "name": "Frank Rijkaard",
+        "prime": "1989",
+        "provisional": false
+      },
+      {
+        "rank": 42,
+        "name": "Marco Tardelli",
+        "prime": "1982",
+        "provisional": false
+      },
+      {
+        "rank": 43,
+        "name": "Gennaro Gattuso",
+        "prime": "2007",
+        "provisional": false
+      },
+      {
+        "rank": 44,
+        "name": "Daniele De Rossi",
+        "prime": "2006",
+        "provisional": false
+      },
+      {
+        "rank": 45,
+        "name": "Claudio Marchisio",
+        "prime": "2015",
+        "provisional": false
+      },
+      {
+        "rank": 46,
+        "name": "Arturo Vidal",
+        "prime": "2015",
+        "provisional": false
+      },
+      {
+        "rank": 47,
+        "name": "Radja Nainggolan",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 48,
+        "name": "Marek Hamšík",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 49,
+        "name": "David Silva",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 50,
+        "name": "Bernardo Silva",
+        "prime": "2023",
+        "provisional": false
+      },
+      {
+        "rank": 51,
+        "name": "Rodri",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 52,
+        "name": "Jude Bellingham",
+        "prime": "2023",
+        "provisional": false
+      },
+      {
+        "rank": 53,
+        "name": "Pedri",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 54,
+        "name": "Gavi",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 55,
+        "name": "Frenkie de Jong",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 56,
+        "name": "Bruno Fernandes",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 57,
+        "name": "Martin Ødegaard",
+        "prime": "2023",
+        "provisional": false
+      },
+      {
+        "rank": 58,
+        "name": "Declan Rice",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 59,
+        "name": "Federico Valverde",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 60,
+        "name": "Jamal Musiala",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 61,
+        "name": "Florian Wirtz",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 62,
+        "name": "Joshua Kimmich",
+        "prime": "2020",
+        "provisional": false
+      },
+      {
+        "rank": 63,
+        "name": "İlkay Gündoğan",
+        "prime": "2023",
+        "provisional": false
+      },
+      {
+        "rank": 64,
+        "name": "N'Golo Kanté",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 65,
+        "name": "Paul Pogba",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 66,
+        "name": "Eden Hazard",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 67,
+        "name": "Juan Mata",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 68,
+        "name": "Christian Eriksen",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 69,
+        "name": "Dejan Savićević",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 70,
+        "name": "Dragan Stojković",
+        "prime": "1990",
+        "provisional": false
+      },
+      {
+        "rank": 71,
+        "name": "Hristo Stoichkov",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 72,
+        "name": "Rui Barros",
+        "prime": "1990",
+        "provisional": false
+      },
+      {
+        "rank": 73,
+        "name": "Enzo Francescoli",
+        "prime": "1995",
+        "provisional": false
+      },
+      {
+        "rank": 74,
+        "name": "Juan Román Riquelme",
+        "prime": "2007",
+        "provisional": false
+      },
+      {
+        "rank": 75,
+        "name": "Pablo Aimar",
+        "prime": "2002",
+        "provisional": false
+      },
+      {
+        "rank": 76,
+        "name": "Juan Sebastián Verón",
+        "prime": "2000",
+        "provisional": false
+      },
+      {
+        "rank": 77,
+        "name": "Javier Mascherano",
+        "prime": "2011",
+        "provisional": false
+      },
+      {
+        "rank": 78,
+        "name": "Ángel Di María",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 79,
+        "name": "James Rodríguez",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 80,
+        "name": "Alexis Sánchez",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 81,
+        "name": "Casemiro",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 82,
+        "name": "Isco",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 83,
+        "name": "Henrik Larsson",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 84,
+        "name": "Gheorghe Hagi",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 85,
+        "name": "Dejan Stanković",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 86,
+        "name": "Wesley Sneijder",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 87,
+        "name": "Blaise Matuidi",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 88,
+        "name": "Rafael van der Vaart",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 89,
+        "name": "Santi Cazorla",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 90,
+        "name": "Mousa Dembélé",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 91,
+        "name": "Fernandinho",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 92,
+        "name": "Marco Verratti",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 93,
+        "name": "Cole Palmer",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 94,
+        "name": "Valentino Mazzola",
+        "prime": "1943",
+        "provisional": false
+      },
+      {
+        "rank": 95,
+        "name": "Gianni Rivera",
+        "prime": "1969",
+        "provisional": false
+      },
+      {
+        "rank": 96,
+        "name": "Bobby Charlton",
+        "prime": "1966",
+        "provisional": false
+      },
+      {
+        "rank": 97,
+        "name": "Günter Netzer",
+        "prime": "1972",
+        "provisional": false
+      },
+      {
+        "rank": 98,
+        "name": "Bernd Schuster",
+        "prime": "1980",
+        "provisional": false
+      },
+      {
+        "rank": 99,
+        "name": "Paul Gascoigne",
+        "prime": "1990",
+        "provisional": false
+      },
+      {
+        "rank": 100,
+        "name": "Zvonimir Boban",
+        "prime": "1998",
+        "provisional": false
+      }
+    ],
+    "strikers": [
+      {
+        "rank": 1,
+        "name": "Lionel Messi",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 2,
+        "name": "Cristiano Ronaldo",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 3,
+        "name": "Pelé",
+        "prime": "1961",
+        "provisional": false
+      },
+      {
+        "rank": 4,
+        "name": "Diego Maradona",
+        "prime": "1986",
+        "provisional": false
+      },
+      {
+        "rank": 5,
+        "name": "Ronaldo Nazário",
+        "prime": "1997",
+        "provisional": false
+      },
+      {
+        "rank": 6,
+        "name": "Gerd Müller",
+        "prime": "1972",
+        "provisional": false
+      },
+      {
+        "rank": 7,
+        "name": "Ferenc Puskás",
+        "prime": "1959",
+        "provisional": false
+      },
+      {
+        "rank": 8,
+        "name": "Alfredo Di Stéfano",
+        "prime": "1957",
+        "provisional": false
+      },
+      {
+        "rank": 9,
+        "name": "Johan Cruyff",
+        "prime": "1973",
+        "provisional": false
+      },
+      {
+        "rank": 10,
+        "name": "Thierry Henry",
+        "prime": "2004",
+        "provisional": false
+      },
+      {
+        "rank": 11,
+        "name": "Luis Suárez",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 12,
+        "name": "Robert Lewandowski",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 13,
+        "name": "Kylian Mbappé",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 14,
+        "name": "Erling Haaland",
+        "prime": "2023",
+        "provisional": false
+      },
+      {
+        "rank": 15,
+        "name": "Neymar",
+        "prime": "2015",
+        "provisional": false
+      },
+      {
+        "rank": 16,
+        "name": "Ronaldinho",
+        "prime": "2005",
+        "provisional": false
+      },
+      {
+        "rank": 17,
+        "name": "Karim Benzema",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 18,
+        "name": "Zlatan Ibrahimović",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 19,
+        "name": "Wayne Rooney",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 20,
+        "name": "Didier Drogba",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 21,
+        "name": "Samuel Eto'o",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 22,
+        "name": "Andriy Shevchenko",
+        "prime": "2004",
+        "provisional": false
+      },
+      {
+        "rank": 23,
+        "name": "Raúl",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 24,
+        "name": "Ruud van Nistelrooy",
+        "prime": "2003",
+        "provisional": false
+      },
+      {
+        "rank": 25,
+        "name": "Rivaldo",
+        "prime": "1999",
+        "provisional": false
+      },
+      {
+        "rank": 26,
+        "name": "Romário",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 27,
+        "name": "Marco van Basten",
+        "prime": "1989",
+        "provisional": false
+      },
+      {
+        "rank": 28,
+        "name": "Eusébio",
+        "prime": "1965",
+        "provisional": false
+      },
+      {
+        "rank": 29,
+        "name": "George Best",
+        "prime": "1968",
+        "provisional": false
+      },
+      {
+        "rank": 30,
+        "name": "Garrincha",
+        "prime": "1962",
+        "provisional": false
+      },
+      {
+        "rank": 31,
+        "name": "Gabriel Batistuta",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 32,
+        "name": "Hernán Crespo",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 33,
+        "name": "David Villa",
+        "prime": "2010",
+        "provisional": false
+      },
+      {
+        "rank": 34,
+        "name": "Fernando Torres",
+        "prime": "2008",
+        "provisional": false
+      },
+      {
+        "rank": 35,
+        "name": "Sergio Agüero",
+        "prime": "2015",
+        "provisional": false
+      },
+      {
+        "rank": 36,
+        "name": "Edinson Cavani",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 37,
+        "name": "Harry Kane",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 38,
+        "name": "Mohamed Salah",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 39,
+        "name": "Sadio Mané",
+        "prime": "2019",
+        "provisional": false
+      },
+      {
+        "rank": 40,
+        "name": "Antoine Griezmann",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 41,
+        "name": "Lamine Yamal",
+        "prime": "2025/26",
+        "provisional": true
+      },
+      {
+        "rank": 42,
+        "name": "Vinícius Júnior",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 43,
+        "name": "Raphinha",
+        "prime": "2025",
+        "provisional": false
+      },
+      {
+        "rank": 44,
+        "name": "Ousmane Dembélé",
+        "prime": "2025",
+        "provisional": false
+      },
+      {
+        "rank": 45,
+        "name": "Lautaro Martínez",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 46,
+        "name": "Victor Osimhen",
+        "prime": "2023",
+        "provisional": false
+      },
+      {
+        "rank": 47,
+        "name": "Julián Álvarez",
+        "prime": "2023",
+        "provisional": false
+      },
+      {
+        "rank": 48,
+        "name": "Phil Foden",
+        "prime": "2024",
+        "provisional": false
+      },
+      {
+        "rank": 49,
+        "name": "Son Heung-min",
+        "prime": "2022",
+        "provisional": false
+      },
+      {
+        "rank": 50,
+        "name": "Robin van Persie",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 51,
+        "name": "Arjen Robben",
+        "prime": "2014",
+        "provisional": false
+      },
+      {
+        "rank": 52,
+        "name": "Franck Ribéry",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 53,
+        "name": "Thomas Müller",
+        "prime": "2013",
+        "provisional": false
+      },
+      {
+        "rank": 54,
+        "name": "Mario Gómez",
+        "prime": "2011",
+        "provisional": false
+      },
+      {
+        "rank": 55,
+        "name": "Miroslav Klose",
+        "prime": "2006",
+        "provisional": false
+      },
+      {
+        "rank": 56,
+        "name": "Lukas Podolski",
+        "prime": "2006",
+        "provisional": false
+      },
+      {
+        "rank": 57,
+        "name": "Kevin Keegan",
+        "prime": "1979",
+        "provisional": false
+      },
+      {
+        "rank": 58,
+        "name": "Kenny Dalglish",
+        "prime": "1983",
+        "provisional": false
+      },
+      {
+        "rank": 59,
+        "name": "Ian Rush",
+        "prime": "1984",
+        "provisional": false
+      },
+      {
+        "rank": 60,
+        "name": "Alan Shearer",
+        "prime": "1995",
+        "provisional": false
+      },
+      {
+        "rank": 61,
+        "name": "Eric Cantona",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 62,
+        "name": "Dennis Bergkamp",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 63,
+        "name": "Michael Owen",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 64,
+        "name": "Luis Figo",
+        "prime": "2001",
+        "provisional": false
+      },
+      {
+        "rank": 65,
+        "name": "Pavel Nedvěd",
+        "prime": "2003",
+        "provisional": false
+      },
+      {
+        "rank": 66,
+        "name": "Francesco Totti",
+        "prime": "2007",
+        "provisional": false
+      },
+      {
+        "rank": 67,
+        "name": "Alessandro Del Piero",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 68,
+        "name": "Filippo Inzaghi",
+        "prime": "2003",
+        "provisional": false
+      },
+      {
+        "rank": 69,
+        "name": "Christian Vieri",
+        "prime": "1999",
+        "provisional": false
+      },
+      {
+        "rank": 70,
+        "name": "Roberto Baggio",
+        "prime": "1993",
+        "provisional": false
+      },
+      {
+        "rank": 71,
+        "name": "Giuseppe Meazza",
+        "prime": "1938",
+        "provisional": false
+      },
+      {
+        "rank": 72,
+        "name": "Silvio Piola",
+        "prime": "1938",
+        "provisional": false
+      },
+      {
+        "rank": 73,
+        "name": "Jimmy Greaves",
+        "prime": "1961",
+        "provisional": false
+      },
+      {
+        "rank": 74,
+        "name": "Bobby Charlton",
+        "prime": "1966",
+        "provisional": false
+      },
+      {
+        "rank": 75,
+        "name": "Gary Lineker",
+        "prime": "1986",
+        "provisional": false
+      },
+      {
+        "rank": 76,
+        "name": "Hristo Stoichkov",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 77,
+        "name": "Davor Šuker",
+        "prime": "1998",
+        "provisional": false
+      },
+      {
+        "rank": 78,
+        "name": "Zico",
+        "prime": "1981",
+        "provisional": false
+      },
+      {
+        "rank": 79,
+        "name": "Careca",
+        "prime": "1989",
+        "provisional": false
+      },
+      {
+        "rank": 80,
+        "name": "Bebeto",
+        "prime": "1994",
+        "provisional": false
+      },
+      {
+        "rank": 81,
+        "name": "Jairzinho",
+        "prime": "1970",
+        "provisional": false
+      },
+      {
+        "rank": 82,
+        "name": "Tostão",
+        "prime": "1970",
+        "provisional": false
+      },
+      {
+        "rank": 83,
+        "name": "Rivelino",
+        "prime": "1970",
+        "provisional": false
+      },
+      {
+        "rank": 84,
+        "name": "Carlos Tévez",
+        "prime": "2009",
+        "provisional": false
+      },
+      {
+        "rank": 85,
+        "name": "Alexis Sánchez",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 86,
+        "name": "Radamel Falcao",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 87,
+        "name": "Edin Džeko",
+        "prime": "2012",
+        "provisional": false
+      },
+      {
+        "rank": 88,
+        "name": "Pierre-Emerick Aubameyang",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 89,
+        "name": "Gonzalo Higuaín",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 90,
+        "name": "Paulo Dybala",
+        "prime": "2018",
+        "provisional": false
+      },
+      {
+        "rank": 91,
+        "name": "Romelu Lukaku",
+        "prime": "2021",
+        "provisional": false
+      },
+      {
+        "rank": 92,
+        "name": "Ciro Immobile",
+        "prime": "2020",
+        "provisional": false
+      },
+      {
+        "rank": 93,
+        "name": "Dries Mertens",
+        "prime": "2017",
+        "provisional": false
+      },
+      {
+        "rank": 94,
+        "name": "Jamie Vardy",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 95,
+        "name": "Riyad Mahrez",
+        "prime": "2016",
+        "provisional": false
+      },
+      {
+        "rank": 96,
+        "name": "Just Fontaine",
+        "prime": "1958",
+        "provisional": false
+      },
+      {
+        "rank": 97,
+        "name": "Raymond Kopa",
+        "prime": "1958",
+        "provisional": false
+      },
+      {
+        "rank": 98,
+        "name": "Dennis Law",
+        "prime": "1964",
+        "provisional": false
+      },
+      {
+        "rank": 99,
+        "name": "Uwe Seeler",
+        "prime": "1966",
+        "provisional": false
+      },
+      {
+        "rank": 100,
+        "name": "Günter Netzer",
+        "prime": "1972",
+        "provisional": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,1756 @@
+{
+  "source": "knack_den_code.pdf",
+  "asOf": "2026-12-11",
+  "players": [
+    {
+      "rank": 1,
+      "name": "Lamine Yamal",
+      "position": "Rechtsaußen",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 2,
+      "name": "Erling Haaland",
+      "position": "Mittelstürmer",
+      "nation": "Norwegen",
+      "league": "Premier League"
+    },
+    {
+      "rank": 3,
+      "name": "Kylian Mbappé",
+      "position": "Mittelstürmer",
+      "nation": "Frankreich",
+      "league": "La Liga"
+    },
+    {
+      "rank": 4,
+      "name": "Michael Olise",
+      "position": "Rechtsaußen",
+      "nation": "Frankreich",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 5,
+      "name": "Jude Bellingham",
+      "position": "Offensives Mittelfeld",
+      "nation": "England",
+      "league": "La Liga"
+    },
+    {
+      "rank": 6,
+      "name": "Pedri",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 7,
+      "name": "João Neves",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Portugal",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 8,
+      "name": "Khvicha Kvaratskhelia",
+      "position": "Linksaußen",
+      "nation": "Georgien",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 9,
+      "name": "Vitinha",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Portugal",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 10,
+      "name": "Vinícius Júnior",
+      "position": "Linksaußen",
+      "nation": "Brasilien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 11,
+      "name": "Désiré Doué",
+      "position": "Offensives Mittelfeld",
+      "nation": "Frankreich",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 12,
+      "name": "Yan Diomande",
+      "position": "Linksaußen",
+      "nation": "Elfenbeinküste",
+      "league": "La Liga"
+    },
+    {
+      "rank": 13,
+      "name": "Elliot Anderson",
+      "position": "Zentrales Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 14,
+      "name": "Enzo Fernández",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Argentinien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 15,
+      "name": "Morgan Rogers",
+      "position": "Offensives Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 16,
+      "name": "Declan Rice",
+      "position": "Zentrales Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 17,
+      "name": "Julián Álvarez",
+      "position": "Mittelstürmer",
+      "nation": "Argentinien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 18,
+      "name": "Bukayo Saka",
+      "position": "Rechtsaußen",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 19,
+      "name": "Rayan Cherki",
+      "position": "Offensives Mittelfeld",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    },
+    {
+      "rank": 20,
+      "name": "Cole Palmer",
+      "position": "Offensives Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 21,
+      "name": "Fermín López",
+      "position": "Offensives Mittelfeld",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 22,
+      "name": "Bradley Barcola",
+      "position": "Linksaußen",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    },
+    {
+      "rank": 23,
+      "name": "Pau Cubarsí",
+      "position": "Innenverteidiger",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 24,
+      "name": "Arda Güler",
+      "position": "Offensives Mittelfeld",
+      "nation": "Türkei",
+      "league": "La Liga"
+    },
+    {
+      "rank": 25,
+      "name": "Dominik Szoboszlai",
+      "position": "Offensives Mittelfeld",
+      "nation": "Ungarn",
+      "league": "Premier League"
+    },
+    {
+      "rank": 26,
+      "name": "Ousmane Dembélé",
+      "position": "Rechtsaußen",
+      "nation": "Frankreich",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 27,
+      "name": "Moisés Caicedo",
+      "position": "Defensives Mittelfeld",
+      "nation": "Ecuador",
+      "league": "Premier League"
+    },
+    {
+      "rank": 28,
+      "name": "João Pedro",
+      "position": "Mittelstürmer",
+      "nation": "Brasilien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 29,
+      "name": "William Saliba",
+      "position": "Innenverteidiger",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    },
+    {
+      "rank": 30,
+      "name": "Sandro Tonali",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Italien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 31,
+      "name": "Alexander Isak",
+      "position": "Mittelstürmer",
+      "nation": "Schweden",
+      "league": "Premier League"
+    },
+    {
+      "rank": 32,
+      "name": "Ayyoub Bouaddi",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Marokko",
+      "league": "Premier League"
+    },
+    {
+      "rank": 33,
+      "name": "Aleksandar Pavlović",
+      "position": "Defensives Mittelfeld",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 34,
+      "name": "Federico Valverde",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Uruguay",
+      "league": "La Liga"
+    },
+    {
+      "rank": 35,
+      "name": "Lautaro Martínez",
+      "position": "Mittelstürmer",
+      "nation": "Argentinien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 36,
+      "name": "Florian Wirtz",
+      "position": "Offensives Mittelfeld",
+      "nation": "Deutschland",
+      "league": "Premier League"
+    },
+    {
+      "rank": 37,
+      "name": "Estêvão",
+      "position": "Rechtsaußen",
+      "nation": "Brasilien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 38,
+      "name": "Hugo Ekitike",
+      "position": "Mittelstürmer",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    },
+    {
+      "rank": 39,
+      "name": "Nuno Mendes",
+      "position": "Linksverteidiger",
+      "nation": "Portugal",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 40,
+      "name": "Willian Pacho",
+      "position": "Innenverteidiger",
+      "nation": "Ecuador",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 41,
+      "name": "Martin Ødegaard",
+      "position": "Offensives Mittelfeld",
+      "nation": "Norwegen",
+      "league": "Premier League"
+    },
+    {
+      "rank": 42,
+      "name": "Achraf Hakimi",
+      "position": "Rechtsverteidiger",
+      "nation": "Marokko",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 43,
+      "name": "Antoine Semenyo",
+      "position": "Rechtsaußen",
+      "nation": "Ghana",
+      "league": "Premier League"
+    },
+    {
+      "rank": 44,
+      "name": "Jamal Musiala",
+      "position": "Offensives Mittelfeld",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 45,
+      "name": "Anthony Gordon",
+      "position": "Linksaußen",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 46,
+      "name": "Nico Paz",
+      "position": "Offensives Mittelfeld",
+      "nation": "Argentinien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 47,
+      "name": "Morgan Gibbs-White",
+      "position": "Offensives Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 48,
+      "name": "Warren Zaïre-Emery",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Frankreich",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 49,
+      "name": "Marc Guéhi",
+      "position": "Innenverteidiger",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 50,
+      "name": "Bryan Mbeumo",
+      "position": "Rechtsaußen",
+      "nation": "Kamerun",
+      "league": "Premier League"
+    },
+    {
+      "rank": 51,
+      "name": "Cody Gakpo",
+      "position": "Linksaußen",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 52,
+      "name": "Dayot Upamecano",
+      "position": "Innenverteidiger",
+      "nation": "Frankreich",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 53,
+      "name": "Kenan Yıldız",
+      "position": "Linksaußen",
+      "nation": "Türkei",
+      "league": "Serie A"
+    },
+    {
+      "rank": 54,
+      "name": "Ryan Gravenberch",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 55,
+      "name": "Joško Gvardiol",
+      "position": "Innenverteidiger",
+      "nation": "Kroatien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 56,
+      "name": "Matheus Cunha",
+      "position": "Stürmer",
+      "nation": "Brasilien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 57,
+      "name": "Kobbie Mainoo",
+      "position": "Zentrales Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 58,
+      "name": "Adam Wharton",
+      "position": "Defensives Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 59,
+      "name": "Gabriel Magalhães",
+      "position": "Innenverteidiger",
+      "nation": "Brasilien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 60,
+      "name": "Benjamin Šeško",
+      "position": "Mittelstürmer",
+      "nation": "Slowenien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 61,
+      "name": "Bruno Guimarães",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Brasilien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 62,
+      "name": "Jérémy Doku",
+      "position": "Linksaußen",
+      "nation": "Belgien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 63,
+      "name": "Jurrien Timber",
+      "position": "Rechtsverteidiger",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 64,
+      "name": "Aurélien Tchouaméni",
+      "position": "Defensives Mittelfeld",
+      "nation": "Frankreich",
+      "league": "La Liga"
+    },
+    {
+      "rank": 65,
+      "name": "Raphinha",
+      "position": "Rechtsaußen",
+      "nation": "Brasilien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 66,
+      "name": "Nico O'Reilly",
+      "position": "Linksverteidiger",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 67,
+      "name": "Pablo Barrios",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 68,
+      "name": "Alexis Mac Allister",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Argentinien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 69,
+      "name": "Luis Díaz",
+      "position": "Linksaußen",
+      "nation": "Kolumbien",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 70,
+      "name": "Junior Kroupi",
+      "position": "Mittelstürmer",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    },
+    {
+      "rank": 71,
+      "name": "Alex Scott",
+      "position": "Zentrales Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 72,
+      "name": "Jérémy Jacquet",
+      "position": "Innenverteidiger",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    },
+    {
+      "rank": 73,
+      "name": "Felix Nmecha",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 74,
+      "name": "Martín Zubimendi",
+      "position": "Defensives Mittelfeld",
+      "nation": "Spanien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 75,
+      "name": "Luka Vušković",
+      "position": "Innenverteidiger",
+      "nation": "Kroatien",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 76,
+      "name": "Alessandro Bastoni",
+      "position": "Innenverteidiger",
+      "nation": "Italien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 77,
+      "name": "Iliman Ndiaye",
+      "position": "Linksaußen",
+      "nation": "Senegal",
+      "league": "Premier League"
+    },
+    {
+      "rank": 78,
+      "name": "Igor Thiago",
+      "position": "Mittelstürmer",
+      "nation": "Brasilien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 79,
+      "name": "Phil Foden",
+      "position": "Offensives Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 80,
+      "name": "Carlos Baleba",
+      "position": "Defensives Mittelfeld",
+      "nation": "Kamerun",
+      "league": "Premier League"
+    },
+    {
+      "rank": 81,
+      "name": "Myles Lewis-Skelly",
+      "position": "Linksverteidiger",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 82,
+      "name": "Johan Manzambi",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Schweiz",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 83,
+      "name": "Riccardo Calafiori",
+      "position": "Innenverteidiger",
+      "nation": "Italien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 84,
+      "name": "Victor Osimhen",
+      "position": "Mittelstürmer",
+      "nation": "Nigeria",
+      "league": "Süper Lig"
+    },
+    {
+      "rank": 85,
+      "name": "Dani Olmo",
+      "position": "Offensives Mittelfeld",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 86,
+      "name": "Pedro Neto",
+      "position": "Rechtsaußen",
+      "nation": "Portugal",
+      "league": "Premier League"
+    },
+    {
+      "rank": 87,
+      "name": "Jan Paul van Hecke",
+      "position": "Innenverteidiger",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 88,
+      "name": "Rodri",
+      "position": "Defensives Mittelfeld",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 89,
+      "name": "Rayan",
+      "position": "Mittelstürmer",
+      "nation": "Brasilien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 90,
+      "name": "Marc Cucurella",
+      "position": "Linksverteidiger",
+      "nation": "Spanien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 91,
+      "name": "Maxence Lacroix",
+      "position": "Innenverteidiger",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    },
+    {
+      "rank": 92,
+      "name": "Kai Havertz",
+      "position": "Mittelstürmer",
+      "nation": "Deutschland",
+      "league": "Premier League"
+    },
+    {
+      "rank": 93,
+      "name": "Eberechi Eze",
+      "position": "Offensives Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 94,
+      "name": "Lennart Karl",
+      "position": "Offensives Mittelfeld",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 95,
+      "name": "Rasmus Højlund",
+      "position": "Mittelstürmer",
+      "nation": "Dänemark",
+      "league": "Serie A"
+    },
+    {
+      "rank": 96,
+      "name": "Dean Huijsen",
+      "position": "Innenverteidiger",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 97,
+      "name": "Reece James",
+      "position": "Rechtsverteidiger",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 98,
+      "name": "Harry Kane",
+      "position": "Mittelstürmer",
+      "nation": "England",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 99,
+      "name": "Nico Schlotterbeck",
+      "position": "Innenverteidiger",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 100,
+      "name": "Donyell Malen",
+      "position": "Mittelstürmer",
+      "nation": "Niederlande",
+      "league": "Serie A"
+    },
+    {
+      "rank": 101,
+      "name": "Matias Fernandez-Pardo",
+      "position": "Mittelstürmer",
+      "nation": "Belgien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 102,
+      "name": "Lewis Hall",
+      "position": "Linksverteidiger",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 103,
+      "name": "Martin Baturina",
+      "position": "Offensives Mittelfeld",
+      "nation": "Kroatien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 104,
+      "name": "Ismael Saibari",
+      "position": "Offensives Mittelfeld",
+      "nation": "Marokko",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 105,
+      "name": "Ferran Torres",
+      "position": "Mittelstürmer",
+      "nation": "Spanien",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 106,
+      "name": "Yankuba Minteh",
+      "position": "Rechtsaußen",
+      "nation": "Gambia",
+      "league": "Premier League"
+    },
+    {
+      "rank": 107,
+      "name": "Lamine Camara",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Senegal",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 108,
+      "name": "Jules Koundé",
+      "position": "Rechtsverteidiger",
+      "nation": "Frankreich",
+      "league": "La Liga"
+    },
+    {
+      "rank": 109,
+      "name": "Viktor Gyökeres",
+      "position": "Mittelstürmer",
+      "nation": "Schweden",
+      "league": "Premier League"
+    },
+    {
+      "rank": 110,
+      "name": "Rio Ngumoha",
+      "position": "Linksaußen",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 111,
+      "name": "Pio Esposito",
+      "position": "Mittelstürmer",
+      "nation": "Italien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 112,
+      "name": "Max Dowman",
+      "position": "Offensives Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 113,
+      "name": "Said El Mala",
+      "position": "Linksaußen",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 114,
+      "name": "Ibrahim Maza",
+      "position": "Offensives Mittelfeld",
+      "nation": "Algerien",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 115,
+      "name": "Bazoumana Touré",
+      "position": "Linksaußen",
+      "nation": "Elfenbeinküste",
+      "league": "Premier League"
+    },
+    {
+      "rank": 116,
+      "name": "Victor Froholdt",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Dänemark",
+      "league": "Primeira Liga"
+    },
+    {
+      "rank": 117,
+      "name": "Milos Kerkez",
+      "position": "Linksverteidiger",
+      "nation": "Ungarn",
+      "league": "Premier League"
+    },
+    {
+      "rank": 118,
+      "name": "Micky van de Ven",
+      "position": "Innenverteidiger",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 119,
+      "name": "Nicolò Barella",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Italien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 120,
+      "name": "Gianluigi Donnarumma",
+      "position": "Torwart",
+      "nation": "Italien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 121,
+      "name": "Lee Kang-in",
+      "position": "Offensives Mittelfeld",
+      "nation": "Südkorea",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 122,
+      "name": "Leny Yoro",
+      "position": "Innenverteidiger",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    },
+    {
+      "rank": 123,
+      "name": "Malick Thiaw",
+      "position": "Innenverteidiger",
+      "nation": "Deutschland",
+      "league": "Premier League"
+    },
+    {
+      "rank": 124,
+      "name": "Marc Bernal",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 125,
+      "name": "Nico Williams",
+      "position": "Linksaußen",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 126,
+      "name": "Petar Sučić",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Kroatien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 127,
+      "name": "Crysencio Summerville",
+      "position": "Linksaußen",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 128,
+      "name": "Diego Moreira",
+      "position": "Linksaußen",
+      "nation": "Belgien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 129,
+      "name": "Diogo Dalot",
+      "position": "Rechtsverteidiger",
+      "nation": "Portugal",
+      "league": "Premier League"
+    },
+    {
+      "rank": 130,
+      "name": "Illia Zabarnyi",
+      "position": "Innenverteidiger",
+      "nation": "Ukraine",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 131,
+      "name": "Álvaro Carreras",
+      "position": "Linksverteidiger",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 132,
+      "name": "Diego Gómez",
+      "position": "Offensives Mittelfeld",
+      "nation": "Paraguay",
+      "league": "Premier League"
+    },
+    {
+      "rank": 133,
+      "name": "Maghnes Akliouche",
+      "position": "Offensives Mittelfeld",
+      "nation": "Frankreich",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 134,
+      "name": "Alejandro Balde",
+      "position": "Linksverteidiger",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 135,
+      "name": "Boubacar Kamara",
+      "position": "Defensives Mittelfeld",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    },
+    {
+      "rank": 136,
+      "name": "Brennan Johnson",
+      "position": "Rechtsaußen",
+      "nation": "Wales",
+      "league": "Premier League"
+    },
+    {
+      "rank": 137,
+      "name": "Ethan Nwaneri",
+      "position": "Offensives Mittelfeld",
+      "nation": "England",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 138,
+      "name": "Ian Maatsen",
+      "position": "Linksverteidiger",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 139,
+      "name": "Maximilian Beier",
+      "position": "Mittelstürmer",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 140,
+      "name": "Piero Hincapié",
+      "position": "Innenverteidiger",
+      "nation": "Ecuador",
+      "league": "Premier League"
+    },
+    {
+      "rank": 141,
+      "name": "Rodrygo",
+      "position": "Rechtsaußen",
+      "nation": "Brasilien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 142,
+      "name": "Abdukodir Khusanov",
+      "position": "Innenverteidiger",
+      "nation": "Usbekistan",
+      "league": "Premier League"
+    },
+    {
+      "rank": 143,
+      "name": "Conor Gallagher",
+      "position": "Zentrales Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 144,
+      "name": "James Trafford",
+      "position": "Torwart",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 145,
+      "name": "Karim Adeyemi",
+      "position": "Linksaußen",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 146,
+      "name": "Senne Lammens",
+      "position": "Torwart",
+      "nation": "Belgien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 147,
+      "name": "João Cancelo",
+      "position": "Außenverteidiger",
+      "nation": "Portugal",
+      "league": "La Liga"
+    },
+    {
+      "rank": 148,
+      "name": "Ederson",
+      "position": "Torwart",
+      "nation": "Brasilien",
+      "league": "Süper Lig"
+    },
+    {
+      "rank": 149,
+      "name": "Manuel Neuer",
+      "position": "Torwart",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 150,
+      "name": "Gregor Kobel",
+      "position": "Torwart",
+      "nation": "Schweiz",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 151,
+      "name": "Diogo Costa",
+      "position": "Torwart",
+      "nation": "Portugal",
+      "league": "Primeira Liga"
+    },
+    {
+      "rank": 152,
+      "name": "Bart Verbruggen",
+      "position": "Torwart",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 153,
+      "name": "Joan García",
+      "position": "Torwart",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 154,
+      "name": "Mike Maignan",
+      "position": "Torwart",
+      "nation": "Frankreich",
+      "league": "Serie A"
+    },
+    {
+      "rank": 155,
+      "name": "Alisson",
+      "position": "Torwart",
+      "nation": "Brasilien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 156,
+      "name": "Thibaut Courtois",
+      "position": "Torwart",
+      "nation": "Belgien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 157,
+      "name": "David Raya",
+      "position": "Torwart",
+      "nation": "Spanien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 158,
+      "name": "Jan Oblak",
+      "position": "Torwart",
+      "nation": "Slowenien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 159,
+      "name": "Mile Svilar",
+      "position": "Torwart",
+      "nation": "Serbien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 160,
+      "name": "Đorđe Petrović",
+      "position": "Torwart",
+      "nation": "Serbien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 161,
+      "name": "Zion Suzuki",
+      "position": "Torwart",
+      "nation": "Japan",
+      "league": "Serie A"
+    },
+    {
+      "rank": 162,
+      "name": "Jonathan Tah",
+      "position": "Innenverteidiger",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 163,
+      "name": "Virgil van Dijk",
+      "position": "Innenverteidiger",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 164,
+      "name": "Rúben Dias",
+      "position": "Innenverteidiger",
+      "nation": "Portugal",
+      "league": "Premier League"
+    },
+    {
+      "rank": 165,
+      "name": "Marquinhos",
+      "position": "Innenverteidiger",
+      "nation": "Brasilien",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 166,
+      "name": "Ronald Araújo",
+      "position": "Innenverteidiger",
+      "nation": "Uruguay",
+      "league": "La Liga"
+    },
+    {
+      "rank": 167,
+      "name": "Éder Militão",
+      "position": "Innenverteidiger",
+      "nation": "Brasilien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 168,
+      "name": "Antonio Rüdiger",
+      "position": "Innenverteidiger",
+      "nation": "Deutschland",
+      "league": "La Liga"
+    },
+    {
+      "rank": 169,
+      "name": "Alessandro Buongiorno",
+      "position": "Innenverteidiger",
+      "nation": "Italien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 170,
+      "name": "Kim Min-jae",
+      "position": "Innenverteidiger",
+      "nation": "Südkorea",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 171,
+      "name": "Pau Torres",
+      "position": "Innenverteidiger",
+      "nation": "Spanien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 172,
+      "name": "Edmond Tapsoba",
+      "position": "Innenverteidiger",
+      "nation": "Burkina Faso",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 173,
+      "name": "Ousmane Diomande",
+      "position": "Innenverteidiger",
+      "nation": "Elfenbeinküste",
+      "league": "Primeira Liga"
+    },
+    {
+      "rank": 174,
+      "name": "Gonçalo Inácio",
+      "position": "Innenverteidiger",
+      "nation": "Portugal",
+      "league": "Primeira Liga"
+    },
+    {
+      "rank": 175,
+      "name": "Levi Colwill",
+      "position": "Innenverteidiger",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 176,
+      "name": "Jorrel Hato",
+      "position": "Innenverteidiger",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 177,
+      "name": "Nathan Aké",
+      "position": "Innenverteidiger",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 178,
+      "name": "Josip Šutalo",
+      "position": "Innenverteidiger",
+      "nation": "Kroatien",
+      "league": "Eredivisie"
+    },
+    {
+      "rank": 179,
+      "name": "Nico Elvedi",
+      "position": "Innenverteidiger",
+      "nation": "Schweiz",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 180,
+      "name": "Waldemar Anton",
+      "position": "Innenverteidiger",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 181,
+      "name": "Castello Lukeba",
+      "position": "Innenverteidiger",
+      "nation": "Frankreich",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 182,
+      "name": "David Alaba",
+      "position": "Innenverteidiger",
+      "nation": "Österreich",
+      "league": "La Liga"
+    },
+    {
+      "rank": 183,
+      "name": "Matthijs de Ligt",
+      "position": "Innenverteidiger",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 184,
+      "name": "Ibrahima Konaté",
+      "position": "Innenverteidiger",
+      "nation": "Frankreich",
+      "league": "La Liga"
+    },
+    {
+      "rank": 185,
+      "name": "Jarrad Branthwaite",
+      "position": "Innenverteidiger",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 186,
+      "name": "Tino Livramento",
+      "position": "Rechtsverteidiger",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 187,
+      "name": "Pedro Porro",
+      "position": "Rechtsverteidiger",
+      "nation": "Spanien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 188,
+      "name": "Jeremie Frimpong",
+      "position": "Rechtsverteidiger",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 189,
+      "name": "Trent Alexander-Arnold",
+      "position": "Rechtsverteidiger",
+      "nation": "England",
+      "league": "La Liga"
+    },
+    {
+      "rank": 190,
+      "name": "Denzel Dumfries",
+      "position": "Rechtsverteidiger",
+      "nation": "Niederlande",
+      "league": "Serie A"
+    },
+    {
+      "rank": 191,
+      "name": "Federico Dimarco",
+      "position": "Linksverteidiger",
+      "nation": "Italien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 192,
+      "name": "Theo Hernández",
+      "position": "Linksverteidiger",
+      "nation": "Frankreich",
+      "league": "Serie A"
+    },
+    {
+      "rank": 193,
+      "name": "Alphonso Davies",
+      "position": "Linksverteidiger",
+      "nation": "Kanada",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 194,
+      "name": "Alejandro Grimaldo",
+      "position": "Linksverteidiger",
+      "nation": "Spanien",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 195,
+      "name": "Ferland Mendy",
+      "position": "Linksverteidiger",
+      "nation": "Frankreich",
+      "league": "La Liga"
+    },
+    {
+      "rank": 196,
+      "name": "Destiny Udogie",
+      "position": "Linksverteidiger",
+      "nation": "Italien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 197,
+      "name": "Pervis Estupiñán",
+      "position": "Linksverteidiger",
+      "nation": "Ecuador",
+      "league": "Serie A"
+    },
+    {
+      "rank": 198,
+      "name": "Benjamin Pavard",
+      "position": "Innenverteidiger",
+      "nation": "Frankreich",
+      "league": "Serie A"
+    },
+    {
+      "rank": 199,
+      "name": "Frenkie de Jong",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Niederlande",
+      "league": "La Liga"
+    },
+    {
+      "rank": 200,
+      "name": "Kevin De Bruyne",
+      "position": "Offensives Mittelfeld",
+      "nation": "Belgien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 201,
+      "name": "Bernardo Silva",
+      "position": "Offensives Mittelfeld",
+      "nation": "Portugal",
+      "league": "La Liga"
+    },
+    {
+      "rank": 202,
+      "name": "Bruno Fernandes",
+      "position": "Offensives Mittelfeld",
+      "nation": "Portugal",
+      "league": "Premier League"
+    },
+    {
+      "rank": 203,
+      "name": "Hakan Çalhanoğlu",
+      "position": "Defensives Mittelfeld",
+      "nation": "Türkei",
+      "league": "Serie A"
+    },
+    {
+      "rank": 204,
+      "name": "Joshua Kimmich",
+      "position": "Defensives Mittelfeld",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 205,
+      "name": "Leon Goretzka",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Deutschland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 206,
+      "name": "Alex Baena",
+      "position": "Offensives Mittelfeld",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 207,
+      "name": "Isco",
+      "position": "Offensives Mittelfeld",
+      "nation": "Spanien",
+      "league": "La Liga"
+    },
+    {
+      "rank": 208,
+      "name": "Paulo Dybala",
+      "position": "Offensives Mittelfeld",
+      "nation": "Argentinien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 209,
+      "name": "Mason Mount",
+      "position": "Offensives Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 210,
+      "name": "James Maddison",
+      "position": "Offensives Mittelfeld",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 211,
+      "name": "Xavi Simons",
+      "position": "Offensives Mittelfeld",
+      "nation": "Niederlande",
+      "league": "Premier League"
+    },
+    {
+      "rank": 212,
+      "name": "Christopher Nkunku",
+      "position": "Offensives Mittelfeld",
+      "nation": "Frankreich",
+      "league": "Serie A"
+    },
+    {
+      "rank": 213,
+      "name": "Lorenzo Pellegrini",
+      "position": "Offensives Mittelfeld",
+      "nation": "Italien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 214,
+      "name": "Teun Koopmeiners",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Niederlande",
+      "league": "Serie A"
+    },
+    {
+      "rank": 215,
+      "name": "Manu Koné",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Frankreich",
+      "league": "Serie A"
+    },
+    {
+      "rank": 216,
+      "name": "Joey Veerman",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Niederlande",
+      "league": "Eredivisie"
+    },
+    {
+      "rank": 217,
+      "name": "Morten Hjulmand",
+      "position": "Defensives Mittelfeld",
+      "nation": "Dänemark",
+      "league": "Primeira Liga"
+    },
+    {
+      "rank": 218,
+      "name": "Martin Zubimendi",
+      "position": "Defensives Mittelfeld",
+      "nation": "Spanien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 219,
+      "name": "Amadou Onana",
+      "position": "Defensives Mittelfeld",
+      "nation": "Belgien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 220,
+      "name": "João Palhinha",
+      "position": "Defensives Mittelfeld",
+      "nation": "Portugal",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 221,
+      "name": "Sofyan Amrabat",
+      "position": "Defensives Mittelfeld",
+      "nation": "Marokko",
+      "league": "Süper Lig"
+    },
+    {
+      "rank": 222,
+      "name": "Youssouf Fofana",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Frankreich",
+      "league": "Serie A"
+    },
+    {
+      "rank": 223,
+      "name": "Khéphren Thuram",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Frankreich",
+      "league": "Serie A"
+    },
+    {
+      "rank": 224,
+      "name": "Manuel Ugarte",
+      "position": "Defensives Mittelfeld",
+      "nation": "Uruguay",
+      "league": "Premier League"
+    },
+    {
+      "rank": 225,
+      "name": "Douglas Luiz",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Brasilien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 226,
+      "name": "Arthur Vermeeren",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Belgien",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 227,
+      "name": "Kees Smit",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Niederlande",
+      "league": "Eredivisie"
+    },
+    {
+      "rank": 228,
+      "name": "Konstantinos Karetsas",
+      "position": "Offensives Mittelfeld",
+      "nation": "Griechenland",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 229,
+      "name": "Pape Matar Sarr",
+      "position": "Zentrales Mittelfeld",
+      "nation": "Senegal",
+      "league": "Premier League"
+    },
+    {
+      "rank": 230,
+      "name": "Mohamed Salah",
+      "position": "Rechtsaußen",
+      "nation": "Ägypten",
+      "league": "Premier League"
+    },
+    {
+      "rank": 231,
+      "name": "Son Heung-min",
+      "position": "Linksaußen",
+      "nation": "Südkorea",
+      "league": "MLS"
+    },
+    {
+      "rank": 232,
+      "name": "Leroy Sané",
+      "position": "Rechtsaußen",
+      "nation": "Deutschland",
+      "league": "Süper Lig"
+    },
+    {
+      "rank": 233,
+      "name": "Rafael Leão",
+      "position": "Linksaußen",
+      "nation": "Portugal",
+      "league": "Süper Lig"
+    },
+    {
+      "rank": 234,
+      "name": "Takefusa Kubo",
+      "position": "Rechtsaußen",
+      "nation": "Japan",
+      "league": "La Liga"
+    },
+    {
+      "rank": 235,
+      "name": "Marcus Rashford",
+      "position": "Linksaußen",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 236,
+      "name": "Jack Grealish",
+      "position": "Linksaußen",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 237,
+      "name": "Savinho",
+      "position": "Rechtsaußen",
+      "nation": "Brasilien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 238,
+      "name": "Noni Madueke",
+      "position": "Rechtsaußen",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 239,
+      "name": "Amad Diallo",
+      "position": "Rechtsaußen",
+      "nation": "Elfenbeinküste",
+      "league": "Premier League"
+    },
+    {
+      "rank": 240,
+      "name": "Eli Junior Kroupi",
+      "position": "Mittelstürmer",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    },
+    {
+      "rank": 241,
+      "name": "Ollie Watkins",
+      "position": "Mittelstürmer",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 242,
+      "name": "Dusan Vlahovic",
+      "position": "Mittelstürmer",
+      "nation": "Serbien",
+      "league": "Serie A"
+    },
+    {
+      "rank": 243,
+      "name": "Jonathan David",
+      "position": "Mittelstürmer",
+      "nation": "Kanada",
+      "league": "La Liga"
+    },
+    {
+      "rank": 244,
+      "name": "Gonçalo Ramos",
+      "position": "Mittelstürmer",
+      "nation": "Portugal",
+      "league": "Serie A"
+    },
+    {
+      "rank": 245,
+      "name": "Serhou Guirassy",
+      "position": "Mittelstürmer",
+      "nation": "Guinea",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 246,
+      "name": "Patrik Schick",
+      "position": "Mittelstürmer",
+      "nation": "Tschechien",
+      "league": "Bundesliga"
+    },
+    {
+      "rank": 247,
+      "name": "Loïs Openda",
+      "position": "Mittelstürmer",
+      "nation": "Belgien",
+      "league": "Ligue 1"
+    },
+    {
+      "rank": 248,
+      "name": "Evanilson",
+      "position": "Mittelstürmer",
+      "nation": "Brasilien",
+      "league": "Premier League"
+    },
+    {
+      "rank": 249,
+      "name": "Dominic Solanke",
+      "position": "Mittelstürmer",
+      "nation": "England",
+      "league": "Premier League"
+    },
+    {
+      "rank": 250,
+      "name": "Jean-Philippe Mateta",
+      "position": "Mittelstürmer",
+      "nation": "Frankreich",
+      "league": "Premier League"
+    }
+  ]
+}

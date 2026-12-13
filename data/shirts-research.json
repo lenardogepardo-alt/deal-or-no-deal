@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "description": "Recherchepool – noch nicht für das Spiel freigegeben. Drei einzeln verifizierte echte Trikotfotos; Lizenz- und Spielerzuordnung dokumentiert.",
+  "verifiedCandidates": [
+    {
+      "id": "candidate-brazil-pele-1958-museum-photo-001",
+      "team": "Brasilien",
+      "season": "1958 – Weltmeisterschaft",
+      "type": "Nationalmannschaft · getragenes Originaltrikot von Pelé",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/National_Football_Museum_displays_23.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:National_Football_Museum_displays_23.jpg",
+      "imageCredit": "Hmickey / Wikimedia Commons; Foto im National Football Museum",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "players": [
+        "Pelé"
+      ],
+      "verificationNote": "Die Commons-Bildbeschreibung identifiziert das abgebildete Trikot als von Pelé bei der Weltmeisterschaft 1958 getragen. Als Einzelstück-Foto ist nur Pelé als gültige Antwort hinterlegt; kein vollständiger Mannschafts-Trikotdatensatz."
+    },
+    {
+      "id": "candidate-wales-billy-meredith-1908-museum-photo-002",
+      "team": "Wales",
+      "season": "1908 – Länderspiele gegen England und Irland",
+      "type": "Nationalmannschaft · getragenes Originaltrikot von Billy Meredith",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Meredith_shirt.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Meredith_shirt.jpg",
+      "imageCredit": "Oldelpaso / Wikimedia Commons",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "players": [
+        "Billy Meredith"
+      ],
+      "verificationNote": "Die Commons-Bildbeschreibung benennt ausdrücklich ein walisisches Nationaltrikot, das Billy Meredith 1908 gegen England und Irland getragen hat. Das Foto zeigt das historische Trikot in der Ausstellung des National Football Museum. Lizenzangabe und Urheber sind auf der Dateiseite dokumentiert."
+    },
+    {
+      "id": "candidate-brazil-pele-1970-museum-photo-003",
+      "team": "Brasilien",
+      "season": "1970 – Weltmeisterschaft",
+      "type": "Nationalmannschaft · Pelé-Trikot aus der Sammlung des Museu do Futebol",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Museu_do_Futebol,_Camisa_sele%C3%A7%C3%A3o_brasileira_Pel%C3%A9_(1970).jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Museu_do_Futebol,_Camisa_sele%C3%A7%C3%A3o_brasileira_Pel%C3%A9_(1970).jpg",
+      "imageCredit": "Mike Peel / Wikimedia Commons",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "players": [
+        "Pelé"
+      ],
+      "verificationNote": "Die Dateibezeichnung und Commons-Kategorien identifizieren das Foto als Pelés Brasilien-Trikot aus dem Jahr 1970. Fotograf Mike Peel; CC BY-SA 4.0 mit Namensnennung und Share-Alike-Bedingung. Es handelt sich um ein echtes Museumsfoto, nicht um eine digitale Rekonstruktion."
+    }
+  ]
+}

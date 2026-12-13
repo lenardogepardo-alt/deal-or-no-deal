@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Trikot-Duell-Datenbank",
+  "type": "object",
+  "required": [
+    "version",
+    "requiredCount",
+    "shirts"
+  ],
+  "properties": {
+    "version": {
+      "const": 2
+    },
+    "requiredCount": {
+      "const": 300
+    },
+    "shirts": {
+      "type": "array",
+      "minItems": 300,
+      "maxItems": 300,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "team",
+          "season",
+          "type",
+          "image",
+          "imageSource",
+          "imageCredit",
+          "imageLicense",
+          "imageLicenseUrl",
+          "players"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "team": {
+            "type": "string",
+            "minLength": 1
+          },
+          "season": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "image": {
+            "type": "string",
+            "minLength": 1
+          },
+          "imageSource": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "imageCredit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "imageLicense": {
+            "enum": [
+              "CC0",
+              "Public Domain",
+              "CC BY 2.0",
+              "CC BY 3.0",
+              "CC BY 4.0",
+              "CC BY-SA 2.0",
+              "CC BY-SA 3.0",
+              "CC BY-SA 4.0"
+            ]
+          },
+          "imageLicenseUrl": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "players": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
