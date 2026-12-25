@@ -650,3 +650,34 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
 .locker-mode .mini-icon{filter:none}
 .locker-mode .mode-start{background:linear-gradient(110deg,#37696b,#2c555a);color:#e5f1ef;border:1px solid #64918d88}
 .locker-mode .mode-new{color:#d6e9e5;border-color:#64918d88;background:#294d50}
+
+
+/* Start-Buttons greifen die jeweilige Kachelfarbe auf */
+.mode-layout>.crest-mode .mode-start{
+ background:linear-gradient(110deg,#536b45,#3c5036);
+ color:#e7f0dc;border:1px solid #82996a88;
+}
+.mode-layout>.ugly-mode .mode-start{
+ background:linear-gradient(110deg,#793b3b,#542b2d);
+ color:#f3e5e3;border:1px solid #a45b5b88;
+}
+.mode-layout>.christmas-mode .mode-start{
+ background:linear-gradient(110deg,#8a3438,#6d292f);
+ color:#fff0d6;border:1px solid #c18b5688;
+}
+.mode-layout>.boot-mode .mode-start{
+ background:linear-gradient(110deg,#416987,#2e4d66);
+ color:#e7f1fa;border:1px solid #7098b788;
+}
+.mode-layout>.bus-mode .mode-start{
+ background:linear-gradient(110deg,#53676b,#3a4b4e);
+ color:#e8eeee;border:1px solid #81959888;
+}
+.mode-layout>.team-mode .mode-start{
+ background:linear-gradient(110deg,#526b45,#394e35);
+ color:#eaf1e4;border:1px solid #829b7188;
+}
+.mode-layout>.mode-card.primary .primary-action{
+ background:linear-gradient(110deg,#c7f36b,#a9dc55);
+ color:#17220f;border:1px solid #d9ff91;
+}
