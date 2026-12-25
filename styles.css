@@ -715,3 +715,48 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
 .seasonal-event-card .countdown-unit b{font:800 21px/.95 'Barlow Condensed';letter-spacing:.5px;color:#fff0ca}
 .seasonal-event-card .countdown-unit small{margin-top:5px;font:800 7px/1 'DM Sans';letter-spacing:1.2px;color:#d9c18d}
 .seasonal-event-card .mode-start{margin-top:13px}
+
+
+/* Dashboard-Spielbereiche: gleiche Farbwelten wie die jeweiligen Bereiche */
+.hub-grid{gap:14px}
+.hub-tile{
+ position:relative;isolation:isolate;overflow:hidden;min-height:132px;
+ padding:21px 20px 18px;border-radius:17px;
+ background:linear-gradient(145deg,#18221d 0%,#111814 72%);
+ border:1px solid #35443a;
+ box-shadow:0 10px 26px #0003,inset 0 1px 0 #ffffff08;
+}
+.hub-tile:before{
+ content:"";position:absolute;z-index:-1;inset:0;
+ background:radial-gradient(ellipse at 100% 0%,var(--hub-glow),transparent 62%);
+ opacity:.8;pointer-events:none;
+}
+.hub-tile:after{
+ content:"↗";position:absolute;right:18px;top:17px;
+ color:var(--hub-accent);font-size:17px;font-weight:800;opacity:.72;
+ transition:transform .2s,opacity .2s;
+}
+.hub-tile b{display:flex;align-items:center;gap:10px;padding-right:25px;font-size:16px;font-weight:800;letter-spacing:-.2px}
+.hub-tile span{max-width:90%;font-size:11px;line-height:1.55;color:#aab5ad}
+.hub-tile:hover{transform:translateY(-4px);border-color:var(--hub-accent);box-shadow:0 16px 34px #0005,0 0 0 1px var(--hub-glow)}
+.hub-tile:hover:after{transform:translate(3px,-3px);opacity:1}
+.hub-tile[data-go="dond"]{--hub-accent:#c7f36b;--hub-glow:#c7f36b20}
+.hub-tile[data-go="auction"]{
+ --hub-accent:#d45a4e;--hub-glow:#c33d3533;
+ background:linear-gradient(145deg,#281b1a 0%,#171414 76%);
+ border-color:#6d3732;
+}
+.hub-tile[data-go="shop"]{
+ --hub-accent:#e5c27b;--hub-glow:#d6a63b30;
+ background:linear-gradient(145deg,#292316 0%,#17150f 76%);
+ border-color:#6b542d;
+}
+.hub-tile[data-go="more"]{--hub-accent:#9bb8a4;--hub-glow:#79a88b24}
+@media(max-width:760px){
+ .hub-grid{gap:10px}
+ .hub-tile{min-height:116px;padding:16px 14px 14px;border-radius:15px}
+ .hub-tile b{font-size:13px;gap:7px}
+ .hub-tile span{font-size:10px}
+ .hub-tile:after{right:12px;top:12px;font-size:15px}
+}
+@media(hover:none){.hub-tile:hover{transform:none}}
