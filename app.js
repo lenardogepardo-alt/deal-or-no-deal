@@ -109,6 +109,9 @@ function renderResult(){let r=game.result;let lead=r.winner==='Unentschieden'?'U
 const LEADERBOARD_FILTERS=['Gesamt','Classic','Wappen','Ugly Kit','Christmas','Football Boot','Mannschaftsbus','Wappen Anti','Trophäe','Kabine','Baue das beste Team','Bieterkrieg','Shop','Ranking'];
 function modeGroup(mode='Classic'){
  const m=String(mode).toLowerCase();
+ if(m==='uglycrest')return 'Wappen Anti';
+ if(m==='trophy')return 'Trophäe';
+ if(m==='locker')return 'Kabine';
  if(m.includes('baue das beste team'))return 'Baue das beste Team';
  if(m.includes('bieterkrieg'))return 'Bieterkrieg';
  if(m.includes('shop'))return 'Shop';
