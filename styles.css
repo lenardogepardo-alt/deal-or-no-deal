@@ -681,3 +681,27 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
  background:linear-gradient(110deg,#c7f36b,#a9dc55);
  color:#17220f;border:1px solid #d9ff91;
 }
+
+
+/* Ruhige, integrierte Start-Buttons: gleiche Farbfamilie wie die Kachel */
+.mode-layout>.mini-mode .mode-start{
+ background:rgba(255,255,255,.045)!important;
+ color:#d5ded6!important;
+ border:1px solid rgba(255,255,255,.13)!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.035);
+ transition:background .18s ease,border-color .18s ease,transform .18s ease;
+}
+.mode-layout>.mini-mode .mode-start:hover{
+ background:rgba(255,255,255,.085)!important;
+ border-color:rgba(255,255,255,.23)!important;
+ transform:translateY(-1px);
+}
+.mode-layout>.crest-mode .mode-start{background:#a7c28a12!important;border-color:#91ad7660!important;color:#dce8d1!important}
+.mode-layout>.ugly-mode .mode-start{background:#b86c6c12!important;border-color:#a45b5b66!important;color:#ead6d4!important}
+.mode-layout>.christmas-mode .mode-start{background:#c9a66a12!important;border-color:#c18b5666!important;color:#f0e4cb!important}
+.mode-layout>.boot-mode .mode-start{background:#79a6c412!important;border-color:#7098b766!important;color:#d9e7f2!important}
+.mode-layout>.bus-mode .mode-start{background:#8da5a812!important;border-color:#81959866!important;color:#e0e8e8!important}
+.mode-layout>.team-mode .mode-start{background:#91b47b12!important;border-color:#829b7166!important;color:#e0ead9!important}
+.mode-layout>.ugly-crest-mode .mode-start{background:#b67b8b12!important;border-color:#98647766!important;color:#ead7dd!important}
+.mode-layout>.trophy-mode .mode-start{background:#c5a75f12!important;border-color:#bca36b66!important;color:#eee3c7!important}
+.mode-layout>.locker-mode .mode-start{background:#75aaa512!important;border-color:#64918d66!important;color:#d9e9e6!important}
