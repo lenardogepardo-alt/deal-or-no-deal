@@ -764,3 +764,8 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
 
 /* Kompakterer Abstand zwischen Bereichslabel und Überschrift */
 .section-head .eyebrow + h2{margin:4px 0 0;line-height:1.05}
+
+
+/* Preserve the former note's vertical breathing room on the dashboard */
+.dashboard-stats-spacer{height:40px;flex:0 0 40px}
+@media(max-width:760px){.dashboard-stats-spacer{height:32px;flex-basis:32px}}
