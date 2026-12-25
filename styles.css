@@ -705,3 +705,6 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
 .mode-layout>.ugly-crest-mode .mode-start{background:#b67b8b12!important;border-color:#98647766!important;color:#ead7dd!important}
 .mode-layout>.trophy-mode .mode-start{background:#c5a75f12!important;border-color:#bca36b66!important;color:#eee3c7!important}
 .mode-layout>.locker-mode .mode-start{background:#75aaa512!important;border-color:#64918d66!important;color:#d9e9e6!important}
+
+.seasonal-event-card .seasonal-countdown{display:inline-flex;align-items:center;align-self:flex-start;margin-top:12px;padding:7px 10px;border:1px solid #d5b66b55;border-radius:8px;background:#d5b66b0d;color:#e5cf9b;font-size:9px;font-weight:900;letter-spacing:1px;font-variant-numeric:tabular-nums}
+.seasonal-event-card .mode-start{margin-top:12px}
