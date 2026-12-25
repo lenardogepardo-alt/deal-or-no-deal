@@ -376,6 +376,7 @@ body.christmas-active .primary-action{background:linear-gradient(110deg,#9c292d,
 }
 
 /* Baue das beste Team */
+.team-ready-card{border-color:#c7f36b66;background:linear-gradient(135deg,rgba(199,243,107,.075),rgba(255,255,255,.018))}
 .team-launch{margin-top:12px;color:var(--green)!important}
 .team-rules{margin:22px 0;padding:18px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.025)}
 .team-rules>p{color:var(--muted);font-size:13px;margin:14px 0 0}
