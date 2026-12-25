@@ -760,3 +760,7 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
  .hub-tile:after{right:12px;top:12px;font-size:15px}
 }
 @media(hover:none){.hub-tile:hover{transform:none}}
+
+
+/* Kompakterer Abstand zwischen Bereichslabel und Überschrift */
+.section-head .eyebrow + h2{margin:4px 0 0;line-height:1.05}
