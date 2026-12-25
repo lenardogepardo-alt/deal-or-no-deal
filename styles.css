@@ -611,3 +611,42 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
 .mode-layout>.ugly-crest-mode .mode-start,
 .mode-layout>.trophy-mode .mode-start,
 .mode-layout>.locker-mode .mode-start{position:relative;z-index:2}
+
+
+/* Feinabstimmung: neue Kacheln an die gedeckten Farben der übrigen Modi angleichen */
+.mode-layout>.ugly-crest-mode{
+ border-color:#76505d99;
+ background:
+  radial-gradient(circle at 88% 12%,#9c65751b,transparent 36%),
+  repeating-linear-gradient(135deg,#30242a 0 9px,#292126 9px 18px);
+ box-shadow:inset 0 0 0 1px #e6b5c00a,0 10px 24px #0004;
+}
+.ugly-crest-mode:before{color:#d58ba01a}
+.ugly-crest-mode h3{color:#e2c3cc}
+.ugly-crest-mode .mini-icon{filter:none}
+.ugly-crest-mode .mode-start{background:linear-gradient(110deg,#704052,#593444);color:#f3e5e9;border:1px solid #98647788}
+.ugly-crest-mode .mode-new{color:#e8cbd3;border-color:#94657588;background:#563642}
+.mode-layout>.trophy-mode{
+ border-color:#87744799;
+ background:
+  radial-gradient(ellipse at 82% 10%,#c9a85b1b,transparent 38%),
+  linear-gradient(145deg,#3b3424,#29251c 58%,#191912);
+ box-shadow:inset 0 0 0 1px #ffe6a50a,0 10px 24px #0004;
+}
+.trophy-mode:before{color:#e4c77c20}
+.trophy-mode h3{color:#e5d6ae}
+.trophy-mode .mini-icon{filter:none}
+.trophy-mode .mode-start{background:linear-gradient(110deg,#a88a4b,#826b39);color:#f8f0dc;border:1px solid #bca36b99}
+.trophy-mode .mode-new{color:#eee0bc;border-color:#a88e5688;background:#5a492b}
+.mode-layout>.locker-mode{
+ border-color:#527d7c88;
+ background:
+  radial-gradient(circle at 88% 12%,#66a6a01a,transparent 36%),
+  linear-gradient(145deg,#203438,#1c2b30 58%,#171f24);
+ box-shadow:inset 0 0 0 1px #9ce8df08,0 10px 24px #0004;
+}
+.locker-mode:before{border-color:#83bdb735;box-shadow:inset 0 0 0 5px #83bdb70a,inset 0 0 0 18px #83bdb706}
+.locker-mode h3{color:#c3dfda}
+.locker-mode .mini-icon{filter:none}
+.locker-mode .mode-start{background:linear-gradient(110deg,#37696b,#2c555a);color:#e5f1ef;border:1px solid #64918d88}
+.locker-mode .mode-new{color:#d6e9e5;border-color:#64918d88;background:#294d50}
