@@ -786,3 +786,6 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
 .mode-layout>.mini-mode.locked .soon{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border:1px solid #d6a84b99;border-radius:999px;background:linear-gradient(135deg,#493718,#302719);color:#ffd77d;box-shadow:0 0 0 2px #d6a84b18,0 3px 12px #0005;font-size:9px;font-weight:950;letter-spacing:1.6px;text-shadow:0 0 9px #f6c65b55}
 .mode-layout>.mini-mode.locked .soon:before{content:"";width:6px;height:6px;border-radius:50%;background:#f2bd52;box-shadow:0 0 8px #f2bd52}
 .mode-layout>.mini-mode.locked:after{content:none}
+
+/* Coming Soon: ursprüngliche Badge-Größe, goldene Hervorhebung bleibt */
+.mode-layout>.mini-mode.locked .soon{padding:5px 9px;font-size:8px;letter-spacing:1.35px;box-shadow:0 0 0 1px #d6a84b18,0 2px 8px #0004}
