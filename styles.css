@@ -769,3 +769,14 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
 /* Preserve the former note's vertical breathing room on the dashboard */
 .dashboard-stats-spacer{height:40px;flex:0 0 40px}
 @media(max-width:760px){.dashboard-stats-spacer{height:32px;flex-basis:32px}}
+
+
+/* Coming-soon-Modi: bewusst sichtbar gesperrt, aber im selben Designsystem */
+.mode-layout>.mini-mode.locked{position:relative;overflow:hidden;cursor:not-allowed;border:1px dashed #77807866;background:linear-gradient(145deg,rgba(115,125,119,.095),rgba(22,27,25,.72)),#111714;box-shadow:inset 0 1px 0 #ffffff08,0 8px 22px #0002;opacity:.68;filter:saturate(.48)}
+.mode-layout>.mini-mode.locked:before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(135deg,transparent 0 17px,#ffffff04 17px 18px)}
+.mode-layout>.mini-mode.locked .soon{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border:1px solid #929b9366;border-radius:999px;background:#858d8918;color:#b0b8b1;font-size:8px;font-weight:900;letter-spacing:1.35px}
+.mode-layout>.mini-mode.locked .mini-icon{filter:grayscale(.8);opacity:.62}
+.mode-layout>.mini-mode.locked h3{color:#aab2ac}
+.mode-layout>.mini-mode.locked p{color:#77827a}
+.mode-layout>.mini-mode.locked:after{content:"NOCH NICHT SPIELBAR";display:inline-flex;align-self:flex-start;margin-top:auto;padding-top:10px;color:#89938b;font-size:8px;font-weight:900;letter-spacing:1.15px}
+.mode-layout>.mini-mode.locked:hover{transform:none;border-color:#77807866;box-shadow:inset 0 1px 0 #ffffff08,0 8px 22px #0002}
